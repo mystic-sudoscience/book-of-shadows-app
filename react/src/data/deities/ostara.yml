@@ -1,4 +1,4 @@
-ostara:
+spring equinox:
   type: goddess
   description: Goddess of spring and renewal
   culture: Anglo-Saxon
@@ -17,7 +17,7 @@ ostara:
       - hare
       - rabbit
     holiday:
-      - ostara
+      - spring equinox
     plant:
       - ash
       - lily

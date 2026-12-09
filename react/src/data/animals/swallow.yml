@@ -42,8 +42,8 @@ swallow:
     element:
       - fire
     holiday:
-      - mabon
-      - ostara
+      - autumn equinox
+      - spring equinox
     planet:
       - sun
     season:

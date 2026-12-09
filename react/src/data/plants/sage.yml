@@ -93,10 +93,10 @@ sage:
       - avoid medicinal doses if nursing
       - avoid medicinal doses with epilepsy
   holiday:
-    - mabon
+    - autumn equinox
     - samhain
     - walpurgis
-    - yule
+    - winter solstice
   medicinal:
     parts used: leaves
     key constituents:

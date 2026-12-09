@@ -68,7 +68,7 @@ earth:
     holiday:
       - earth day
       - hunting of the wren
-      - yule
+      - winter solstice
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -135,7 +135,7 @@ air:
     - wisdom
   correspondences:
     holiday:
-      - ostara
+      - spring equinox
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -281,7 +281,7 @@ water:
     - sleep
   correspondences:
     holiday:
-      - mabon
+      - autumn equinox
       - neptunalia
   citation:
     - cunningham-herbs

@@ -1,6 +1,6 @@
 modron:
   type: goddess
-  description: Great mother goddess; mother of the divine child Mabon
+  description: Great mother goddess; mother of the divine child autumn equinox
   culture: Celtic — Wales
   also known as:
     - madron
@@ -20,7 +20,7 @@ modron:
     imagery:
       - horse
     holiday:
-      - mabon
+      - autumn equinox
     number:
       - 3
     plant:

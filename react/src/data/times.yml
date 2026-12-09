@@ -13,7 +13,7 @@ dawn:
     - youth
   correspondences:
     holiday:
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
 noon:
@@ -36,7 +36,7 @@ dusk:
     - sorrow
   correspondences:
     holiday:
-      - mabon
+      - autumn equinox
   citation:
     - kynes-correspondences
 midnight:
@@ -46,6 +46,6 @@ midnight:
     - release
   correspondences:
     holiday:
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences

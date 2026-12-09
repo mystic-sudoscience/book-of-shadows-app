@@ -74,7 +74,7 @@ sheep:
         element:
           - fire
         holiday:
-          - ostara
+          - spring equinox
         planet:
           - mars
           - sun

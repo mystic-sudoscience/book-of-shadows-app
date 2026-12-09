@@ -689,6 +689,10 @@ button.tag:focus-visible {
 /* ----------------------------------------  GLYPH TILE  --------------------------------- */
 .glyph-tile.is-empty {
   border-style: dashed;
+}
+
+.glyph-tile.is-empty .glyph-frame,
+.glyph-tile.is-empty .glyph-name {
   opacity: 0.5;
 }
 
@@ -734,4 +738,39 @@ button.tag:focus-visible {
   font-size: 13px;
   line-height: 1.5;
   color: var(--text);
+}
+
+/* ----------------------------------------  HOLIDAYS  --------------------------------- */
+.glyph-holidays {
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  text-align: left;
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.glyph-holidays li {
+  display: grid;
+  grid-template-columns: 2ch 1fr;
+  gap: 10px;
+  padding-inline: 12px;
+}
+
+.glyph-holiday-day {
+  font-family: var(--mono);
+  text-align: right;
+  color: var(--accent);
+}
+
+.glyph-undated {
+  margin-top: 24px;
+  font-size: 13px;
+  text-transform: capitalize;
 }

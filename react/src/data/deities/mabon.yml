@@ -1,4 +1,4 @@
-mabon:
+autumn equinox:
   type: god
   description: Divine youth, god of music; son of Modron
   culture: Celtic — Ireland, Wales, Britain
@@ -20,8 +20,8 @@ mabon:
     element:
       - water
     holiday:
-      - mabon
-      - yule
+      - autumn equinox
+      - winter solstice
     plant:
       - grape
       - ivy

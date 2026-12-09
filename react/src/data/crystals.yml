@@ -734,7 +734,7 @@ amethyst:
         - stress
   holiday:
     - imbolc
-    - mabon
+    - autumn equinox
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -1116,7 +1116,7 @@ aquamarine:
     - stress
     - travel
   holiday:
-    - ostara
+    - spring equinox
   correspondences:
     chakra:
       - sacral
@@ -4826,7 +4826,7 @@ moonstone:
       notes:
         - also known as white labradorite.
   holiday:
-    - ostara
+    - spring equinox
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -6154,7 +6154,7 @@ ruby:
     - protection
     - self-respect
   holiday:
-    - yule
+    - winter solstice
   correspondences:
     chakra:
       - root
@@ -7310,7 +7310,7 @@ topaz:
           - full (december)
           - full (march)
   holiday:
-    - mabon
+    - autumn equinox
   citation:
     - kynes-correspondences
 tourmaline:

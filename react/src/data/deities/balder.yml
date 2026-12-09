@@ -40,9 +40,9 @@ balder:
   correspondences:
     holiday:
       - beltane
-      - midsummer's eve
+      - midsummer
       - summer solstice
-      - yule
+      - winter solstice
     number:
       - 12
     plant:

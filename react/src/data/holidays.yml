@@ -386,10 +386,10 @@ lupercalia:
       - pan
   citation:
     - kynes-correspondences
-mabon:
+autumn equinox:
   date: september 21 or 22
   also known as:
-    - autumn equinox
+    - mabon
     - alban elfed
   properties:
     - accomplishment
@@ -465,10 +465,10 @@ mabon:
       - dusk
   citation:
     - kynes-correspondences
-midsummer's eve:
+midsummer:
   date: june 22 or 23
   also known as:
-    - midsummer
+    - midsummer's eve
   properties:
     - otherworld/underworld
     - purification
@@ -543,11 +543,10 @@ night of hecate:
       - hecate
   citation:
     - kynes-correspondences
-ostara:
+spring equinox:
   date: march 21 or 22
   also known as:
-    - spring equinox
-    - vernal equinox
+    - ostara
     - alban eilir
   properties:
     - agriculture
@@ -604,7 +603,7 @@ ostara:
       - mithras
       - odin
       - osiris
-      - ostara
+      - spring equinox
       - pan
       - persephone
       - the dagda
@@ -911,9 +910,9 @@ walpurgis:
       - oak
   citation:
     - kynes-correspondences
-yule:
+winter solstice:
   also known as:
-    - winter solstice
+    - yule
   properties:
     - darkness
     - divination

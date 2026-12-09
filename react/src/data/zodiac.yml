@@ -87,7 +87,7 @@ aries:
     - passion
   correspondences:
     holiday:
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -131,7 +131,7 @@ cancer:
     - sensitivity
   correspondences:
     holiday:
-      - midsummer's eve
+      - midsummer
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -333,7 +333,7 @@ pisces:
     - spirituality
   correspondences:
     holiday:
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -377,7 +377,7 @@ sagittarius:
     - truth
   correspondences:
     holiday:
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches

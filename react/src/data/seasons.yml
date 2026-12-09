@@ -28,7 +28,7 @@ spring:
   correspondences:
     holiday:
       - beltane
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
 summer:
@@ -65,7 +65,7 @@ autumn:
     - transformation
   correspondences:
     holiday:
-      - mabon
+      - autumn equinox
       - samhain
   citation:
     - kynes-correspondences
@@ -98,6 +98,6 @@ winter:
   correspondences:
     holiday:
       - imbolc
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences

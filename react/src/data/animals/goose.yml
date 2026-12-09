@@ -69,7 +69,7 @@ goose:
     element:
       - earth
     holiday:
-      - mabon
+      - autumn equinox
     planet:
       - sun
     season:
@@ -80,7 +80,7 @@ goose:
     snow:
       correspondences:
         holiday:
-          - yule
+          - winter solstice
         moon:
           - full
         zodiac:
@@ -88,6 +88,6 @@ goose:
     wild:
       correspondences:
         holiday:
-          - mabon
+          - autumn equinox
   citation:
     - kynes-correspondences

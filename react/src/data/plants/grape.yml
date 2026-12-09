@@ -26,7 +26,7 @@ grape:
     dogs: true
     cats: true
   holiday:
-    - mabon
+    - autumn equinox
   medicinal:
     parts used: leaves, fruit, seeds, sap
     key constituents:

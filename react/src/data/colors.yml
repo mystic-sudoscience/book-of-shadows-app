@@ -169,7 +169,7 @@ blue:
         - well-being
       correspondences:
         holiday:
-          - ostara
+          - spring equinox
     midnight:
       properties:
         - darkness
@@ -185,7 +185,7 @@ blue:
         - strength
   correspondences:
     holiday:
-      - mabon
+      - autumn equinox
       - summer solstice
   citation:
     - kynes-correspondences
@@ -239,7 +239,7 @@ brown:
   correspondences:
     holiday:
       - earth day
-      - mabon
+      - autumn equinox
   citation:
     - kynes-correspondences
 copper:
@@ -310,9 +310,9 @@ gold:
   correspondences:
     holiday:
       - lughnasadh
-      - mabon
+      - autumn equinox
       - summer solstice
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
 gray:
@@ -453,9 +453,9 @@ green:
       - beltane
       - earth day
       - imbolc
-      - ostara
+      - spring equinox
       - summer solstice
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
 indigo:
@@ -610,7 +610,7 @@ orange:
     holiday:
       - beltane
       - lughnasadh
-      - mabon
+      - autumn equinox
       - samhain
   citation:
     - kynes-correspondences
@@ -687,7 +687,7 @@ pink:
   correspondences:
     holiday:
       - imbolc
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
 purple:
@@ -841,7 +841,7 @@ red:
     holiday:
       - beltane
       - summer solstice
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
 rose:
@@ -913,7 +913,7 @@ silver:
     - spirituality
   correspondences:
     holiday:
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
 turquoise:
@@ -976,7 +976,7 @@ violet:
     - wisdom
   correspondences:
     holiday:
-      - mabon
+      - autumn equinox
   citation:
     - kynes-correspondences
 white:
@@ -1135,7 +1135,7 @@ yellow:
       - beltane
       - imbolc
       - lughnasadh
-      - mabon
-      - ostara
+      - autumn equinox
+      - spring equinox
   citation:
     - kynes-correspondences

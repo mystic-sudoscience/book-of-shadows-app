@@ -78,11 +78,11 @@ oak:
   holiday:
     - beltane
     - lughnasadh
-    - mabon
-    - midsummer's eve
+    - autumn equinox
+    - midsummer
     - summer solstice
     - walpurgis
-    - yule
+    - winter solstice
   citation:
     - morgana-green-witch
     - kynes-correspondences
