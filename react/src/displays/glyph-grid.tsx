@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { byId } from '../data/lookup'
 import type { Item } from '../types/items'
+import { intentionName } from '../types/intention'
 
 // ----------------------------------------  TYPES  ---------------------------------
 type GlyphGridProps = {
@@ -45,7 +46,7 @@ export function GlyphTile({ item, art, extra }: GlyphTileProps) {
 			</div>
 			<h3 className="glyph-name">{item.name}</h3>
 			{item.core_intentions.length > 0 && (
-				<p className="glyph-intentions">{item.core_intentions.join(' · ')}</p>
+				<p className="glyph-intentions">{item.core_intentions.map(intentionName).join(' · ')}</p>
 			)}
 			{extra}
 		</article>

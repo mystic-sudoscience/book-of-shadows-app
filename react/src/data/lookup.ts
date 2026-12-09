@@ -1,8 +1,10 @@
+import type { IntentionId } from "../types/intention"
 import type { Item, Variety } from "../types/items"
 import { catalog, intentionGroups, intentionRelations } from "./loadCatalog"
+import { intentionName } from "../types/intention"
 
 // ----------------------------------------  ITEM PARTS  ---------------------------------
-function itemIntentions(item: Item): string[] {
+function itemIntentions(item: Item): IntentionId[] {
     return unique([...item.intentions, ...(item.varieties ?? []).flatMap((variety) => variety.intentions)])
 }
 
@@ -91,9 +93,9 @@ export function missingLinks(item: Item): string[] {
 // ----------------------------------------  INTENTIONS  ---------------------------------
 export const allIntentions = [...byIntention.keys()].sort()
 
-export function expandIntention(intention: string): string[] {
-    const found = new Set<string>()
-    const visit = (name: string) => {
+export function expandIntention(intention: IntentionId): IntentionId[] {
+    const found = new Set<IntentionId>()
+    const visit = (name: IntentionId) => {
         if (found.has(name)) return
         found.add(name)
         for (const member of intentionGroups[name] ?? []) visit(member)
@@ -102,26 +104,26 @@ export function expandIntention(intention: string): string[] {
     return [...found]
 }
 
-export function itemsFor(intention: string): Item[] {
+export function itemsFor(intention: IntentionId): Item[] {
     const items = expandIntention(intention).flatMap((name) => byIntention.get(name) ?? [])
     return unique(items).sort(byName)
 }
 
-export function broaderIntentions(intention: string): string[] {
+export function broaderIntentions(intention: IntentionId): IntentionId[] {
     return Object.entries(intentionGroups)
         .filter(([, members]) => members.includes(intention))
-        .map(([group]) => group)
+        .map(([group]) => group as IntentionId)
         .sort()
 }
 
-export function relatedIntentions(intention: string): string[] {
+export function relatedIntentions(intention: IntentionId): IntentionId[] {
     const peers = Object.values(intentionRelations)
         .filter((members) => members.includes(intention))
         .flat()
     return unique(peers).filter((name) => name !== intention).sort()
 }
 
-export function themesFor(intention: string): string[] {
+export function themesFor(intention: IntentionId): string[] {
     return Object.entries(intentionRelations)
         .filter(([, members]) => members.includes(intention))
         .map(([theme]) => theme)
@@ -130,11 +132,13 @@ export function themesFor(intention: string): string[] {
 
 
 // ----------------------------------------  SEARCH  ---------------------------------
-export function search(query: string): { items: Item[]; intentions: string[] } {
+export function search(query: string): { items: Item[]; intentions: IntentionId[] } {
     const cursor = query.trim().toLowerCase()
     if (!cursor) return { items: [], intentions: [] }
 
     const startsWith = (name: string) => (name.toLowerCase().startsWith(cursor) ? 1 : 0)
+    const idStartsWith = (id: IntentionId) => startsWith(intentionName(id))
+
 
     const items = catalog
         .filter((item) => item.name.toLowerCase().includes(cursor))
@@ -142,8 +146,8 @@ export function search(query: string): { items: Item[]; intentions: string[] } {
         .slice(0, 20)
 
     const intentions = allIntentions
-        .filter((name) => name.includes(cursor))
-        .sort((a, b) => startsWith(b) - startsWith(a) || a.localeCompare(b))
+        .filter((name) => intentionName(name).includes(cursor))
+        .sort((a, b) => idStartsWith(b) - idStartsWith(a) || a.localeCompare(b))
         .slice(0, 10)
 
     return { intentions, items }

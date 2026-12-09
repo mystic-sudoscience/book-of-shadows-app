@@ -7,6 +7,7 @@ import { NavBar, type PageId } from './components/nav'
 import { SearchBar } from './components/search'
 import { MedicinalProperties } from './components/plant'
 import type { Item, Variety } from './types/items'
+import { intentionName, type IntentionId } from './types/intention'
 import type { Plant } from './types/plants'
 import { CatalogPage } from './displays/catalog'
 import { MonthsPage } from './displays/months'
@@ -24,7 +25,7 @@ function resolveItemName(id: string) {
 type Panel =
   | { show: 'medicinal'; plant: Plant }
   | { show: 'item'; item: Item; variety?: Variety }
-  | { show: 'intention'; intention: string }
+  | { show: 'intention'; intention: IntentionId }
 
 function panelLabel(panel: Panel) {
   switch (panel.show) {
@@ -33,11 +34,11 @@ function panelLabel(panel: Panel) {
     case 'item':
       return panel.variety ? `${panel.item.name} ${panel.variety.name}` : panel.item.name
     case 'intention':
-      return `${panel.intention} intention`
+      return `${intentionName(panel.intention)} intention`
   }
 }
 
-function varietyFor(item: Item, intention: string) {
+function varietyFor(item: Item, intention: IntentionId) {
   const names = new Set(expandIntention(intention))
   if (item.intentions.some((name) => names.has(name))) return undefined
   return item.varieties?.find((variety) => variety.intentions.some((name) => names.has(name)))
@@ -56,7 +57,7 @@ function App() {
 
   const openMedicinal = (plant: Plant) => open({ show: 'medicinal', plant })
   const openVariety = (item: Item, variety: Variety) => open({ show: 'item', item, variety })
-  const openIntention = (intention: string) => open({ show: 'intention', intention })
+  const openIntention = (intention: IntentionId) => open({ show: 'intention', intention })
   const openLink = (id: string) => {
     const target = resolveLink(id)
     if (target) open({ show: 'item', item: target.item, variety: target.variety })

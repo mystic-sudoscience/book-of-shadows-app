@@ -10,6 +10,7 @@ import herbalActionsYaml from "./herbalism-actions.yml?raw"
 import herbalEnergeticsYaml from "./herbalism-energetics.yml?raw"
 import intentionGroupsYaml from "./intention_groups.yml?raw"
 import intentionRelationsYaml from "./intention_relations.yml?raw"
+import { intentionId } from '../types/intention'
 
 type YamlData = Record<string, any>
 
@@ -73,9 +74,15 @@ export const herbalActions = (load(herbalActionsYaml) as { western: ActionGuide 
 
 export const herbalEnergetics = (load(herbalEnergeticsYaml) as { western: EnergeticsGuide }).western
 
-export const intentionGroups = load(intentionGroupsYaml) as IntentionGroups
+const rawIntentionGroups = load(intentionGroupsYaml) as YamlData
 
-export const intentionRelations = load(intentionRelationsYaml) as IntentionRelations
+const rawIntentionRelations = load(intentionRelationsYaml) as YamlData
+
+export const intentionGroups = buildIntentionGroups(rawIntentionGroups)
+
+export const intentionRelations = buildIntentionRelations(rawIntentionRelations)
+
+export const items: Item[] = [...loadItems(folderFiles), ...loadItems(listFiles)]
 
 // ----------------------------------------  NORMALIZATION FUNCTIONS  ---------------------------------
 function normalizeBase(kind: Item['kind'], name: string, data: YamlData): Item {
@@ -95,8 +102,8 @@ function normalizeBase(kind: Item['kind'], name: string, data: YamlData): Item {
 
 function normalizeEntry(data: YamlData): Omit<Variety, 'name'> {
     return {
-        core_intentions: data['core properties'] ?? data.properties ?? [],
-        intentions: data.properties ?? [],
+        core_intentions: (data['core properties'] ?? data.properties ?? []).map(intentionId),
+        intentions: (data.properties ?? []).map(intentionId),
         correspondences: mergeCorrespondences(
             buildCorrespondences(data),
             buildCorrespondences(data.correspondences ?? {}),
@@ -216,6 +223,22 @@ function mergeCorrespondences(a: Item['correspondences'], b: Item['correspondenc
         merged[kind] = [...new Set([...(merged[kind] ?? []), ...ids])]
     }
     return merged
+}
+
+function buildIntentionGroups(entries: YamlData): IntentionGroups {
+    const groups: IntentionGroups = {}
+    for (const [key, value] of Object.entries(entries)) {
+        groups[intentionId(key)] = (value ?? []).map(intentionId)
+    }
+    return groups
+}
+
+function buildIntentionRelations(entries: YamlData): IntentionRelations {
+    const relations: IntentionRelations = {}
+    for (const [key, value] of Object.entries(entries)) {
+        relations[key] = (value ?? []).map(intentionId)
+    }
+    return relations
 }
 
 export const catalog: Item[] = [

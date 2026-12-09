@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { search } from '../data/lookup'
 import type { Item } from '../types/items'
+import { intentionName, type IntentionId } from '../types/intention'
 
 // ----------------------------------------  TYPES  ---------------------------------
 type SearchBarProps = {
 	onOpen: (item: Item) => void
-	onOpenIntention: (intention: string) => void
+	onOpenIntention: (intention: IntentionId) => void
 }
 
 type SearchRowProps = {
@@ -41,8 +42,8 @@ export function SearchBar({ onOpen, onOpenIntention }: SearchBarProps) {
 				<ul className="search-results">
 					{intentions.map((intention) => (
 						<SearchRow
-							key={`intention:${intention}`}
-							name={intention}
+							key={intention}
+							name={intentionName(intention)}
 							label="intention"
 							onClick={() => choose(() => onOpenIntention(intention))}
 						/>

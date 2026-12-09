@@ -1,5 +1,6 @@
 import { useEffect, useId, type ReactNode } from 'react'
 import type { Item, Variety } from '../types/items'
+import { intentionName, type IntentionId } from '../types/intention'
 import { bibliography } from '../data/loadCatalog'
 import { CORRESPONDENCE_ORDER } from './constants'
 
@@ -8,7 +9,7 @@ type BaseCardProps = {
 	item: Item
 	resolveItemName?: (id: string) => string | undefined
 	onOpenLink?: (id: string) => void
-	onOpenIntention?: (intention: string) => void
+	onOpenIntention?: (intention: IntentionId) => void
 	onOpenCorrespondences?: (kind: string, ids: string[]) => void
 	onOpenVariety?: (item: Item, variety: Variety) => void
 	focusVariety?: Variety
@@ -92,7 +93,7 @@ export function BaseCard({ item, resolveItemName, onOpenLink, onOpenIntention, o
 // ----------------------------------------  CARD SECTIONS  ---------------------------------
 type Entry = Pick<Item, 'intentions' | 'core_intentions' | 'correspondences'>
 
-export function IntentionsSection({ entry, onOpenIntention }: { entry: Entry; onOpenIntention?: (intention: string) => void }) {
+export function IntentionsSection({ entry, onOpenIntention }: { entry: Entry; onOpenIntention?: (intention: IntentionId) => void }) {
 	if (entry.intentions.length === 0 && entry.core_intentions.length === 0) return null
 	const coreIntentions = new Set(entry.core_intentions)
 	const otherIntentions = entry.intentions.filter((intention) => !coreIntentions.has(intention))
@@ -100,10 +101,10 @@ export function IntentionsSection({ entry, onOpenIntention }: { entry: Entry; on
 	return (
 		<section className="card-section">
 			<h3>Intentions</h3>
-			<TagList values={entry.core_intentions} onOpen={onOpenIntention} />
+			<TagList values={entry.core_intentions} label={intentionName} onOpen={onOpenIntention} />
 			{otherIntentions.length > 0 && (
 				<Collapsible summary={`More intentions (${otherIntentions.length})`}>
-					<InlineList className="other-intentions" values={otherIntentions} onOpen={onOpenIntention} />
+					<InlineList className="other-intentions" values={otherIntentions} label={intentionName} onOpen={onOpenIntention} />
 				</Collapsible>
 			)}
 		</section>
@@ -146,14 +147,14 @@ function orderedCorrespondences(correspondences: Item['correspondences']) {
 }
 
 // ----------------------------------------  INLINE LIST  ---------------------------------
-type InlineListProps = {
-	values: string[]
-	label?: (value: string) => string | undefined
-	onOpen?: (value: string) => void
+type InlineListProps<T extends string> = {
+	values: T[]
+	label?: (value: T) => string | undefined
+	onOpen?: (value: T) => void
 	className?: string
 }
 
-export function InlineList({ values, label, onOpen, className }: InlineListProps) {
+export function InlineList<T extends string>({ values, label, onOpen, className }: InlineListProps<T>) {
 	return (
 		<ul className={className ? `inline-list ${className}` : 'inline-list'}>
 			{values.map((value) => {
@@ -195,13 +196,13 @@ export function ItemButton({ item, onOpen }: ItemButtonProps) {
 }
 
 // ----------------------------------------  TAG LIST  ---------------------------------
-type TagListProps = {
-	values: string[]
-	label?: (value: string) => string | undefined
-	onOpen?: (value: string) => void
+type TagListProps<T extends string> = {
+	values: T[]
+	label?: (value: T) => string | undefined
+	onOpen?: (value: T) => void
 }
 
-export function TagList({ values, label, onOpen }: TagListProps) {
+export function TagList<T extends string>({ values, label, onOpen }: TagListProps<T>) {
 	return (
 		<ul className="tag-list">
 			{values.map((value) => {

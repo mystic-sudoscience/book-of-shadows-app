@@ -1,4 +1,5 @@
 import type { Item } from '../types/items'
+import { intentionName, type IntentionId } from '../types/intention'
 import { intentionGroups } from '../data/loadCatalog'
 import { broaderIntentions, byId, expandIntention, itemsFor, relatedIntentions } from '../data/lookup'
 import { InlineList, TagList } from './base'
@@ -6,9 +7,9 @@ import { CORRESPONDENCE_ORDER } from './constants'
 
 // ----------------------------------------  INTENTION CARD  ---------------------------------
 type IntentionCardProps = {
-	intention: string
+	intention: IntentionId
 	onOpenItem: (item: Item) => void
-	onOpenIntention: (intention: string) => void
+	onOpenIntention: (intention: IntentionId) => void
 	coreOnly: boolean
 	onToggleCore: (coreOnly: boolean) => void
 }
@@ -20,7 +21,7 @@ export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly
 	const items = coreOnly ? coreItems : allItems
 	const members = [...(intentionGroups[intention] ?? [])].sort()
 
-	const connections: [string, string[]][] = [
+	const connections: [string, IntentionId[]][] = [
 		['Includes', members],
 		['Part of', broaderIntentions(intention)],
 		['Related', relatedIntentions(intention)],
@@ -31,7 +32,7 @@ export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly
 		<article className="item-card">
 			<header>
 				<p className="item-kind">{members.length > 0 ? 'intention · group' : 'intention'}</p>
-				<h2>{intention}</h2>
+				<h2>{intentionName(intention)}</h2>
 			</header>
 
 			{filled.length > 0 && (
@@ -42,7 +43,7 @@ export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly
 							<div key={label}>
 								<dt>{label}</dt>
 								<dd>
-									<TagList values={values} onOpen={onOpenIntention} />
+									<TagList values={values} label={intentionName} onOpen={onOpenIntention} />
 								</dd>
 							</div>
 						))}
@@ -89,7 +90,7 @@ export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly
 }
 
 // ----------------------------------------  CORE FILTER  ---------------------------------
-function isCoreFor(item: Item, names: Set<string>) {
+function isCoreFor(item: Item, names: Set<IntentionId>) {
 	const core = [...item.core_intentions, ...(item.varieties ?? []).flatMap((variety) => variety.core_intentions)]
 	return core.some((name) => names.has(name))
 }
