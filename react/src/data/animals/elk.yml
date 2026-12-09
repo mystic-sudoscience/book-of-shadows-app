@@ -1,0 +1,31 @@
+elk:
+  type: mammal
+  properties:
+    - determination
+    - dignity
+    - endurance
+    - freedom
+    - friendship
+    - integrity
+    - needs
+    - passion
+    - power
+    - pride
+    - relationships
+    - sensuality
+    - strength
+    - support
+    - wisdom
+  core properties:
+    - determination
+    - dignity
+    - endurance
+    - freedom
+    - passion
+    - power
+    - pride
+    - strength
+  notes:
+    - balance relationships
+  citation:
+    - kynes-correspondences

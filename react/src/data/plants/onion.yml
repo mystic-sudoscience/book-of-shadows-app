@@ -1,0 +1,58 @@
+onion:
+  botanical name: Allium cepa
+  planet: mars
+  element: fire
+  properties:
+    - protection
+    - banish
+    - healing
+    - money
+    - prophetic dreams
+    - lust
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - toxic to cats and dogs, causing anemia; akita and shiba dogs are especially sensitive
+      - contains allicin, which can irritate the skin and eyes
+  medicinal:
+    parts used: bulb
+    key constituents:
+      - volatile oil
+      - sulphur compounds
+      - allicin
+      - alliin
+      - flavonoids
+      - phenolic acids
+      - sterols
+    herbal actions:
+      western:
+        - diuretic
+        - antibacterial
+        - anti-inflammatory
+        - analgesic
+        - expectorant
+        - antirheumatic
+    uses:
+      - colds
+      - flu
+      - coughs
+      - fevers
+      - angina
+      - arteriosclerosis
+      - mouth infections
+      - tooth decay
+      - earache
+      - abscesses
+      - hair loss
+    preparations:
+      - juice
+      - poultice
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem
+    - aspca-plants

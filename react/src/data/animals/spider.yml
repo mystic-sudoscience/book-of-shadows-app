@@ -1,0 +1,46 @@
+spider:
+  type: insect & misc
+  properties:
+    - afterlife
+    - agriculture
+    - assertiveness
+    - balance
+    - communication
+    - connections
+    - creativity
+    - cycles
+    - destiny
+    - develop skills
+    - enchantment
+    - life
+    - magic
+    - manifestation
+    - memory/memories
+    - patience
+    - power
+    - rebirth/renewal
+    - shape shift
+    - skills
+    - wisdom
+    - witches/witchcraft
+  core properties:
+    - communication
+    - creativity
+    - cycles
+    - destiny
+    - magic
+    - manifestation
+    - patience
+    - skills
+    - wisdom
+    - witches/witchcraft
+  varieties:
+    black widow:
+      properties:
+        - face danger
+    water:
+      properties:
+        - adaptability
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

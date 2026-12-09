@@ -1,0 +1,106 @@
+dog:
+  type: mammal
+  properties:
+    - aggression
+    - agriculture
+    - battle/war
+    - black magic
+    - consciousness
+    - courage
+    - death
+    - dedication/devotion
+    - defense
+    - divination
+    - family
+    - fidelity
+    - friendship
+    - growth
+    - guardian
+    - guidance
+    - healing
+    - loyalty
+    - magic
+    - moon magic
+    - nurture
+    - otherworld/underworld
+    - prophecy
+    - protection
+    - secrets
+    - security
+    - sensuality
+    - set hexes
+    - sexuality
+    - skills
+    - smell
+    - spirits
+    - support
+    - unconditional love
+    - warrior energy
+  core properties:
+    - dedication/devotion
+    - defense
+    - family
+    - fidelity
+    - friendship
+    - guardian
+    - guidance
+    - healing
+    - loyalty
+    - otherworld/underworld
+    - protection
+    - unconditional love
+  notes:
+    - stimulate growth
+    - loving protection
+    - crone magic
+    - white spirits
+  correspondences:
+    deity:
+      - anubis
+      - ares
+      - artemis
+      - asclepius
+      - diana
+      - epona
+      - faunus
+      - hades
+      - hecate
+      - hera
+      - hermes
+      - indra
+      - lugh
+      - mabon
+      - manannan
+      - mars
+      - odin
+      - thoth
+      - morrigan
+    element:
+      - earth
+      - water
+    holiday:
+      - lupercalia
+      - mabon
+      - samhain
+      - walpurgis
+    planet:
+      - moon
+    zodiac:
+      - aquarius
+      - cancer
+      - capricorn
+      - scorpio
+  varieties:
+    greyhound:
+      correspondences:
+        deity:
+          - cerridwen
+          - gwydion
+    white with red ears:
+      properties:
+        - magic
+      correspondences:
+        deity:
+          - arawn
+  citation:
+    - kynes-correspondences

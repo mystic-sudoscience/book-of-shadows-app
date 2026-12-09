@@ -1,0 +1,22 @@
+starling:
+  type: bird
+  properties:
+    - adaptability
+    - aggression
+    - assertiveness
+    - communication
+    - community
+    - creativity
+    - empowerment
+    - integrity
+    - intellectual
+    - intelligence
+    - peace
+    - relationships
+    - strength
+    - warrior energy
+  correspondences:
+    season:
+      - spring
+  citation:
+    - kynes-correspondences

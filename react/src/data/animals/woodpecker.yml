@@ -1,0 +1,57 @@
+woodpecker:
+  type: bird
+  properties:
+    - activate/awaken
+    - assertiveness
+    - cycles
+    - fertility
+    - generosity
+    - growth
+    - hidden or secret knowledge
+    - knowledge
+    - luck
+    - magic
+    - mind
+    - prophecy
+    - protection
+    - purification
+    - security
+    - shamanic work
+    - stimulation
+    - truth
+    - weather
+  core properties:
+    - activate/awaken
+    - fertility
+    - hidden or secret knowledge
+    - luck
+    - magic
+    - prophecy
+    - protection
+    - shamanic work
+  notes:
+    - hidden knowledge
+    - reveal truth
+  correspondences:
+    deity:
+      - ares
+      - buddha
+      - jupiter
+      - mars
+      - pan
+      - silvanus
+      - zeus
+    element:
+      - earth
+      - fire
+    planet:
+      - mars
+    plant:
+      - oak
+      - peony
+    season:
+      - summer
+    zodiac:
+      - aries
+  citation:
+    - kynes-correspondences

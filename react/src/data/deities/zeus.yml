@@ -1,0 +1,94 @@
+zeus:
+  type: god
+  description: Supreme god of the sky, rain, thunder, mountaintops, and allthings; husband of Hera
+  culture: Greek
+  properties:
+    - abundance
+    - action
+    - ambition
+    - assertiveness
+    - authority
+    - changes
+    - charity
+    - community
+    - creativity
+    - desire
+    - destiny
+    - discipline
+    - divination
+    - fame
+    - fertility
+    - guardian
+    - guidance
+    - inspiration
+    - jealousy
+    - justice
+    - life
+    - lust
+    - marriage
+    - messages/omens
+    - money
+    - power
+    - pride
+    - prophecy
+    - release attachments
+    - sexual needs
+    - warrior energy
+  core properties:
+    - abundance
+    - action
+    - ambition
+    - assertiveness
+    - authority
+    - destiny
+    - divination
+    - fertility
+    - guardian
+    - justice
+    - power
+    - prophecy
+  notes:
+    - vitality
+  correspondences:
+    imagery:
+      - cattle (bull)
+      - eagle (golden)
+      - goat
+      - peacock
+      - sheep (ram )
+      - snake
+      - swan
+      - vulture
+      - wolf
+      - woodpecker
+    element:
+      - air
+    holiday:
+      - new year's day
+      - summer solstice
+    number:
+      - 1
+      - 3
+      - 4
+    planet:
+      - jupiter
+    plant:
+      - apple
+      - aspen
+      - beech
+      - daisy
+      - walnut
+      - mistletoe
+      - oak
+      - olive
+      - poplar
+      - peppermint
+      - sage
+      - violet
+      - willow
+    weekday:
+      - thursday
+    zodiac:
+      - taurus
+  citation:
+    - kynes-correspondences

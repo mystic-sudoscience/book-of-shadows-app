@@ -1,0 +1,26 @@
+kore:
+  type: goddess
+  description: The name by which Demeter ’s daughter was known prior toher abduction by Hades; afterwards shewas known as Persephone
+  culture: Greek
+  properties:
+    - agriculture
+    - growth
+    - honor
+    - hope
+    - innocence
+    - life
+    - purity
+    - youth
+  correspondences:
+    element:
+      - earth
+    holiday:
+      - lughnasadh
+      - mabon
+      - twelfth night
+    season:
+      - spring
+    zodiac:
+      - virgo
+  citation:
+    - kynes-correspondences

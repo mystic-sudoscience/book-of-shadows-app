@@ -1,0 +1,77 @@
+boar:
+  type: mammal
+  energy:
+    - yang
+  properties:
+    - assertiveness
+    - authority
+    - battle/war
+    - challenges
+    - courage
+    - crossroads
+    - cunning
+    - danger
+    - death
+    - determination
+    - encouragement
+    - enmity
+    - face danger
+    - family
+    - fertility
+    - fidelity
+    - goodness
+    - healing
+    - honesty
+    - lust
+    - magic
+    - otherworld/underworld
+    - passion
+    - power
+    - prophecy
+    - prosperity
+    - protection
+    - strength
+    - truth
+    - warrior energy
+    - wealth
+  core properties:
+    - courage
+    - death
+    - determination
+    - fertility
+    - magic
+    - otherworld/underworld
+    - power
+    - prosperity
+    - protection
+    - strength
+    - truth
+    - wealth
+  notes:
+    - find truth
+    - spiritual authority
+  correspondences:
+    deity:
+      - arawn
+      - ares
+      - arianrhod
+      - artemis
+      - brahma
+      - cailleach bheur
+      - cernunnos
+      - freya
+      - freyr
+      - lugh
+      - manannan
+      - nut
+      - set
+      - vishnu
+    element:
+      - earth
+    holiday:
+      - samhain
+      - yule
+    plant:
+      - oak
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,26 @@
+bracken:
+  botanical name: Pteridium aquilinum
+  parts used: leaves
+  planet: mercury
+  element: air
+  moon: waxing
+  zodiac: gemini
+  chakra: third eye, heart
+  properties:
+    - healing
+    - weather
+    - dream work
+    - rain magic
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - do not take internally
+      - toxic to people, horses and livestock; destroys vitamin b1 and is carcinogenic with long-term eating
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - csu-poisonous-plants

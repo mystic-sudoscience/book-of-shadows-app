@@ -1,0 +1,21 @@
+penguin:
+  type: bird
+  properties:
+    - aggression
+    - astral realm
+    - balance
+    - dream work
+    - endurance
+    - family
+    - freedom
+    - independence
+    - inner strength
+    - love
+    - loyalty
+    - patience
+    - pleasure
+    - wisdom
+  notes:
+    - fatherhood
+  citation:
+    - kynes-correspondences

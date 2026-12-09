@@ -1,0 +1,31 @@
+khensu:
+  type: god
+  description: Moon god of healing and regeneration
+  culture: Egyptian
+  also known as:
+    - khonsu
+  properties:
+    - banish
+    - cycles
+    - healing
+    - inspiration
+    - light
+    - moon magic
+    - rebirth/renewal
+    - travel
+  correspondences:
+    imagery:
+      - baboon
+      - crocodile
+      - falcon
+    color:
+      - silver
+    number:
+      - 9
+    planet:
+      - moon
+      - saturn
+    plant:
+      - moonwort
+  citation:
+    - kynes-correspondences

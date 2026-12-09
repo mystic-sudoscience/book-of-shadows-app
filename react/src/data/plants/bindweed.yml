@@ -1,0 +1,24 @@
+bindweed:
+  botanical name: Ipomoea spp.
+  parts used: flowers, seeds
+  planet: saturn
+  element: water
+  moon: full
+  zodiac: scorpio
+  chakra: crown
+  properties:
+    - bind
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - leaves are nontoxic to humans but seeds are toxic
+      - toxic to horses, especially the seeds; long-term grazing causes colic
+  notes:
+    - morning glory
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - cunningham-herbs

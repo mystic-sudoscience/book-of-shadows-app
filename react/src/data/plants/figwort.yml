@@ -1,0 +1,43 @@
+figwort:
+  botanical name: Scrophularia nodosa, Scrophularia marilandica
+  planet: venus
+  element: water
+  properties:
+    - healing
+    - protection
+  toxicity:
+    notes:
+      - may cause ventricular tachycardia
+      - do not take with a heart condition
+      - contains cardioactive glycosides, which can interact with medicines
+  medicinal:
+    parts used: aerial parts
+    key constituents:
+      - iridoids
+      - aucubin
+      - harpagoside
+      - acetyl harpagide
+      - flavonoids
+      - cardioactive glycosides
+      - phenolic acids
+    herbal actions:
+      western:
+        - depurative
+        - diuretic
+        - antirheumatic
+    uses:
+      - eczema
+      - psoriasis
+      - burns
+      - cuts and scrapes
+      - hemorrhoids
+      - skin ulcers
+      - swelling
+      - intestinal parasites
+    preparations:
+      - infusion
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual

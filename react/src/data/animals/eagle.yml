@@ -1,0 +1,120 @@
+eagle:
+  type: bird
+  properties:
+    - activate/awaken
+    - adaptability
+    - authority
+    - awareness
+    - balance
+    - battle/war
+    - beauty
+    - changes
+    - clarity
+    - communication
+    - confidence
+    - connections
+    - cooperation
+    - courage
+    - creativity
+    - dignity
+    - enlightenment
+    - fear
+    - fidelity
+    - freedom
+    - goals
+    - grounding
+    - guidance
+    - healing
+    - illumination
+    - inspiration
+    - intuition
+    - karma
+    - knowledge
+    - life
+    - long-term goals
+    - longevity
+    - magic
+    - messages/omens
+    - motivation
+    - passion
+    - power
+    - prosperity
+    - psychic ability
+    - purification
+    - rebirth/renewal
+    - respect
+    - shamanic work
+    - shape shift
+    - sight
+    - spirits
+    - spirituality
+    - strength
+    - success
+    - support
+    - truth
+    - unity
+    - visions
+    - warrior energy
+    - wisdom
+  core properties:
+    - authority
+    - courage
+    - freedom
+    - healing
+    - illumination
+    - inspiration
+    - power
+    - rebirth/renewal
+    - sight
+    - spirituality
+    - strength
+    - wisdom
+  notes:
+    - connection with spirits
+    - connections between worlds
+    - controlled power
+    - hidden truth
+    - judicious communication
+    - opportunities
+    - shape shifting/shamanic work
+  correspondences:
+    imagery:
+      - griffin
+    deity:
+      - agni
+      - ares
+      - belenus
+      - isis
+      - jupiter
+      - justitia
+      - lugh
+      - odin
+      - pan
+      - zeus
+    direction:
+      - east
+      - north
+      - south
+      - west
+    element:
+      - air
+      - fire
+    holiday:
+      - hunting of the wren
+      - yule
+    planet:
+      - jupiter
+      - sun
+    season:
+      - summer
+    zodiac:
+      - aquarius
+      - gemini
+      - leo
+      - scorpio
+  varieties:
+    golden:
+      properties:
+        - peace
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,53 @@
+wren:
+  type: bird
+  properties:
+    - activate/awaken
+    - adaptability
+    - assertiveness
+    - confidence
+    - divination
+    - endurance
+    - family
+    - fear
+    - grounding
+    - happiness
+    - messages/omens
+    - mind
+    - overcome fear
+    - prophecy
+    - purification
+    - relationships
+    - spirits
+    - strength
+  core properties:
+    - activate/awaken
+    - adaptability
+    - confidence
+    - divination
+    - endurance
+    - family
+    - messages/omens
+    - prophecy
+  notes:
+    - no fear
+    - resourceful mind
+  correspondences:
+    deity:
+      - saturn
+    element:
+      - fire
+    holiday:
+      - hunting of the wren
+      - new year's day
+      - saturnalia
+      - summer solstice
+      - yule
+    planet:
+      - saturn
+      - sun
+    plant:
+      - oak
+    season:
+      - spring
+  citation:
+    - kynes-correspondences

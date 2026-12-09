@@ -1,0 +1,30 @@
+eryngo:
+  botanical name: Eryngium maritimum, Eryngium planum, Eryngium yuccifolium, Eryngium campestre, Eryngium foetidum
+  planet: venus
+  element: water
+  properties:
+    - attract luck
+    - peace
+    - love
+    - lust
+  medicinal:
+    botanical name: Eryngium maritimum, Eryngium campestre
+    parts used: root
+    key constituents:
+      - saponins
+      - coumarins
+      - flavonoids
+      - plant acids
+    herbal actions:
+      western:
+        - diuretic
+    uses:
+      - cystitis
+      - urethritis
+      - kidney stones
+      - enlarged prostate
+      - prostatitis
+      - chest complaints
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

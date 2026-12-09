@@ -1,0 +1,43 @@
+albatross:
+  type: bird
+  properties:
+    - adaptability
+    - afterlife
+    - astral realm
+    - beginnings
+    - challenges
+    - clarity
+    - creativity
+    - endings
+    - endurance
+    - freedom
+    - intuition
+    - messages/omens
+    - obstacles
+    - patience
+    - prophecy
+    - spiritual purification
+    - spirituality
+    - strength
+    - transformation
+    - travel
+  core properties:
+    - afterlife
+    - endurance
+    - freedom
+    - messages/omens
+    - prophecy
+    - spirituality
+    - transformation
+    - travel
+  notes:
+    - clarity over time
+    - quests
+  correspondences:
+    element:
+      - air
+      - water
+    zodiac:
+      - aquarius
+  citation:
+    - kynes-correspondences

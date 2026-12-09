@@ -1,0 +1,31 @@
+rye:
+  botanical name: Secale spp.
+  type: grain
+  planet: venus, earth
+  element: earth
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - fidelity
+    - love
+    - wealth
+  holiday:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    color:
+      - yellow
+    deity:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

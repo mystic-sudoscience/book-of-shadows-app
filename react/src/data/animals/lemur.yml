@@ -1,0 +1,18 @@
+lemur:
+  type: mammal
+  properties:
+    - clairaudience
+    - clarity
+    - concentration/focus
+    - knowledge
+    - memory/memories
+    - otherworld/underworld
+    - spirits
+    - travel
+    - visions
+  notes:
+    - knowledge of the unseen
+    - memory/memories of ancestors
+    - the otherworld/underworld. spirits of ancestors
+  citation:
+    - kynes-correspondences

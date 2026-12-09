@@ -1,0 +1,50 @@
+phoenix:
+  type: mythical
+  energy:
+    - yang
+  properties:
+    - beauty
+    - beginnings
+    - destruction
+    - endings
+    - happiness
+    - hope
+    - inner transformation
+    - knowledge
+    - longevity
+    - marriage
+    - otherworld/underworld
+    - rebirth/renewal
+    - self-improvement
+    - transformation
+  notes:
+    - happy marriage
+  correspondences:
+    color:
+      - red
+    deity:
+      - osiris
+      - quetzalcoatl
+      - ra
+      - shiva
+    direction:
+      - south
+    element:
+      - fire
+    metal:
+      - mercury
+    planet:
+      - sun
+    plant:
+      - cedar
+      - cinnamon
+    season:
+      - summer
+    time:
+      - dawn
+    zodiac:
+      - aquarius
+      - scorpio
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

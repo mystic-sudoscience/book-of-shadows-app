@@ -1,0 +1,89 @@
+witch grass:
+  botanical name: Elymus repens
+  planet: jupiter
+  element: earth, fire
+  zodiac: sagittarius, aries
+  chakra: root
+  properties:
+    - cheerfulness
+    - lust
+    - love
+    - banish
+    - happiness
+    - attraction
+    - break hexes
+    - luck
+    - exorcism
+    - set hexes
+    - protection
+  toxicity:
+    notes:
+      - avoid as a tea if pregnant
+      - avoid as a tea with kidney problems
+  notes:
+    - also known as couch grass, dog grass.
+  medicinal:
+    parts used: rhizome, root, seeds
+    key constituents:
+      - polysaccharides
+      - triticin
+      - volatile oil
+      - agropyrene
+      - mucilage
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - demulcent
+        - diaphoretic
+        - diuretic
+        - expectorant
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - salty
+          - sour
+          - sweet
+    uses:
+      - cystitis
+      - urethritis
+      - kidney stones
+      - enlarged prostate
+      - prostatitis
+      - peptic ulcers
+      - jaundice
+      - liver support
+    preparations:
+      - decoction
+      - poultice
+      - infusion
+      - tincture
+      - extract
+    dosage:
+      - tincture 1:5 in 40%, 5-15 ml 3 times a day
+      - fluid extract 1:1 in 25%, 3-8 ml 3 times a day
+      - infusion or decoction, 3-9 g dried root in 250 ml water, 3 times a day
+    safety:
+      - little safety data; avoid excessive amounts
+      - drink plenty of fluids while taking it
+    interactions:
+      - may add to diuretics and, in theory, deplete potassium with potassium-losing diuretics
+    contraindications:
+      - fluid retention from heart failure or kidney disease
+      - kidney failure or diabetes
+      - infusion not for children under 12; tincture and extract not for anyone under 18
+      - pregnancy, and breastfeeding unless guided by a practitioner
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - herbalreality-herbs
+    - gbif-backbone

@@ -1,0 +1,30 @@
+fumitory:
+  botanical name: Fumaria officinalis
+  planet: saturn
+  element: earth
+  properties:
+    - banish
+    - money
+    - exorcism
+  toxicity:
+    notes:
+      - toxic in excess
+      - use only under professional supervision
+  medicinal:
+    parts used: flowering aerial parts
+    key constituents:
+      - isoquinoline alkaloids
+      - flavonoids
+    herbal actions:
+      western:
+        - bitter
+        - hepatic
+        - cholagogue and choleretic
+        - diuretic
+        - laxative
+    uses:
+      - itchy skin
+      - eczema
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

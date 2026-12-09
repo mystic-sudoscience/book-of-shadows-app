@@ -1,0 +1,90 @@
+sheep:
+  type: mammal
+  properties:
+    - abundance
+    - balance
+    - beginnings
+    - confidence
+    - courage
+    - determination
+    - grief
+    - security
+    - sensitivity
+    - spirits
+    - support
+  correspondences:
+    deity:
+      - dumuzi
+      - hecate
+    holiday:
+      - imbolc
+    zodiac:
+      - aquarius
+      - pisces
+  varieties:
+    ewe:
+      properties:
+        - nurture
+    lamb:
+      properties:
+        - grief
+        - innocence
+        - rebirth/renewal
+        - youth
+      notes:
+        - quests for divine knowledge
+      correspondences:
+        deity:
+          - agni
+          - brigantia
+          - brigid
+          - dionysus
+        holiday:
+          - imbolc
+        planet:
+          - sun
+        season:
+          - spring
+    ram:
+      properties:
+        - fertility
+        - generosity
+        - healing
+        - imagination
+        - inspiration
+        - mind
+        - power
+        - warmth
+      notes:
+        - activate the mind
+      correspondences:
+        chakra:
+          - solar plexus
+        deity:
+          - agni
+          - amun
+          - ea
+          - hermes
+          - khnum
+          - osiris
+          - pan
+          - poseidon
+          - zeus
+          - jupiter
+        element:
+          - fire
+        holiday:
+          - ostara
+        planet:
+          - mars
+          - sun
+        season:
+          - spring
+        zodiac:
+          - aries
+    black:
+      correspondences:
+        deity:
+          - hades
+  citation:
+    - kynes-correspondences

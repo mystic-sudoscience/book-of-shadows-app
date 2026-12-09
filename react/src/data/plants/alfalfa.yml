@@ -1,0 +1,44 @@
+alfalfa:
+  botanical name: Medicago sativa
+  parts used: leaves, seeds, sprouts
+  planet: venus, jupiter
+  element: earth
+  zodiac: taurus
+  chakra: heart, third eye
+  properties:
+    - prosperity
+    - money
+    - abundance
+    - luck
+    - financial protection
+    - home
+    - blessings
+    - longevity
+  toxicity:
+    notes:
+      - do not take with warfarin
+      - avoid sprouted seeds when immunocompromised
+      - avoid large amounts if pregnant or with autoimmune disease
+  medicinal:
+    parts used: aerial parts, seeds, sprouting seeds
+    key constituents:
+      - isoflavones
+      - coumarins
+      - alkaloids
+      - vitamins
+      - porphyrins
+    herbal actions:
+      western:
+        - antihyperlipidaemic
+        - antihyperglycaemic
+        - emmenagogue
+        - anti-inflammatory
+        - diuretic
+    uses:
+      - high cholesterol
+      - menstrual problems
+      - menopausal symptoms
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary

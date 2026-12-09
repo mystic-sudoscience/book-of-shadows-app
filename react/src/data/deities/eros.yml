@@ -1,0 +1,32 @@
+eros:
+  type: god
+  description: God of love
+  culture: Greek
+  properties:
+    - creativity
+    - desire
+    - face danger
+    - love
+    - passion
+    - peace
+    - romance
+    - sensuality
+    - sex magic
+    - sexuality
+    - youth
+  correspondences:
+    imagery:
+      - hare
+    holiday:
+      - beltane
+      - imbolc
+    plant:
+      - apple
+      - myrtle
+      - rose
+    weekday:
+      - friday
+    zodiac:
+      - pisces
+  citation:
+    - kynes-correspondences

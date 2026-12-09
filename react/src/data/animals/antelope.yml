@@ -1,0 +1,60 @@
+antelope:
+  type: mammal
+  properties:
+    - action
+    - adaptability
+    - avert obstacles
+    - avoid danger
+    - changes
+    - clairvoyance
+    - clarity
+    - communication
+    - community
+    - confidence
+    - defense
+    - empathy
+    - energy
+    - family
+    - grace
+    - growth
+    - imagination
+    - intuition
+    - mind
+    - obstacles
+    - psychic ability
+    - skills
+  core properties:
+    - action
+    - adaptability
+    - avoid danger
+    - communication
+    - community
+    - confidence
+    - energy
+    - grace
+    - psychic ability
+    - skills
+  notes:
+    - active imagination
+    - gentleness
+    - think on your feet
+    - opportunities
+    - survival skills
+    - teach clairvoyance
+  correspondences:
+    chakra:
+      - crown
+      - third eye
+    deity:
+      - anubis
+      - brahma
+      - minerva
+      - set
+      - shiva
+    element:
+      - earth
+    season:
+      - autumn
+      - spring
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,59 @@
+amaterasu:
+  type: goddess
+  description: Goddess of the sun, agriculture, peace
+  culture: Buddhist, Shinto — Japan
+  also known as:
+    - ten-sho-dai-jin
+  properties:
+    - agriculture
+    - beauty
+    - compassion
+    - empathy
+    - fertility
+    - freedom
+    - goodness
+    - growth
+    - happiness
+    - life
+    - light
+    - love
+    - peace
+    - romance
+    - solar energy
+    - unity
+    - warmth
+    - wisdom
+    - wishes
+  core properties:
+    - agriculture
+    - beauty
+    - compassion
+    - life
+    - light
+    - peace
+    - solar energy
+    - warmth
+  notes:
+    - gentleness
+  correspondences:
+    imagery:
+      - chicken (rooster)
+      - crow
+      - pheasant
+      - raven
+    element:
+      - air
+      - fire
+    holiday:
+      - summer solstice
+    metal:
+      - brass
+      - gold
+    planet:
+      - sun
+    plant:
+      - heliotrope
+      - olive
+      - rice
+  citation:
+    - kynes-correspondences

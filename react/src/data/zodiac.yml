@@ -1,0 +1,510 @@
+aquarius:
+  properties:
+    - ambition
+    - charity
+    - community
+    - compassion
+    - cooperation
+    - creativity
+    - desire
+    - determination
+    - emotional stability
+    - freedom
+    - friendship
+    - gentleness
+    - healing
+    - honesty
+    - hope
+    - independence
+    - integrity
+    - intelligence
+    - light
+    - loyalty
+    - peace
+    - sensitivity
+    - spiritual community
+    - spirituality
+    - sympathy
+    - wisdom
+  core properties:
+    - community
+    - compassion
+    - freedom
+    - friendship
+    - healing
+    - honesty
+    - hope
+    - independence
+    - intelligence
+    - spirituality
+  correspondences:
+    holiday:
+      - imbolc
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+aries:
+  properties:
+    - action
+    - ambition
+    - anger
+    - assertiveness
+    - beginnings
+    - business
+    - confidence
+    - courage
+    - desire
+    - energy
+    - fear
+    - growth
+    - independence
+    - jealousy
+    - leadership
+    - light
+    - lust
+    - motivation
+    - needs
+    - obstacles
+    - optimism
+    - passion
+    - pleasure
+    - power
+    - pregnancy/childbirth
+    - rebirth/renewal
+    - virility
+    - vitality
+    - warmth
+  core properties:
+    - action
+    - ambition
+    - assertiveness
+    - beginnings
+    - confidence
+    - courage
+    - desire
+    - energy
+    - leadership
+    - passion
+  correspondences:
+    holiday:
+      - ostara
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+cancer:
+  properties:
+    - beginnings
+    - changes
+    - connections
+    - determination
+    - discipline
+    - emotions
+    - family
+    - home
+    - imagination
+    - introspection
+    - intuition
+    - love
+    - magic
+    - moods
+    - moon magic
+    - nurture
+    - protection
+    - psychic ability
+    - romance
+    - secrets
+    - sensitivity
+    - shyness
+    - subconscious
+    - support
+    - sympathy
+  core properties:
+    - emotions
+    - family
+    - home
+    - intuition
+    - love
+    - moon magic
+    - nurture
+    - protection
+    - psychic ability
+    - sensitivity
+  correspondences:
+    holiday:
+      - midsummer's eve
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+capricorn:
+  properties:
+    - accomplishment
+    - ambition
+    - beginnings
+    - challenges
+    - concentration/focus
+    - confidence
+    - cycles
+    - darkness
+    - death
+    - determination
+    - discipline
+    - endings
+    - grounding
+    - love
+    - lust
+    - manifestation
+    - negativity
+    - obstacles
+    - order/organize
+    - patience
+    - perseverance
+    - prosperity
+    - psychic ability
+    - responsibility
+    - skills
+    - stability
+    - stress
+    - willpower
+  core properties:
+    - accomplishment
+    - ambition
+    - beginnings
+    - determination
+    - discipline
+    - grounding
+    - patience
+    - prosperity
+    - responsibility
+    - stability
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+gemini:
+  properties:
+    - adaptability
+    - alert mind
+    - balance
+    - changes
+    - cleverness
+    - communication
+    - community
+    - creativity
+    - integrity
+    - intellectual
+    - intelligence
+    - knowledge
+    - money
+    - quick mind
+    - relationships
+    - self-expression
+    - truth
+  core properties:
+    - adaptability
+    - balance
+    - changes
+    - communication
+    - community
+    - intelligence
+    - knowledge
+    - relationships
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+leo:
+  properties:
+    - action
+    - affection
+    - ambition
+    - animal magic
+    - authority
+    - confidence
+    - courage
+    - creativity
+    - determination
+    - eloquence
+    - energy
+    - enlightenment
+    - enmity
+    - friendship
+    - generosity
+    - growth
+    - guardian
+    - guidance
+    - inspiration
+    - integrity
+    - jealousy
+    - leadership
+    - life
+    - light
+    - love
+    - loyalty
+    - passion
+    - pleasure
+    - power
+    - pride
+    - romance
+    - sex magic
+    - strength
+    - warmth
+    - willpower
+    - zest for life
+  core properties:
+    - authority
+    - confidence
+    - courage
+    - generosity
+    - leadership
+    - love
+    - loyalty
+    - passion
+    - power
+    - pride
+    - strength
+    - warmth
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+libra:
+  properties:
+    - attraction
+    - balance
+    - beauty
+    - business
+    - community
+    - fairness
+    - grace
+    - harmony
+    - justice
+    - love
+    - marriage
+    - relationships
+    - romance
+    - sensitivity
+    - sensuality
+    - unity
+  core properties:
+    - balance
+    - beauty
+    - harmony
+    - justice
+    - love
+    - marriage
+    - relationships
+    - romance
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+pisces:
+  properties:
+    - adaptability
+    - calm
+    - charity
+    - clarity
+    - community
+    - compassion
+    - creativity
+    - cycles
+    - death
+    - deceit
+    - dream work
+    - enchantment
+    - endings
+    - imagination
+    - justice
+    - kindness
+    - limitations/boundaries
+    - psychic ability
+    - romance
+    - secrets
+    - sensitivity
+    - sorrow
+    - spirituality
+    - unity
+  core properties:
+    - adaptability
+    - calm
+    - compassion
+    - dream work
+    - enchantment
+    - imagination
+    - kindness
+    - psychic ability
+    - sensitivity
+    - spirituality
+  correspondences:
+    holiday:
+      - ostara
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+sagittarius:
+  properties:
+    - animal magic
+    - beauty
+    - consciousness
+    - danger
+    - dream work
+    - energy
+    - enlightenment
+    - face danger
+    - fear
+    - freedom
+    - growth
+    - honesty
+    - improvement
+    - independence
+    - knowledge
+    - leadership
+    - optimism
+    - prophecy
+    - seek knowledge
+    - self-improvement
+    - sexuality
+    - spirituality
+    - travel
+    - truth
+    - unity
+  core properties:
+    - enlightenment
+    - freedom
+    - growth
+    - honesty
+    - knowledge
+    - optimism
+    - prophecy
+    - spirituality
+    - travel
+    - truth
+  correspondences:
+    holiday:
+      - yule
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+scorpio:
+  properties:
+    - authority
+    - changes
+    - clairvoyance
+    - control
+    - creativity
+    - darkness
+    - death
+    - desire
+    - destruction
+    - determination
+    - discipline
+    - distrust
+    - emotional rebirth/renewal
+    - energy
+    - healing
+    - introspection
+    - jealousy
+    - love
+    - loyalty
+    - lust
+    - otherworld/underworld
+    - passion
+    - power
+    - psychic ability
+    - rebirth/renewal
+    - revenge
+    - secrets
+    - senses
+    - sex magic
+    - sexuality
+    - spirituality
+    - stress
+    - success
+    - transformation
+    - truth
+    - willpower
+  core properties:
+    - death
+    - determination
+    - loyalty
+    - otherworld/underworld
+    - passion
+    - power
+    - psychic ability
+    - rebirth/renewal
+    - secrets
+    - sexuality
+    - transformation
+    - willpower
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+taurus:
+  properties:
+    - affection
+    - beauty
+    - connect with earth energies
+    - dedication/devotion
+    - determination
+    - endurance
+    - grounding
+    - jealousy
+    - logic/logical mind
+    - love
+    - lust
+    - money
+    - order/organize
+    - passion
+    - patience
+    - protection
+    - security
+    - senses
+    - sensuality
+    - sex magic
+    - sexuality
+    - stability
+    - strength
+    - vitality
+    - wealth
+  core properties:
+    - beauty
+    - determination
+    - grounding
+    - love
+    - money
+    - patience
+    - security
+    - sensuality
+    - stability
+    - wealth
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+virgo:
+  properties:
+    - abundance
+    - agriculture
+    - analytical mind
+    - business success
+    - consciousness
+    - cycles
+    - destiny
+    - endings
+    - female power
+    - grounding
+    - independence
+    - love
+    - nurture
+    - order/organize
+    - purification
+    - sexuality
+    - shyness
+    - well-being
+  core properties:
+    - abundance
+    - agriculture
+    - consciousness
+    - grounding
+    - nurture
+    - order/organize
+    - purification
+    - well-being
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

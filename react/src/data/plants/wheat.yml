@@ -1,0 +1,38 @@
+wheat:
+  botanical name: Triticum spp.
+  type: grain
+  planet: venus, earth
+  element: earth
+  properties:
+    - abundance
+    - blessings
+    - death
+    - fertility
+    - life
+    - money
+    - purity
+    - rebirth/renewal
+    - wealth
+    - animals
+    - cycles
+  holiday:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    color:
+      - yellow
+    deity:
+      - bertha
+      - byelobog
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+      - osiris
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - johnson-mystical-stitches

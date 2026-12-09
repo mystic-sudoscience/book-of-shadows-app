@@ -1,0 +1,33 @@
+griffin:
+  type: mythical
+  properties:
+    - alert mind
+    - connections
+    - courage
+    - death
+    - dignity
+    - financial protection
+    - guardian
+    - heaven and earth
+    - life
+    - obstacles
+    - protection
+    - strength
+    - wisdom
+  notes:
+    - connection between earth and heaven
+    - connection between life and death
+  correspondences:
+    imagery:
+      - eagle
+      - lion
+      - vulture
+    deity:
+      - apollo
+      - dionysus
+      - nemesis
+    planet:
+      - sun
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

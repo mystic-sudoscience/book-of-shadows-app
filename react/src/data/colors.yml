@@ -1,0 +1,1141 @@
+aqua:
+  properties:
+    - compassion
+    - gentleness
+    - harmony
+  citation:
+    - kynes-correspondences
+black:
+  properties:
+    - acceptance
+    - afterlife
+    - anger
+    - authority
+    - banish
+    - beginnings
+    - bind
+    - black magic
+    - break hexes
+    - challenges
+    - changes
+    - control
+    - creativity
+    - crossroads
+    - darkness
+    - death
+    - deceit
+    - deepen spirituality
+    - defense
+    - determination
+    - discipline
+    - divination
+    - dream work
+    - endings
+    - enmity
+    - envy
+    - fear
+    - fertility
+    - grief
+    - grounding
+    - justice
+    - karma
+    - knowledge
+    - life
+    - limitations/boundaries
+    - loss
+    - magic
+    - mind
+    - negativity
+    - night magic
+    - nightmares
+    - otherworld/underworld
+    - protection
+    - psychic ability
+    - quiet power
+    - rebirth/renewal
+    - receptive energy
+    - release
+    - revenge
+    - reversal
+    - secrets
+    - security
+    - set hexes
+    - sleep
+    - transformation
+    - truth
+    - wisdom
+    - witches/witchcraft
+  core properties:
+    - banish
+    - bind
+    - break hexes
+    - death
+    - divination
+    - grounding
+    - magic
+    - negativity
+    - protection
+    - rebirth/renewal
+    - secrets
+    - set hexes
+  correspondences:
+    holiday:
+      - samhain
+  citation:
+    - kynes-correspondences
+blue:
+  properties:
+    - angel magic
+    - astral realm
+    - awareness
+    - business
+    - changes
+    - clarity
+    - communication
+    - consecrate/bless
+    - dream work
+    - energy
+    - fidelity
+    - forgiveness
+    - freedom
+    - friendship
+    - goodness
+    - hearing
+    - higher wisdom
+    - home
+    - honor
+    - hope
+    - integrity
+    - intelligence
+    - intuition
+    - justice
+    - knowledge
+    - life
+    - light
+    - loneliness
+    - mind
+    - nightmares
+    - obstacles
+    - optimism
+    - order/organize
+    - pregnancy/childbirth
+    - prosperity
+    - protection
+    - receptive energy
+    - relationships
+    - sensitivity
+    - skills
+    - sleep
+    - spirituality
+    - stress
+    - transformation
+    - truth
+    - visions
+  core properties:
+    - astral realm
+    - awareness
+    - business
+    - changes
+    - communication
+    - dream work
+    - fidelity
+    - forgiveness
+    - protection
+    - sleep
+    - spirituality
+    - truth
+  shades:
+    dark:
+      properties:
+        - fertility
+        - guardian
+        - guidance
+        - harmony
+        - luck
+        - negativity
+        - night magic
+        - occult power
+        - purpose
+    light:
+      properties:
+        - calm
+        - dedication/devotion
+        - emotions
+        - happiness
+        - harmony
+        - inspiration
+        - kindness
+        - patience
+        - well-being
+      correspondences:
+        holiday:
+          - ostara
+    midnight:
+      properties:
+        - darkness
+    royal:
+      properties:
+        - confidence
+        - happiness
+        - increase
+        - influence
+        - loyalty
+        - psychic ability
+        - purification
+        - strength
+  correspondences:
+    holiday:
+      - mabon
+      - summer solstice
+  citation:
+    - kynes-correspondences
+brown:
+  properties:
+    - agriculture
+    - animal magic
+    - balance
+    - beginnings
+    - concentration/focus
+    - courage
+    - decisions
+    - energy
+    - family
+    - fear
+    - friendship
+    - grounding
+    - guardian
+    - guidance
+    - healing
+    - home
+    - honesty
+    - increase
+    - influence
+    - justice
+    - longevity
+    - loss
+    - money
+    - nurture
+    - order/organize
+    - protect familiars and pets
+    - rebirth/renewal
+    - stability
+    - stress
+    - success
+    - travel
+    - truth
+  core properties:
+    - agriculture
+    - animal magic
+    - balance
+    - concentration/focus
+    - family
+    - friendship
+    - grounding
+    - healing
+    - home
+    - money
+    - nurture
+    - stability
+  correspondences:
+    holiday:
+      - earth day
+      - mabon
+  citation:
+    - kynes-correspondences
+copper:
+  properties:
+    - business
+    - energy
+    - goals
+    - money
+    - professional growth
+  citation:
+    - kynes-correspondences
+crimson:
+  properties:
+    - empathy
+    - grief
+  citation:
+    - kynes-correspondences
+gold:
+  properties:
+    - abundance
+    - astral realm
+    - attraction
+    - beauty
+    - confidence
+    - consciousness
+    - consecrate/bless
+    - creativity
+    - dispel darkness
+    - divination
+    - divine connections
+    - expand awareness
+    - friendship
+    - happiness
+    - healing
+    - home
+    - illumination
+    - increase
+    - influence
+    - intuition
+    - knowledge
+    - light
+    - money
+    - power
+    - prosperity
+    - protection
+    - security
+    - skills
+    - solar energy
+    - strength
+    - stress
+    - success
+    - wealth
+    - well-being
+    - wisdom
+  core properties:
+    - abundance
+    - astral realm
+    - confidence
+    - healing
+    - money
+    - power
+    - prosperity
+    - protection
+    - solar energy
+    - success
+    - wealth
+    - wisdom
+  correspondences:
+    holiday:
+      - lughnasadh
+      - mabon
+      - summer solstice
+      - yule
+  citation:
+    - kynes-correspondences
+gray:
+  properties:
+    - authority
+    - balance
+    - challenges
+    - dream work
+    - endings
+    - energy
+    - imagination
+    - influence
+    - learning
+    - loneliness
+    - loss
+    - negativity
+    - otherworld/underworld
+    - patience
+    - peace
+    - psychic protection
+    - quests
+    - secrets
+    - sorrow
+    - spirits
+    - spiritual protection
+    - stability
+    - visions
+    - wisdom
+  core properties:
+    - authority
+    - balance
+    - endings
+    - otherworld/underworld
+    - peace
+    - psychic protection
+    - secrets
+    - spiritual protection
+    - stability
+    - wisdom
+  shades:
+    dark:
+      properties:
+        - enmity
+  citation:
+    - kynes-correspondences
+green:
+  properties:
+    - abundance
+    - acceptance
+    - accomplishment
+    - action
+    - adaptability
+    - agriculture
+    - attraction
+    - balance
+    - banish
+    - beauty
+    - business
+    - challenges
+    - changes
+    - charity
+    - community
+    - compassion
+    - courage
+    - creativity
+    - deceit
+    - emotional balance
+    - energy
+    - enmity
+    - envy
+    - fairness
+    - faith
+    - favors
+    - fertility
+    - generosity
+    - goodness
+    - grounding
+    - growth
+    - healing
+    - home
+    - independence
+    - justice
+    - kindness
+    - life
+    - longevity
+    - love
+    - luck
+    - marriage
+    - money
+    - nature spirits
+    - nurture
+    - optimism
+    - peace
+    - prosperity
+    - protection
+    - rebirth/renewal
+    - receptive energy
+    - relationships
+    - self-improvement
+    - sight
+    - sleep
+    - strength
+    - stress
+    - success
+    - sympathy
+    - trust
+    - wealth
+    - well-being
+    - wisdom
+    - youth
+  core properties:
+    - abundance
+    - agriculture
+    - fertility
+    - growth
+    - healing
+    - love
+    - luck
+    - money
+    - nature spirits
+    - prosperity
+    - success
+    - wealth
+  shades:
+    blue-green:
+      properties:
+        - calm
+    dark:
+      properties:
+        - ambition
+        - jealousy
+    sea:
+      properties:
+        - harmony
+        - influence
+  correspondences:
+    holiday:
+      - beltane
+      - earth day
+      - imbolc
+      - ostara
+      - summer solstice
+      - yule
+  citation:
+    - kynes-correspondences
+indigo:
+  properties:
+    - ambition
+    - ancestral connections
+    - awareness
+    - balance
+    - clairvoyance
+    - clarity
+    - clear sight
+    - communicate with spirits
+    - connections
+    - consciousness
+    - contact spirits
+    - dignity
+    - discipline
+    - divination
+    - endurance
+    - fear
+    - honesty
+    - karma
+    - karmic balance
+    - marriage
+    - quests
+    - rebirth/renewal
+    - relationships
+    - self-improvement
+    - spiritual balance
+    - stress
+    - success
+    - truth
+  core properties:
+    - awareness
+    - clairvoyance
+    - clarity
+    - consciousness
+    - contact spirits
+    - dignity
+    - divination
+    - karma
+    - spiritual balance
+    - truth
+  citation:
+    - kynes-correspondences
+lavender:
+  properties:
+    - consecrate/bless
+    - dignity
+    - divination
+    - dream work
+    - gentleness
+    - insight
+    - integrity
+    - intelligence
+    - introspection
+    - marriage
+    - otherworld/underworld
+    - peace
+    - psychic ability
+    - purification
+    - sensitivity
+    - sex magic
+    - spiritual protection
+    - spirituality
+  core properties:
+    - consecrate/bless
+    - divination
+    - dream work
+    - peace
+    - psychic ability
+    - purification
+    - spiritual protection
+    - spirituality
+  citation:
+    - kynes-correspondences
+mauve:
+  properties:
+    - love
+    - sexuality
+  citation:
+    - kynes-correspondences
+orange:
+  properties:
+    - abundance
+    - action
+    - adaptability
+    - affection
+    - ambition
+    - attraction
+    - authority
+    - balance
+    - beginnings
+    - business
+    - changes
+    - communication
+    - confidence
+    - control
+    - courage
+    - creativity
+    - discipline
+    - encouragement
+    - energy
+    - fear
+    - freedom
+    - goals
+    - goodness
+    - healing
+    - home
+    - illumination
+    - integrity
+    - intelligence
+    - justice
+    - kindness
+    - life
+    - luck
+    - memory/memories
+    - mind
+    - money
+    - needs
+    - optimism
+    - order/organize
+    - pleasure
+    - power
+    - pride
+    - reconciliation
+    - relationships
+    - reversal
+    - stimulation
+    - strength
+    - stress
+    - success
+    - support
+    - transformation
+    - travel
+    - warmth
+    - well-being
+  core properties:
+    - abundance
+    - ambition
+    - attraction
+    - business
+    - confidence
+    - courage
+    - creativity
+    - encouragement
+    - energy
+    - luck
+    - stimulation
+    - success
+  correspondences:
+    holiday:
+      - beltane
+      - lughnasadh
+      - mabon
+      - samhain
+  citation:
+    - kynes-correspondences
+peach:
+  properties:
+    - adaptability
+    - beauty
+    - communication
+    - confidence
+    - encouragement
+    - happiness
+    - strength
+  citation:
+    - kynes-correspondences
+pink:
+  properties:
+    - acceptance
+    - activate/awaken
+    - affection
+    - angel magic
+    - anxiety
+    - attraction
+    - balance
+    - beauty
+    - compassion
+    - creativity
+    - cycles
+    - fidelity
+    - generosity
+    - gentleness
+    - happiness
+    - harmony
+    - healing
+    - honor
+    - increase
+    - inspiration
+    - intuition
+    - life
+    - love
+    - marriage
+    - morality
+    - nurture
+    - passion
+    - peace
+    - relationships
+    - romance
+    - security
+    - self-improvement
+    - sensuality
+    - sorrow
+    - stress
+    - sympathy
+    - unity
+    - warmth
+    - well-being
+    - youth
+  core properties:
+    - acceptance
+    - activate/awaken
+    - affection
+    - anxiety
+    - beauty
+    - compassion
+    - harmony
+    - healing
+    - love
+    - nurture
+    - peace
+    - romance
+  shades:
+    pale:
+      properties:
+        - calm
+  correspondences:
+    holiday:
+      - imbolc
+      - ostara
+  citation:
+    - kynes-correspondences
+purple:
+  properties:
+    - accomplishment
+    - astral realm
+    - authority
+    - awareness
+    - banish
+    - blessings
+    - clairvoyance
+    - consciousness
+    - consecrate/bless
+    - contact spirits
+    - dedication/devotion
+    - deepen spirituality
+    - dignity
+    - discipline
+    - divination
+    - enlightenment
+    - freedom
+    - growth
+    - healing
+    - home
+    - independence
+    - influence
+    - inspiration
+    - integrity
+    - intelligence
+    - intuition
+    - justice
+    - listening
+    - luck
+    - manifestation
+    - negativity
+    - optimism
+    - passion
+    - power
+    - prophecy
+    - protection
+    - psychic ability
+    - purification
+    - release
+    - security
+    - self-improvement
+    - sex magic
+    - skills
+    - sorrow
+    - stress
+    - success
+    - transformation
+    - truth
+    - visions
+    - wealth
+    - wisdom
+  core properties:
+    - accomplishment
+    - authority
+    - consecrate/bless
+    - dignity
+    - divination
+    - enlightenment
+    - healing
+    - power
+    - protection
+    - psychic ability
+    - success
+    - wisdom
+  shades:
+    dark:
+      properties:
+        - black magic
+        - death
+        - grief
+  correspondences:
+    holiday:
+      - lughnasadh
+  citation:
+    - kynes-correspondences
+red:
+  properties:
+    - action
+    - ambition
+    - assertiveness
+    - attachments
+    - battle/war
+    - break hexes
+    - changes
+    - concentration/focus
+    - courage
+    - creativity
+    - crossroads
+    - danger
+    - death
+    - desire
+    - destruction
+    - determination
+    - encouragement
+    - energy
+    - enmity
+    - face danger
+    - fertility
+    - freedom
+    - guidance
+    - healing
+    - justice
+    - leadership
+    - life
+    - longevity
+    - love
+    - loyalty
+    - lust
+    - marriage
+    - messages/omens
+    - motivation
+    - otherworld/underworld
+    - passion
+    - power
+    - pregnancy/childbirth
+    - protection
+    - provoke anger
+    - rebirth/renewal
+    - receptive energy
+    - relationships
+    - reversal
+    - romance
+    - sex magic
+    - sexual energy
+    - sexuality
+    - stimulation
+    - strength
+    - taste
+    - truth
+    - willpower
+    - wisdom
+    - wishes
+  core properties:
+    - action
+    - courage
+    - desire
+    - energy
+    - love
+    - lust
+    - passion
+    - power
+    - protection
+    - sexuality
+    - strength
+    - willpower
+  correspondences:
+    holiday:
+      - beltane
+      - summer solstice
+      - yule
+  citation:
+    - kynes-correspondences
+rose:
+  properties:
+    - activate/awaken
+    - enlightenment
+    - friendship
+    - honor
+    - love
+    - morality
+    - passion
+    - patience
+    - peace
+    - romance
+    - well-being
+    - youth
+  citation:
+    - kynes-correspondences
+silver:
+  properties:
+    - ambition
+    - astral realm
+    - awareness
+    - beginnings
+    - challenges
+    - clairvoyance
+    - clarity
+    - communicate with ancestors
+    - consciousness
+    - creativity
+    - defense
+    - divination
+    - dream work
+    - enchantment
+    - energy
+    - fame
+    - healing
+    - influence
+    - insight
+    - inspiration
+    - intuition
+    - money
+    - moon magic
+    - negativity
+    - power
+    - protection
+    - psychic ability
+    - psychic energy
+    - psychic protection
+    - purification
+    - purity
+    - spiritual protection
+    - spirituality
+    - stability
+    - stress
+    - success
+  core properties:
+    - clairvoyance
+    - divination
+    - dream work
+    - enchantment
+    - healing
+    - intuition
+    - money
+    - moon magic
+    - protection
+    - psychic ability
+    - purification
+    - spirituality
+  correspondences:
+    holiday:
+      - yule
+  citation:
+    - kynes-correspondences
+turquoise:
+  properties:
+    - balance
+    - creativity
+    - growth
+    - healing
+    - peace
+    - prosperity
+  citation:
+    - kynes-correspondences
+violet:
+  properties:
+    - anger
+    - astral realm
+    - awareness
+    - clarity
+    - concentration/focus
+    - connect with higher self
+    - connections
+    - creativity
+    - divination
+    - healing
+    - insight
+    - inspiration
+    - introspection
+    - intuition
+    - manifestation
+    - motivation
+    - peace
+    - power
+    - protection
+    - psychic ability
+    - purification
+    - security
+    - self-improvement
+    - sensitivity
+    - skills
+    - sorrow
+    - spirituality
+    - stress
+    - success
+    - transformation
+    - truth
+    - well-being
+    - wisdom
+  core properties:
+    - healing
+    - insight
+    - inspiration
+    - peace
+    - power
+    - protection
+    - psychic ability
+    - purification
+    - spirituality
+    - transformation
+    - truth
+    - wisdom
+  correspondences:
+    holiday:
+      - mabon
+  citation:
+    - kynes-correspondences
+white:
+  properties:
+    - activate/awaken
+    - angel magic
+    - astral realm
+    - balance
+    - battle/war
+    - beginnings
+    - blessings
+    - calm
+    - changes
+    - clarity
+    - compassion
+    - concentration/focus
+    - consciousness
+    - consecrate/bless
+    - creativity
+    - death
+    - divination
+    - divine/higher power
+    - enchantment
+    - endings
+    - enlightenment
+    - fidelity
+    - gratitude
+    - grounding
+    - guardian
+    - guidance
+    - happiness
+    - harmony
+    - healing
+    - hope
+    - innocence
+    - inspiration
+    - life
+    - light
+    - love
+    - moon magic
+    - nightmares
+    - optimism
+    - otherworld/underworld
+    - passion
+    - peace
+    - protection
+    - psychic ability
+    - purification
+    - purity
+    - receptive energy
+    - self-improvement
+    - sexuality
+    - sight
+    - spirits
+    - spiritual protection
+    - spirituality
+    - strength
+    - truth
+    - unity
+    - visions
+    - willpower
+  core properties:
+    - blessings
+    - consecrate/bless
+    - divination
+    - healing
+    - innocence
+    - moon magic
+    - peace
+    - protection
+    - purification
+    - purity
+    - spirituality
+    - truth
+  correspondences:
+    holiday:
+      - imbolc
+  citation:
+    - kynes-correspondences
+yellow:
+  properties:
+    - action
+    - astral realm
+    - awareness
+    - changes
+    - cheerfulness
+    - clairvoyance
+    - clarity
+    - comfort
+    - communication
+    - community
+    - concentration/focus
+    - consecrate/bless
+    - contact spirits
+    - creativity
+    - deceit
+    - dedication/devotion
+    - divine/higher power
+    - dream work
+    - energy
+    - fairness
+    - faith
+    - friendship
+    - gentleness
+    - grounding
+    - happiness
+    - home
+    - imagination
+    - inspiration
+    - integrity
+    - intelligence
+    - intuition
+    - knowledge
+    - learning
+    - light
+    - memory/memories
+    - mind
+    - nurture
+    - optimism
+    - protection
+    - psychic ability
+    - purification
+    - self-improvement
+    - shyness
+    - skills
+    - smell
+    - solar energy
+    - stimulation
+    - support
+    - visions
+    - warmth
+    - willpower
+    - wisdom
+    - wishes
+  core properties:
+    - action
+    - astral realm
+    - cheerfulness
+    - clarity
+    - communication
+    - creativity
+    - energy
+    - inspiration
+    - intelligence
+    - memory/memories
+    - mind
+    - solar energy
+  shades:
+    yellow-green:
+      properties:
+        - anger
+        - jealousy
+        - prosperity
+  correspondences:
+    holiday:
+      - beltane
+      - imbolc
+      - lughnasadh
+      - mabon
+      - ostara
+  citation:
+    - kynes-correspondences

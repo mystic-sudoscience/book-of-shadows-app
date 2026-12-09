@@ -1,0 +1,21 @@
+meadowlark:
+  type: bird
+  properties:
+    - cheerfulness
+    - clarity
+    - grounding
+    - happiness
+    - imagination
+    - introspection
+    - intuition
+    - luck
+    - self-improvement
+  correspondences:
+    holiday:
+      - summer solstice
+    planet:
+      - moon
+    season:
+      - summer
+  citation:
+    - kynes-correspondences

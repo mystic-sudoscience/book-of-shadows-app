@@ -1,0 +1,36 @@
+don:
+  type: goddess
+  description: Great mother goddess; mother of Arianrhod and Gwydion
+  culture: Celtic — Wales, England
+  properties:
+    - authority
+    - communication
+    - enchantment
+    - fertility
+    - goodness
+    - inspiration
+    - knowledge
+    - provide comfort
+    - skills
+  correspondences:
+    color:
+      - black
+      - indigo
+    crystal:
+      - jet
+      - onyx
+    direction:
+      - west
+    holiday:
+      - beltane
+    metal:
+      - lead
+    planet:
+      - saturn
+    plant:
+      - oak
+      - yew
+    tarot:
+      - empress
+  citation:
+    - kynes-correspondences

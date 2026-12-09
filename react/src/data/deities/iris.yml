@@ -1,0 +1,41 @@
+iris:
+  type: goddess
+  description: Goddess of the rainbow
+  culture: Greek
+  properties:
+    - communication
+    - discipline
+    - emotions
+    - energy
+    - kindness
+    - messages/omens
+    - shamanic work
+    - support
+    - weather
+  notes:
+    - gentleness
+    - rainbows
+  correspondences:
+    imagery:
+      - bee
+      - peacock
+    color:
+      - blue
+      - green
+      - indigo
+      - orange
+      - red
+      - violet
+      - yellow
+    crystal:
+      - obsidian (rainbow)
+    holiday:
+      - ostara
+    plant:
+      - iris
+      - orris
+      - wormwood
+    zodiac:
+      - virgo
+  citation:
+    - kynes-correspondences

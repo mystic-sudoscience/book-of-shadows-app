@@ -1,0 +1,42 @@
+chalchiuhtlicue:
+  type: goddess
+  description: Goddess of the east and water
+  culture: Aztec — Mexico
+  properties:
+    - beauty
+    - beginnings
+    - community
+    - face danger
+    - fertility
+    - love
+    - marriage
+    - protection
+    - purification
+    - spirits
+    - storms
+    - weather
+    - youth
+  notes:
+    - general weather
+    - protection of newborns
+  correspondences:
+    imagery:
+      - frog
+      - mushroom
+      - scallop
+      - snake
+    color:
+      - blue
+      - white
+    crystal:
+      - jade
+      - turquoise
+    direction:
+      - east
+    element:
+      - water
+    plant:
+      - amaranth
+      - reed
+  citation:
+    - kynes-correspondences

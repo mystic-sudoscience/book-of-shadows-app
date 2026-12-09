@@ -1,0 +1,43 @@
+selene:
+  type: goddess
+  description: Moon goddess
+  culture: Greek
+  properties:
+    - beauty
+    - calm
+    - cycles
+    - dream work
+    - enchantment
+    - light
+    - magic
+    - moon magic
+    - nightmares
+    - sleep
+    - youth
+  notes:
+    - general magic
+  correspondences:
+    imagery:
+      - cattle (ox)
+      - horse
+    color:
+      - silver
+    crystal:
+      - moonstone
+      - selenite
+    holiday:
+      - imbolc
+    metal:
+      - iron
+      - silver
+    number:
+      - 9
+    planet:
+      - moon
+    plant:
+      - moonwort
+      - rowan
+    weekday:
+      - monday
+  citation:
+    - kynes-correspondences

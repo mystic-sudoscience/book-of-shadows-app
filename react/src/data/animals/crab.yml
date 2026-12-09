@@ -1,0 +1,41 @@
+crab:
+  type: marine life
+  properties:
+    - adaptability
+    - clarity
+    - community
+    - creativity
+    - dream work
+    - emotions
+    - growth
+    - luck
+    - moon magic
+    - protection
+    - rebirth/renewal
+    - self-improvement
+    - sensitivity
+    - shyness
+    - wishes
+  core properties:
+    - adaptability
+    - emotions
+    - growth
+    - luck
+    - moon magic
+    - protection
+    - rebirth/renewal
+    - sensitivity
+  notes:
+    - protection of the home
+  correspondences:
+    holiday:
+      - summer solstice
+    planet:
+      - moon
+      - sun
+    tarot:
+      - moon
+    zodiac:
+      - cancer
+  citation:
+    - kynes-correspondences

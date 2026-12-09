@@ -1,0 +1,38 @@
+monkey:
+  type: mammal
+  properties:
+    - adaptability
+    - changes
+    - cheerfulness
+    - cleverness
+    - communication
+    - cunning
+    - family
+    - imagination
+    - pleasure
+    - pregnancy/childbirth
+    - protection
+    - self-improvement
+    - skills
+    - success
+    - well-being
+    - wisdom
+  core properties:
+    - adaptability
+    - cleverness
+    - communication
+    - cunning
+    - family
+    - imagination
+    - skills
+    - success
+  correspondences:
+    deity:
+      - hanuman
+      - hermes
+    planet:
+      - sun
+    zodiac:
+      - sagittarius
+  citation:
+    - kynes-correspondences

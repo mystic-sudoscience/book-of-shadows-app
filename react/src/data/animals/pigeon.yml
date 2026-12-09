@@ -1,0 +1,38 @@
+pigeon:
+  type: bird
+  properties:
+    - communication
+    - death
+    - energy
+    - family
+    - fertility
+    - home
+    - innocence
+    - love
+    - loyalty
+    - luck
+    - messages/omens
+    - peace
+    - reversal
+    - romance
+    - security
+    - shyness
+  core properties:
+    - communication
+    - family
+    - fertility
+    - home
+    - love
+    - loyalty
+    - messages/omens
+    - peace
+  notes:
+    - archetypal energy
+    - communication between worlds
+    - fatherhood
+    - gentleness
+  correspondences:
+    deity:
+      - perun
+  citation:
+    - kynes-correspondences

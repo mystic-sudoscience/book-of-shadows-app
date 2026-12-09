@@ -1,0 +1,84 @@
+owl:
+  type: bird
+  properties:
+    - affection
+    - agriculture
+    - astral realm
+    - authority
+    - awareness
+    - clairaudience
+    - clairvoyance
+    - clarity
+    - connections
+    - consciousness
+    - darkness
+    - death
+    - determination
+    - enlightenment
+    - fear
+    - fertility
+    - freedom
+    - guardian
+    - guidance
+    - hidden or secret knowledge
+    - higher wisdom
+    - insight
+    - knowledge
+    - life
+    - magic
+    - moon magic
+    - negativity
+    - night magic
+    - otherworld/underworld
+    - patience
+    - prophecy
+    - psychic ability
+    - purification
+    - rebirth/renewal
+    - secrets
+    - shape shift
+    - sight
+    - sleep
+    - support
+    - truth
+    - wisdom
+    - witches/witchcraft
+  core properties:
+    - clairvoyance
+    - death
+    - insight
+    - magic
+    - moon magic
+    - night magic
+    - otherworld/underworld
+    - prophecy
+    - psychic ability
+    - rebirth/renewal
+    - secrets
+    - wisdom
+  notes:
+    - connection between seen and unseen
+    - extract secrets
+    - intuitive knowledge
+  varieties:
+    barn:
+      properties:
+        - death
+    burrowing:
+      properties:
+        - grounding
+        - guidance
+        - pregnancy/childbirth
+    long-eared:
+      properties:
+        - assertiveness
+        - defense
+    screech:
+      properties:
+        - afterlife
+    white:
+      properties:
+        - mind
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

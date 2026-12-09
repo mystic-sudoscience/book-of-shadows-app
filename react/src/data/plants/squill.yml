@@ -1,0 +1,57 @@
+squill:
+  botanical name: Drimia maritima
+  parts used: flowers, leaves, bulbs
+  planet: mars
+  element: fire
+  moon: waning
+  zodiac: leo
+  chakra: solar plexus
+  properties:
+    - money
+    - protection
+    - break hexes
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - wear gloves when handling
+      - toxic
+      - use only under professional supervision
+      - contains cardiac glycosides and scillaren a, which are toxic
+      - contains cardiac glycosides, which can interact with medicines
+      - contains cardiac glycosides, which are toxic to dogs, cats, horses and livestock
+  medicinal:
+    restriction: practitioner only
+    parts used: bulb
+    key constituents:
+      - cardiac glycosides
+      - scillaren a
+      - flavonoids
+      - stigmasterol
+      - anthocyanidins
+      - mucilage
+    herbal actions:
+      western:
+        - diuretic
+        - cardiotonic
+        - expectorant
+    uses:
+      - fluid retention
+      - heart failure
+      - coughs
+    safety:
+      - toxic; use only under professional supervision
+      - wear gloves when handling
+    interactions:
+      - its cardiac glycosides can interact with medicines
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual
+    - pubchem
+    - gbif-backbone

@@ -1,0 +1,66 @@
+hydrangea:
+  botanical name: Hydrangea arborescens
+  parts used: flowers
+  planet: moon, jupiter, neptune
+  element: water
+  moon: full
+  zodiac: scorpio, cancer, pisces
+  chakra: heart, third eye
+  properties:
+    - break hexes
+    - dream work
+    - express emotions
+    - fidelity
+    - love
+    - protection
+    - psychic ability
+    - psychic growth
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - wear gloves when handling
+      - do not take internally except under professional supervision
+      - avoid if pregnant
+      - avoid if nursing
+      - contains the cyanogenic glycoside hydrangein, which is toxic in large amounts
+      - contains the cyanogenic glycoside hydrangein, which is toxic to livestock
+      - contains the cyanogenic glycoside hydrangein, which is toxic to horses in large amounts
+  notes:
+    - also known as wild hydrangea, seven barks.
+  medicinal:
+    restriction: practitioner only
+    parts used: root
+    key constituents:
+      - flavonoids
+      - cyanogenic glycoside hydrangein
+      - saponins
+      - volatile oil
+    herbal actions:
+      western:
+        - diuretic
+    uses:
+      - kidney stones
+      - bladder stones
+      - cystitis
+      - urethritis
+      - enlarged prostate
+      - prostatitis
+      - urinary problems
+      - prostate problems
+    safety:
+      - do not take internally except under professional supervision
+      - toxic in large amounts
+      - wear gloves when handling
+    contraindications:
+      - pregnancy and breastfeeding
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - csu-poisonous-plants
+    - aspca-plants

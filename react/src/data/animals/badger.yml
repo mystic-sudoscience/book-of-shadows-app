@@ -1,0 +1,57 @@
+badger:
+  type: mammal
+  properties:
+    - action
+    - assertiveness
+    - concentration/focus
+    - courage
+    - cunning
+    - defense
+    - determination
+    - dream work
+    - endurance
+    - family
+    - grounding
+    - guidance
+    - healing
+    - home
+    - improvement
+    - knowledge
+    - magic
+    - passion
+    - protection
+    - revenge
+    - secrets
+    - shamanic work
+    - strength
+    - wisdom
+  core properties:
+    - courage
+    - defense
+    - determination
+    - grounding
+    - healing
+    - knowledge
+    - protection
+    - secrets
+    - shamanic work
+    - strength
+  notes:
+    - innocent deceit
+    - keeper of knowledge
+    - secrets of ancestors
+    - secrets of the otherworld
+    - shamanic pathfinder
+    - storytelling wisdom
+  correspondences:
+    deity:
+      - brigantia
+      - rhiannon
+    element:
+      - earth
+    holiday:
+      - imbolc
+    season:
+      - spring
+  citation:
+    - kynes-correspondences

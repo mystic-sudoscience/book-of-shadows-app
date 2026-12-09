@@ -1,0 +1,136 @@
+horse:
+  type: mammal
+  properties:
+    - abundance
+    - action
+    - astral realm
+    - awareness
+    - battle/war
+    - burial customs
+    - changes
+    - clairvoyance
+    - communication
+    - cooperation
+    - darkness
+    - death
+    - dedication/devotion
+    - desire
+    - destiny
+    - destruction
+    - divination
+    - emotions
+    - endurance
+    - energy
+    - fertility
+    - fidelity
+    - freedom
+    - friendship
+    - guidance
+    - guidance of souls
+    - life
+    - light
+    - love
+    - loyalty
+    - magic
+    - nightmares
+    - obstacles
+    - otherworld/underworld
+    - personal power
+    - protection
+    - rebirth/renewal
+    - secrets
+    - sexuality
+    - shamanic work
+    - spirits
+    - strength
+    - travel
+    - unity
+    - warn of danger
+    - warrior energy
+    - wealth
+    - youth
+  core properties:
+    - abundance
+    - action
+    - endurance
+    - fertility
+    - freedom
+    - guidance of souls
+    - loyalty
+    - magic
+    - otherworld/underworld
+    - shamanic work
+    - strength
+    - travel
+  notes:
+    - communication across species
+    - burial customs
+    - guide souls
+    - guide travelers
+    - protection against abuse of power
+    - secrets of initiation
+    - spiritual quests
+    - swift action
+  correspondences:
+    deity:
+      - agni
+      - apollo
+      - artemis
+      - astarte
+      - athena
+      - belenus
+      - buddha
+      - demeter
+      - dionysus
+      - eos
+      - epona
+      - freyr
+      - gwydion
+      - hermes
+      - indra
+      - lugh
+      - mabon
+      - macha
+      - maeve
+      - manannan
+      - mars
+      - modron
+      - neptune
+      - poseidon
+      - selene
+      - surya
+      - morrigan
+      - vishnu
+    element:
+      - fire
+      - water
+    holiday:
+      - feast of epona
+      - midsummer's eve
+      - summer solstice
+    planet:
+      - earth
+      - moon
+    plant:
+      - gorse
+    zodiac:
+      - pisces
+      - sagittarius
+  varieties:
+    white:
+      properties:
+        - innocence
+      correspondences:
+        deity:
+          - helios
+          - rhiannon
+    red mare:
+      correspondences:
+        deity:
+          - aine
+    pale:
+      correspondences:
+        deity:
+          - arawn
+  citation:
+    - kynes-correspondences

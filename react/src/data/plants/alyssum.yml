@@ -1,0 +1,13 @@
+alyssum:
+  botanical name: Alyssum spp.
+  parts used: flowers
+  properties:
+    - protection
+    - anger
+  toxicity:
+    dogs: false
+    cats: false
+    horses: false
+  citation:
+    - cunningham-herbs
+    - aspca-plants

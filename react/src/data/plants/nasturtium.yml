@@ -1,0 +1,76 @@
+nasturtium:
+  botanical name: Tropaeolum majus
+  parts used: flowers, seeds
+  planet: neptune
+  element: air
+  moon: waning
+  zodiac: libra
+  chakra: solar plexus
+  properties:
+    - banish
+    - freedom
+    - inspiration
+    - protection
+    - purity
+    - strength
+    - creativity
+  toxicity:
+    humans: false
+    dogs: false
+    cats: false
+    horses: false
+  medicinal:
+    parts used: flowers, leaves, seeds
+    key constituents:
+      - glucosinolates
+      - glucotropaeolin
+      - sulphur glycosides
+      - flavonoids
+      - spilantolic acid
+      - iodide
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - diuretic
+        - expectorant
+        - rubefacient
+        - stimulant
+        - vasodilator
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - pungent
+    uses:
+      - infections
+      - nasal congestion
+      - congestion
+      - cystitis
+    preparations:
+      - infusion
+      - wash
+      - food
+    dosage:
+      - infusion, 5 g fresh herb per cup steeped up to 10 minutes, drunk hot 3 times a day
+    safety:
+      - may bring on menstruation; work with a practitioner in pregnancy or breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - stomach or gut ulcers
+      - kidney disease
+      - infants and small children
+  citation:
+    - morgana-green-witch
+    - chevallier-herbal-medicine
+    - aspca-plants
+    - herbalreality-herbs

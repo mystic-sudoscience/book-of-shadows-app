@@ -1,0 +1,49 @@
+maidenhair fern:
+  botanical name: Adiantum pedatum
+  parts used: leaves
+  planet: mercury
+  element: earth
+  moon: waxing
+  zodiac: taurus
+  chakra: crown
+  properties:
+    - healing
+    - purity
+    - weather
+    - rain magic
+  toxicity:
+    humans: false
+    dogs: false
+    cats: false
+    notes:
+      - avoid if pregnant
+      - do not take internally in high doses
+  holiday:
+    - mabon
+  medicinal:
+    parts used: aerial parts
+    key constituents:
+      - flavonoids
+      - rutin
+      - isoquercitin
+      - terpenoids
+      - adiantone
+      - tannin
+      - proanthocyanidins
+      - mucilage
+    herbal actions:
+      western:
+        - expectorant
+    uses:
+      - coughs
+      - bronchitis
+      - sore throats
+      - nasal congestion
+      - scalp conditions
+    preparations:
+      - decoction
+      - tincture
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - chevallier-herbal-medicine

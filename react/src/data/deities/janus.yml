@@ -1,0 +1,45 @@
+janus:
+  type: god
+  description: High god of beginnings and endings, daybreak and travel
+  culture: Etruscan, Roman
+  properties:
+    - accomplishment
+    - beginnings
+    - business
+    - changes
+    - crossroads
+    - cycles
+    - endings
+    - guardian
+    - guidance
+    - life
+    - light
+    - motivation
+    - success
+    - travel
+    - wisdom
+  core properties:
+    - beginnings
+    - changes
+    - crossroads
+    - cycles
+    - endings
+    - guardian
+    - success
+    - travel
+  correspondences:
+    holiday:
+      - new year's day
+      - yule
+    number:
+      - 12
+    planet:
+      - moon
+    plant:
+      - oak
+    time:
+      - dawn
+    zodiac:
+      - gemini
+  citation:
+    - kynes-correspondences

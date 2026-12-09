@@ -1,0 +1,38 @@
+mouse:
+  type: mammal
+  properties:
+    - concentration/focus
+    - cunning
+    - danger
+    - destruction
+    - determination
+    - enchantment
+    - face danger
+    - guidance
+    - introspection
+    - invisibility
+    - messages/omens
+    - secrets
+    - shyness
+    - skills
+    - spirits
+    - success
+    - visions
+  core properties:
+    - concentration/focus
+    - cunning
+    - introspection
+    - messages/omens
+    - secrets
+    - shyness
+    - skills
+    - success
+  notes:
+    - deceit
+  correspondences:
+    deity:
+      - apollo
+      - ganesh
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

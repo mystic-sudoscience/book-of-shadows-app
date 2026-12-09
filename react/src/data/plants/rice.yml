@@ -1,0 +1,35 @@
+rice:
+  botanical name: Oryza sativa
+  type: grain
+  planet: sun, earth
+  element: air
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - money
+    - protection
+    - rain magic
+    - wealth
+  holiday:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - vasant panchami
+    - walpurgis
+  correspondences:
+    color:
+      - yellow
+    deity:
+      - amaterasu
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+      - sarasvati
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

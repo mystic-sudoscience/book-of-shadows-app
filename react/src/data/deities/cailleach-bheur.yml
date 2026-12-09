@@ -1,0 +1,61 @@
+cailleach bheur:
+  type: goddess
+  description: Ferocious mother goddess
+  culture: Celtic — Ireland, Scotland
+  properties:
+    - cycles
+    - death
+    - destruction
+    - endings
+    - guardian
+    - kindness
+    - long-term goals
+    - magic
+    - protection
+    - rebirth/renewal
+    - reversal
+    - set hexes
+    - transformation
+    - warrior energy
+    - weather
+    - wisdom
+    - witches/witchcraft
+  core properties:
+    - cycles
+    - death
+    - destruction
+    - rebirth/renewal
+    - transformation
+    - weather
+    - wisdom
+    - witches/witchcraft
+  notes:
+    - crone magic
+    - dragon magic
+  correspondences:
+    imagery:
+      - boar
+      - cattle (cow)
+      - crow
+      - deer
+      - goat
+      - owl
+      - pig
+      - raven
+      - wolf
+    element:
+      - water
+    holiday:
+      - samhain
+    moon:
+      - waning
+    plant:
+      - alder
+      - apple
+      - elder
+      - holly
+      - yew
+    season:
+      - winter
+  citation:
+    - kynes-correspondences

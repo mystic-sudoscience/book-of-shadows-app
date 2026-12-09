@@ -1,0 +1,97 @@
+swan:
+  type: bird
+  energy:
+    - yang
+  properties:
+    - activate/awaken
+    - afterlife
+    - balance
+    - beauty
+    - changes
+    - connections
+    - death
+    - dedication/devotion
+    - desire
+    - divination
+    - dream work
+    - emotions
+    - enchantment
+    - fidelity
+    - grace
+    - healing
+    - innocence
+    - intuition
+    - light
+    - longevity
+    - love
+    - manifestation
+    - memory/memories
+    - messages/omens
+    - otherworld/underworld
+    - secrets
+    - self-improvement
+    - sensitivity
+    - shamanic work
+    - sleep
+    - spirits
+    - spirituality
+    - support
+    - support during transitions
+    - transformation
+    - travel
+    - trust
+  core properties:
+    - beauty
+    - divination
+    - dream work
+    - enchantment
+    - fidelity
+    - grace
+    - healing
+    - innocence
+    - love
+    - otherworld/underworld
+    - spirituality
+    - transformation
+  notes:
+    - awaken power of self
+    - understanding dream symbolism
+    - past life memories
+    - psychological healing
+    - quests
+  correspondences:
+    deity:
+      - angus
+      - aphrodite
+      - apollo
+      - bertha
+      - brahma
+      - brigid
+      - manannan
+      - nemesis
+      - njord
+      - sarasvati
+      - venus
+      - zeus
+    direction:
+      - north
+      - west
+    element:
+      - earth
+      - water
+    holiday:
+      - imbolc
+      - mabon
+    metal:
+      - mercury
+    planet:
+      - sun
+      - venus
+    season:
+      - winter
+    zodiac:
+      - libra
+      - pisces
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

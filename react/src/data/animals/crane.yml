@@ -1,0 +1,84 @@
+crane:
+  type: bird
+  properties:
+    - abundance
+    - astral realm
+    - balance
+    - concentration/focus
+    - connections
+    - creativity
+    - cycles
+    - death
+    - divination
+    - endurance
+    - freedom
+    - grace
+    - guardian
+    - healing
+    - honor
+    - independence
+    - introspection
+    - justice
+    - learning
+    - logic/logical mind
+    - longevity
+    - magic
+    - mind
+    - otherworld/underworld
+    - past lives
+    - patience
+    - peace
+    - protection
+    - rebirth/renewal
+    - reversal
+    - secrets
+    - self-knowledge
+    - shamanic work
+    - support
+    - transformation
+    - travel
+    - well-being
+    - wisdom
+  core properties:
+    - balance
+    - healing
+    - justice
+    - longevity
+    - magic
+    - otherworld/underworld
+    - patience
+    - peace
+    - rebirth/renewal
+    - secrets
+    - shamanic work
+    - wisdom
+  notes:
+    - connection to the otherworld
+    - connection to past lives
+    - keeper of secrets
+    - logical them ind
+    - protection of children
+  correspondences:
+    deity:
+      - apollo
+      - artemis
+      - athena
+      - badb
+      - hephaestus
+      - hera
+      - hermes
+      - lugh
+      - manannan
+      - morrigan
+    element:
+      - fire
+      - water
+    planet:
+      - moon
+      - sun
+    plant:
+      - willow
+    season:
+      - spring
+  citation:
+    - kynes-correspondences

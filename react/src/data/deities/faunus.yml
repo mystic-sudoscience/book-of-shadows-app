@@ -1,0 +1,38 @@
+faunus:
+  type: god
+  description: God of fertility, crops, hunting, and poetry; protector of agriculture and shepherds
+  culture: Roman
+  also known as:
+    - fanus
+  properties:
+    - agriculture
+    - animal magic
+    - animals
+    - creativity
+    - dream work
+    - hunt animals
+    - love
+    - prophecy
+    - protection
+    - sex magic
+  notes:
+    - fertility of the land
+    - animal fertility
+    - protection of crops
+    - protection of shepherds
+  correspondences:
+    imagery:
+      - dog
+      - goat
+    holiday:
+      - beltane
+      - lupercalia
+    planet:
+      - earth
+    plant:
+      - holly
+      - ivy
+    zodiac:
+      - capricorn
+  citation:
+    - kynes-correspondences

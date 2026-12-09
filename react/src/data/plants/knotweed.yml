@@ -1,0 +1,33 @@
+knotweed:
+  botanical name: Polygonum aviculare
+  planet: saturn
+  element: earth
+  properties:
+    - bind
+  medicinal:
+    parts used: aerial parts
+    key constituents:
+      - tannins
+      - flavonoids
+      - polyphenols
+      - silicic acid
+      - mucilage
+    herbal actions:
+      western:
+        - astringent
+        - diuretic
+        - anthelmintic
+        - styptic
+    uses:
+      - diarrhea
+      - dysentery
+      - hemorrhoids
+      - intestinal parasites
+      - cuts and scrapes
+      - nosebleeds
+      - heavy menstrual bleeding
+      - chest complaints
+      - painful urination
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

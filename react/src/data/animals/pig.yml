@@ -1,0 +1,41 @@
+pig:
+  type: mammal
+  properties:
+    - abundance
+    - cheerfulness
+    - death
+    - destiny
+    - determination
+    - family
+    - fertility
+    - integrity
+    - knowledge
+    - otherworld/underworld
+    - patience
+    - sight
+    - smell
+    - transformation
+    - truth
+    - wealth
+  core properties:
+    - abundance
+    - cheerfulness
+    - death
+    - fertility
+    - knowledge
+    - otherworld/underworld
+    - truth
+    - wealth
+  notes:
+    - knowledge of past lives
+  varieties:
+    sow:
+      correspondences:
+        deity:
+          - astarte
+          - cerridwen
+          - freya
+          - nut
+          - set
+  citation:
+    - kynes-correspondences

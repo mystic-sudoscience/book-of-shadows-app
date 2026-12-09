@@ -1,0 +1,18 @@
+reindeer:
+  type: mammal
+  properties:
+    - abundance
+    - death
+    - freedom
+    - funeral rites
+    - guidance of souls
+    - knowledge
+  notes:
+    - funeral rites
+  correspondences:
+    direction:
+      - north
+    planet:
+      - moon
+  citation:
+    - kynes-correspondences

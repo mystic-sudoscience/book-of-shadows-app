@@ -1,0 +1,24 @@
+grosbeak:
+  type: bird
+  energy:
+    - yin
+  properties:
+    - affection
+    - family
+    - healing
+    - nurture
+    - pride
+    - rebirth/renewal
+    - relationships
+    - self-improvement
+    - travel
+  notes:
+    - family unity
+    - heal old wounds
+    - past life work
+  correspondences:
+    season:
+      - spring
+      - summer
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,144 @@
+periwinkle:
+  botanical name: Vinca minor
+  type: herb & garden
+  parts used: flowers, leaves
+  planet: mercury, venus
+  element: water
+  moon: full
+  zodiac: scorpio
+  chakra: heart
+  properties:
+    - bind
+    - clarity
+    - death
+    - desire
+    - friendship
+    - love
+    - lust
+    - marriage
+    - memory/memories
+    - mental power
+    - mind
+    - money
+    - nightmares
+    - prosperity
+    - protection
+    - security
+    - sex magic
+    - spirits
+    - wealth
+  core properties:
+    - love
+    - lust
+    - marriage
+    - memory/memories
+    - mental power
+    - money
+    - prosperity
+    - protection
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - safe to handle without gloves
+      - toxic
+      - may cause low blood pressure
+      - may cause constipation
+      - avoid if pregnant
+      - contains vincamine, which is toxic in large amounts
+  medicinal:
+    restriction: practitioner only
+    parts used: leaves
+    key constituents:
+      - indole alkaloids
+      - vincamine
+      - vincine
+      - vincaminine
+      - bisindole alkaloid vincarubine
+      - tannins
+    herbal actions:
+      western:
+        - alterative
+        - astringent
+        - nervine
+        - vasodilator
+      ayurvedic:
+        - binding
+        - cleanses the blood
+      chinese:
+        - astringents to stabilise and bind
+        - clear heat and dry damp
+        - stop bleeding
+        - tonify the blood
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha increasing
+          - pitta decreasing
+          - vata increasing
+        tissue:
+          - blood
+          - nervous
+          - plasma
+        channel:
+          - mental
+          - nervous
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - astringent
+          - bitter
+        channel:
+          - heart
+    uses:
+      - sore throats
+      - gingivitis
+      - mouth ulcers
+      - internal bleeding
+      - heavy menstrual bleeding
+      - nosebleeds
+      - arteriosclerosis
+      - dementia from poor blood flow
+    preparations:
+      - mouthwash
+      - tincture
+      - infusion
+      - lotion
+    dosage:
+      - tincture 1:4 in 25%, never alone but as at most a quarter of a formula, 5 ml of the formula 3 times a day
+    safety:
+      - its alkaloids are strong; high doses may harm the nervous system and kidneys
+    interactions:
+      - high doses may reduce absorption of digoxin
+      - may add to blood pressure medication; monitor blood pressure
+    contraindications:
+      - pregnancy and breastfeeding
+      - low blood pressure, and before surgery
+      - brain tumours
+      - constipation
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - pubchem
+    - herbalreality-herbs

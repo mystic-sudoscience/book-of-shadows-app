@@ -1,0 +1,43 @@
+seagull:
+  type: bird
+  properties:
+    - abundance
+    - action
+    - afterlife
+    - clarity
+    - communication
+    - freedom
+    - friendship
+    - knowledge
+    - learning
+    - magic
+    - messages/omens
+    - order/organize
+    - purification
+    - spirits
+    - transformation
+    - travel
+  core properties:
+    - abundance
+    - communication
+    - freedom
+    - magic
+    - messages/omens
+    - purification
+    - spirits
+    - travel
+  notes:
+    - communication with deities
+    - magic of in between places
+    - opportunities
+  correspondences:
+    deity:
+      - aphrodite
+      - njord
+    element:
+      - air
+      - water
+    zodiac:
+      - cancer
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,41 @@
+set:
+  type: god
+  description: Weather deity; god of evil and darkness
+  culture: Egyptian
+  also known as:
+    - seth
+  properties:
+    - black magic
+    - challenges
+    - cunning
+    - darkness
+    - death
+    - jealousy
+    - negativity
+    - sex magic
+    - sexuality
+    - weather
+  notes:
+    - deceit
+    - stir up negativity
+    - desert storms
+  correspondences:
+    imagery:
+      - antelope
+      - boar
+      - cattle (ox)
+      - crocodile
+      - donkey
+      - hippopotamus
+      - hyena
+      - leopard
+      - panther
+      - pig (sow)
+      - scorpion
+      - snake
+    planet:
+      - mars
+    zodiac:
+      - scorpio
+  citation:
+    - kynes-correspondences

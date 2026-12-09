@@ -1,0 +1,32 @@
+sphinx:
+  type: mythical
+  properties:
+    - afterlife
+    - death
+    - destruction
+    - guardian
+    - knowledge
+    - magic
+    - mind
+    - secrets
+    - sex magic
+    - strength
+    - wisdom
+  notes:
+    - general magic
+  correspondences:
+    deity:
+      - astarte
+      - athena
+      - horus
+      - isis
+      - osiris
+    element:
+      - air
+    planet:
+      - sun
+    zodiac:
+      - leo
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

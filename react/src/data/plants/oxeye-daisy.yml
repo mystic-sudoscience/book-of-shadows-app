@@ -1,0 +1,21 @@
+oxeye daisy:
+  botanical name: Leucanthemum vulgare
+  parts used: flowers, leaves
+  planet: venus
+  element: water
+  moon: full
+  zodiac: scorpio
+  chakra: heart
+  properties:
+    - lust
+    - love
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - nontoxic to humans in small amounts
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - gbif-backbone

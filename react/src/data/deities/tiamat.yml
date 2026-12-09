@@ -1,0 +1,36 @@
+tiamat:
+  type: goddess
+  description: Goddess of the primeval sea
+  culture: Assyro-Babylonian, Chaldean, 1 Semitic
+  properties:
+    - challenges
+    - changes
+    - energy
+    - face danger
+    - magic
+    - otherworld/underworld
+    - warrior energy
+  notes:
+    - dragon magic
+  correspondences:
+    imagery:
+      - dragon
+      - hyena
+      - raven
+      - scorpion
+      - spider
+      - vulture
+    crystal:
+      - beryl
+    element:
+      - water
+    holiday:
+      - yule
+    number:
+      - 11
+    planet:
+      - neptune
+    zodiac:
+      - aries
+  citation:
+    - kynes-correspondences

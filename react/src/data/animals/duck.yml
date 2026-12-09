@@ -1,0 +1,55 @@
+duck:
+  type: bird
+  energy:
+    - yin
+  properties:
+    - abundance
+    - affection
+    - clarity
+    - communication
+    - community
+    - connections
+    - emotions
+    - energy
+    - fertility
+    - fidelity
+    - guidance
+    - marriage
+    - past lives
+    - protection
+    - provide comfort
+    - shamanic work
+    - support
+    - transformation
+  core properties:
+    - abundance
+    - clarity
+    - community
+    - emotions
+    - fertility
+    - fidelity
+    - marriage
+    - protection
+  notes:
+    - connection to past lives
+    - emotional clarity
+    - emotional comfort
+    - explore emotions
+    - opportunities
+    - shamanic helper
+  correspondences:
+    element:
+      - water
+    season:
+      - spring
+      - summer
+      - winter
+  varieties:
+    female:
+      properties:
+        - nurture
+    male:
+      properties:
+        - stress
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,32 @@
+cabbage:
+  botanical name: Brassica oleracea
+  planet: moon
+  element: water
+  properties:
+    - luck
+  toxicity:
+    notes:
+      - poultice may cause blisters if left on for several hours
+  medicinal:
+    parts used: leaves
+    key constituents:
+      - vitamin a
+      - vitamin b1
+      - vitamin b2
+      - vitamin c
+    herbal actions:
+      western:
+        - depurative
+        - digestive tonic
+    uses:
+      - swelling
+      - joint pain
+      - hangovers
+      - weak digestion
+      - arthritis
+      - scurvy prevention
+    preparations:
+      - poultice
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

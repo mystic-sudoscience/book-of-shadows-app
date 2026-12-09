@@ -1,0 +1,25 @@
+phoebe:
+  type: goddess
+  description: Solar deity, daughter of Gaia and Uranus
+  culture: Greek
+  properties:
+    - cycles
+    - divination
+    - emotions
+    - light
+    - solar magic
+  correspondences:
+    element:
+      - air
+      - fire
+    holiday:
+      - summer solstice
+    metal:
+      - brass
+      - gold
+    planet:
+      - sun
+    plant:
+      - heliotrope
+  citation:
+    - kynes-correspondences

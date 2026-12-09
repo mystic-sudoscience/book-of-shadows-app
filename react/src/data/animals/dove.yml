@@ -1,0 +1,48 @@
+dove:
+  type: bird
+  properties:
+    - death
+    - fertility
+    - forgiveness
+    - grounding
+    - harmony
+    - healing
+    - holy spirits
+    - inner calm
+    - life
+    - love
+    - magic
+    - peace
+    - pregnancy/childbirth
+    - prophecy
+    - prosperity
+    - rebirth/renewal
+    - relationships
+    - sensuality
+    - wisdom
+  core properties:
+    - death
+    - fertility
+    - forgiveness
+    - harmony
+    - healing
+    - holy spirits
+    - love
+    - peace
+  notes:
+    - breath of life
+  varieties:
+    mourning:
+      properties:
+        - grief
+    turtledove:
+      properties:
+        - fidelity
+        - love
+        - passion
+    white:
+      properties:
+        - mind
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

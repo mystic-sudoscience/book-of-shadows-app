@@ -1,0 +1,45 @@
+mallow:
+  botanical name: Malva sylvestris, Malva spp.
+  parts used: leaves, flowers, root, seeds
+  planet: moon
+  element: water
+  moon: full
+  zodiac: scorpio, pisces
+  chakra: root
+  properties:
+    - love
+    - protection
+    - banish
+    - exorcism
+  toxicity:
+    humans: false
+    dogs: true
+    cats: true
+  holiday:
+    - beltane
+  medicinal:
+    botanical name: Malva sylvestris
+    parts used: leaves, flowers, root
+    key constituents:
+      - flavonol glycosides
+      - mucilage
+      - tannins
+      - malvin
+    herbal actions:
+      western:
+        - demulcent
+        - emollient
+        - laxative
+    uses:
+      - inflamed skin
+      - swelling
+      - abdominal pain
+      - coughs
+      - chest complaints
+      - teething
+    preparations:
+      - poultice
+  citation:
+    - morgana-green-witch
+    - chevallier-herbal-medicine
+    - cunningham-herbs

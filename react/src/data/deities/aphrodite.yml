@@ -1,0 +1,100 @@
+aphrodite:
+  type: goddess
+  description: Goddess of love, beauty, and pleasure
+  culture: Greek
+  properties:
+    - affection
+    - afterlife
+    - attraction
+    - beauty
+    - desire
+    - emotions
+    - fertility
+    - fidelity
+    - freedom
+    - goodness
+    - long-term goals
+    - love
+    - marriage
+    - passion
+    - pleasure
+    - pregnancy/childbirth
+    - rebirth/renewal
+    - relationships
+    - revenge
+    - romance
+    - sensuality
+    - sex magic
+    - sexuality
+    - youth
+  core properties:
+    - attraction
+    - beauty
+    - desire
+    - fertility
+    - love
+    - passion
+    - romance
+    - sensuality
+    - sex magic
+    - sexuality
+  correspondences:
+    imagery:
+      - cattle (cow)
+      - deer (stag)
+      - dolphin
+      - dove
+      - goat
+      - goose
+      - hare
+      - leopard
+      - magpie
+      - partridge
+      - seagull
+      - sparrow
+      - swallow
+      - swan
+      - pearl
+      - scallop
+    crystal:
+      - salt (sea)
+    element:
+      - water
+    holiday:
+      - beltane
+      - ostara
+      - yule
+    metal:
+      - copper
+    number:
+      - 1
+    planet:
+      - uranus
+    plant:
+      - anemone
+      - apple
+      - cinnamon
+      - cypress
+      - daisy
+      - hazel
+      - magnolia
+      - mandrake
+      - marjoram
+      - myrrh
+      - myrtle
+      - orris
+      - palm
+      - periwinkle
+      - rose
+      - rowan
+      - violet
+      - walnut
+    weekday:
+      - friday
+    zodiac:
+      - capricorn
+      - libra
+      - pisces
+      - taurus
+  citation:
+    - kynes-correspondences

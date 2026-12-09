@@ -1,0 +1,21 @@
+chimpanzee:
+  type: mammal
+  properties:
+    - aggression
+    - awareness
+    - changes
+    - communication
+    - community
+    - compassion
+    - integrity
+    - intellectual
+    - intelligence
+    - obstacles
+    - self-awareness
+    - skills
+  notes:
+    - balance aggression
+    - deceit
+    - solve problems
+  citation:
+    - kynes-correspondences

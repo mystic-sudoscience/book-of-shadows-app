@@ -1,0 +1,63 @@
+magpie:
+  type: bird
+  properties:
+    - adaptability
+    - balance
+    - changes
+    - communication
+    - community
+    - danger
+    - death
+    - divination
+    - face danger
+    - fidelity
+    - growth
+    - happiness
+    - integrity
+    - intellectual
+    - intelligence
+    - knowledge
+    - learning
+    - life
+    - luck
+    - manifestation
+    - messages/omens
+    - prophecy
+    - prosperity
+    - secrets
+    - skills
+    - spirits
+    - spirituality
+    - warrior energy
+    - willpower
+    - witches/witchcraft
+    - youth
+  core properties:
+    - adaptability
+    - communication
+    - community
+    - death
+    - divination
+    - intelligence
+    - knowledge
+    - luck
+    - messages/omens
+    - prophecy
+    - secrets
+    - witches/witchcraft
+  notes:
+    - occult knowledge
+    - opportunities
+    - spirituality in everyday life
+    - battlefields
+  correspondences:
+    deity:
+      - aphrodite
+      - bacchus
+    season:
+      - summer
+      - winter
+    zodiac:
+      - aries
+  citation:
+    - kynes-correspondences

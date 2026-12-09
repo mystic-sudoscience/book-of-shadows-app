@@ -1,0 +1,78 @@
+mithras:
+  type: god
+  description: Solar deity and god of vegetation and regeneration
+  culture: Roman
+  properties:
+    - afterlife
+    - agriculture
+    - business
+    - community
+    - compassion
+    - courage
+    - death
+    - destiny
+    - discipline
+    - goodness
+    - growth
+    - harmony
+    - honor
+    - illumination
+    - kindness
+    - life
+    - light
+    - loyalty
+    - magic
+    - prosperity
+    - psychic ability
+    - purification
+    - rebirth/renewal
+    - secrets
+    - solar energy
+    - solar magic
+    - strength
+    - success
+    - truth
+    - warmth
+    - warrior energy
+  core properties:
+    - courage
+    - honor
+    - light
+    - loyalty
+    - magic
+    - prosperity
+    - purification
+    - rebirth/renewal
+    - solar magic
+    - strength
+    - success
+    - truth
+  notes:
+    - general magic
+    - morality
+  correspondences:
+    imagery:
+      - cattle (bull)
+      - crow
+      - lion
+      - raven
+    holiday:
+      - ostara
+      - summer solstice
+      - yule
+    metal:
+      - brass
+      - gold
+    number:
+      - 7
+    planet:
+      - sun
+    plant:
+      - agrimony
+      - heliotrope
+    zodiac:
+      - leo
+      - libra
+      - taurus
+  citation:
+    - kynes-correspondences

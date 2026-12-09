@@ -1,0 +1,101 @@
+rue:
+  botanical name: Ruta graveolens
+  type: herb & garden
+  parts used: leaves, stems, flowers
+  planet: mars
+  element: fire
+  moon: waning
+  zodiac: taurus
+  chakra: throat
+  properties:
+    - banish
+    - break hexes
+    - calm
+    - clarity
+    - consecrate/bless
+    - desire
+    - destruction
+    - divination
+    - emotional purification
+    - freedom
+    - grace
+    - harmony
+    - healing
+    - inspiration
+    - love
+    - magic
+    - memory/memories
+    - mental power
+    - mind
+    - negativity
+    - nightmares
+    - obstacles
+    - protection
+    - psychic ability
+    - relationships
+    - reversal
+    - sight
+    - sorrow
+    - stimulation
+    - well-being
+  core properties:
+    - banish
+    - clarity
+    - consecrate/bless
+    - healing
+    - inspiration
+    - memory/memories
+    - mind
+    - negativity
+    - protection
+    - reversal
+    - stimulation
+    - well-being
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - toxic if ingested
+      - wear gloves when handling
+      - fresh plant often causes dermatitis
+      - avoid if pregnant
+      - may cause kidney problems
+      - avoid if using blood-thinning medications
+      - may increase sensitivity to sunlight
+      - contains furanocoumarins and bergapten, which can increase sensitivity to sunlight
+  medicinal:
+    restriction: practitioner only
+    parts used: aerial parts
+    key constituents:
+      - volatile oil
+      - 2-undecanone
+      - flavonoids
+      - rutin
+      - furanocoumarins
+      - bergapten
+      - furoquinoline alkaloids
+    herbal actions:
+      western:
+        - emmenagogue
+    uses:
+      - delayed periods
+      - eyestrain
+      - colic
+      - intestinal parasites
+      - dizziness
+    preparations:
+      - infusion
+    safety:
+      - toxic if swallowed and may cause kidney problems
+      - the fresh plant often causes dermatitis and sun sensitivity; wear gloves
+    interactions:
+      - blood-thinning medication
+    contraindications:
+      - pregnancy
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - pubchem

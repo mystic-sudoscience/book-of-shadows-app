@@ -1,0 +1,93 @@
+demeter:
+  type: goddess
+  description: Goddess of grain and the fruitful in ess of the earth
+  culture: Greek
+  properties:
+    - abundance
+    - acceptance
+    - accomplishment
+    - action
+    - affection
+    - afterlife
+    - agriculture
+    - beginnings
+    - business
+    - changes
+    - compassion
+    - cycles
+    - energy
+    - family
+    - fertility
+    - gratitude
+    - grief
+    - grounding
+    - justice
+    - knowledge
+    - learning
+    - life
+    - longevity
+    - manifestation
+    - money
+    - nurture
+    - power
+    - prophecy
+    - prosperity
+    - purification
+    - purity
+    - release attachments
+    - security
+    - sorrow
+    - truth
+    - wealth
+    - well-being
+    - youth
+  core properties:
+    - abundance
+    - acceptance
+    - accomplishment
+    - agriculture
+    - cycles
+    - family
+    - fertility
+    - gratitude
+    - grief
+    - nurture
+    - prosperity
+    - well-being
+  notes:
+    - nurture youth
+  correspondences:
+    imagery:
+      - bee
+      - cat
+      - dove
+      - fox
+      - horse
+      - pig
+      - snake
+      - weasel
+    element:
+      - earth
+    holiday:
+      - lughnasadh
+      - ostara
+    planet:
+      - earth
+      - saturn
+    plant:
+      - barley
+      - corn
+      - lady's mantle
+      - myrrh
+      - oak
+      - pennyroyal
+      - poppy
+      - rose
+      - sunflower
+      - vervain
+      - wheat
+    zodiac:
+      - cancer
+      - virgo
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,17 @@
+prairie dog:
+  type: mammal
+  properties:
+    - affection
+    - community
+    - family
+    - home
+    - support
+    - touch
+  correspondences:
+    element:
+      - earth
+    season:
+      - spring
+      - summer
+  citation:
+    - kynes-correspondences

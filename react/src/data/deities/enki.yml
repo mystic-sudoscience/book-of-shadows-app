@@ -1,0 +1,46 @@
+enki:
+  type: god
+  description: Lord of the earth, god of fertility
+  culture: Sumerian
+  properties:
+    - abundance
+    - agriculture
+    - authority
+    - changes
+    - creativity
+    - cunning
+    - destiny
+    - discipline
+    - grounding
+    - intellectual
+    - life
+    - magic
+    - mind
+    - obstacles
+    - power
+    - purification
+    - sexuality
+    - skills
+    - wisdom
+  core properties:
+    - abundance
+    - agriculture
+    - magic
+    - mind
+    - power
+    - purification
+    - skills
+    - wisdom
+  notes:
+    - fertility of the land
+    - decisions
+  correspondences:
+    imagery:
+      - snake
+    planet:
+      - earth
+    zodiac:
+      - capricorn
+      - gemini
+  citation:
+    - kynes-correspondences

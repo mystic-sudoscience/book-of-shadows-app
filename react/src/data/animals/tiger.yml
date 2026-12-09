@@ -1,0 +1,61 @@
+tiger:
+  type: mammal
+  energy:
+    - yang
+  properties:
+    - action
+    - activate/awaken
+    - confidence
+    - connections
+    - courage
+    - danger
+    - dedication/devotion
+    - desire
+    - energy
+    - face danger
+    - fairness
+    - guardian
+    - longevity
+    - manifestation
+    - passion
+    - past lives
+    - power
+    - protection
+    - sensuality
+    - strength
+    - willpower
+  core properties:
+    - confidence
+    - courage
+    - energy
+    - passion
+    - power
+    - protection
+    - strength
+    - willpower
+  notes:
+    - connection to past lives
+    - faith
+    - manifest new adventures
+  correspondences:
+    deity:
+      - bacchus
+      - dionysus
+      - durga
+      - kali
+      - shiva
+    direction:
+      - north
+    element:
+      - fire
+    holiday:
+      - yule
+    moon:
+      - full
+      - new
+    planet:
+      - moon
+    zodiac:
+      - taurus
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,21 @@
+wild ginger:
+  botanical name: Asarum canadense
+  parts used: leaves, root
+  planet: moon
+  element: water
+  moon: full
+  zodiac: cancer
+  chakra: heart
+  properties:
+    - love
+    - passion
+    - fertility
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - mildly toxic to humans
+  citation:
+    - morgana-green-witch
+    - gbif-backbone

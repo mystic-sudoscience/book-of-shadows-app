@@ -1,0 +1,513 @@
+sun:
+  properties:
+    - action
+    - activate/awaken
+    - agriculture
+    - astral realm
+    - attraction
+    - authority
+    - beauty
+    - blessings
+    - cheerfulness
+    - confidence
+    - consciousness
+    - courage
+    - energy
+    - enlightenment
+    - fertility
+    - friendship
+    - growth
+    - healing
+    - hope
+    - illumination
+    - improvement
+    - increase
+    - integrity
+    - justice
+    - life
+    - light
+    - luck
+    - manifestation
+    - mind
+    - money
+    - motivation
+    - nurture
+    - power
+    - pride
+    - prosperity
+    - protection
+    - purification
+    - purity
+    - rebirth/renewal
+    - reversal
+    - sexual energy
+    - solar energy
+    - solar magic
+    - stability
+    - stimulation
+    - strength
+    - stress
+    - travel
+    - vitality
+    - warmth
+    - well-being
+    - willpower
+  core properties:
+    - action
+    - confidence
+    - courage
+    - energy
+    - healing
+    - illumination
+    - money
+    - power
+    - prosperity
+    - protection
+    - solar energy
+    - solar magic
+  correspondences:
+    holiday:
+      - mabon
+      - ostara
+      - summer solstice
+      - walpurgis
+      - yule
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+moon:
+  properties:
+    - action
+    - agriculture
+    - animals
+    - beginnings
+    - changes
+    - consciousness
+    - cycles
+    - darkness
+    - death
+    - divination
+    - dream work
+    - emotions
+    - enchantment
+    - endings
+    - energy
+    - family
+    - fertility
+    - growth
+    - guidance
+    - healing
+    - illumination
+    - imagination
+    - inner balance
+    - inspiration
+    - jealousy
+    - light
+    - loneliness
+    - love
+    - magic
+    - manifestation
+    - moods
+    - moon magic
+    - negativity
+    - night magic
+    - nightmares
+    - obstacles
+    - peace
+    - power
+    - pregnancy/childbirth
+    - protection
+    - psychic ability
+    - rebirth/renewal
+    - receptive energy
+    - rhythms of life
+    - secrets
+    - self-improvement
+    - sensitivity
+    - set hexes
+    - sorrow
+    - spirits
+    - subconscious
+    - wisdom
+    - witches/witchcraft
+  core properties:
+    - cycles
+    - divination
+    - dream work
+    - emotions
+    - fertility
+    - healing
+    - magic
+    - moon magic
+    - pregnancy/childbirth
+    - protection
+    - psychic ability
+    - subconscious
+  correspondences:
+    holiday:
+      - beltane
+      - imbolc
+      - lughnasadh
+      - samhain
+  citation:
+    - kynes-correspondences
+mercury:
+  properties:
+    - adaptability
+    - balance
+    - business
+    - changes
+    - cleverness
+    - communication
+    - crossroads
+    - deceit
+    - divination
+    - eloquence
+    - enhance memory
+    - fear
+    - improvement
+    - inspiration
+    - integrity
+    - intelligence
+    - justice
+    - learning
+    - love
+    - magic
+    - memory/memories
+    - mental stimulation
+    - messages/omens
+    - money
+    - moods
+    - power
+    - protection during travel
+    - rebirth/renewal
+    - skills
+    - times of crossroads
+    - travel
+    - wealth
+    - wisdom
+  core properties:
+    - adaptability
+    - business
+    - communication
+    - divination
+    - intelligence
+    - magic
+    - memory/memories
+    - messages/omens
+    - money
+    - skills
+    - travel
+    - wisdom
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+venus:
+  properties:
+    - affection
+    - agriculture
+    - astral realm
+    - attraction
+    - beauty
+    - beginnings
+    - community
+    - compassion
+    - connections
+    - creativity
+    - desire
+    - emotions
+    - family
+    - fertility
+    - friendship
+    - gentleness
+    - happiness
+    - harmony
+    - kindness
+    - love
+    - lust
+    - needs
+    - passion
+    - pleasure
+    - rebirth/renewal
+    - receptive energy
+    - relationships
+    - reversal
+    - romance
+    - sensuality
+    - sex magic
+    - sexual energy
+    - sexuality
+    - stress
+    - unity
+  core properties:
+    - attraction
+    - beauty
+    - desire
+    - fertility
+    - friendship
+    - harmony
+    - love
+    - passion
+    - relationships
+    - romance
+    - sensuality
+    - sexuality
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+earth:
+  properties:
+    - agriculture
+    - animal magic
+    - connect with earth energies
+    - grounding
+    - healing
+    - home
+    - nurture
+    - peace
+    - protection
+    - purpose
+    - revenge
+    - spirits
+  correspondences:
+    holiday:
+      - earth day
+      - walpurgis
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+mars:
+  properties:
+    - action
+    - aggression
+    - anger
+    - assertiveness
+    - battle/war
+    - beginnings
+    - courage
+    - death
+    - defense
+    - desire
+    - determination
+    - emotions
+    - endurance
+    - enmity
+    - growth
+    - justice
+    - life
+    - lust
+    - magic
+    - passion
+    - power
+    - sex magic
+    - sexual energy
+    - sexuality
+    - skills
+    - success
+    - warrior energy
+    - willpower
+  core properties:
+    - action
+    - aggression
+    - anger
+    - assertiveness
+    - courage
+    - defense
+    - lust
+    - passion
+    - power
+    - willpower
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+jupiter:
+  properties:
+    - abundance
+    - ambition
+    - astral realm
+    - authority
+    - business
+    - dignity
+    - discipline
+    - generosity
+    - growth
+    - honor
+    - intellectual
+    - justice
+    - kindness
+    - luck
+    - mind
+    - money
+    - power
+    - pride
+    - prosperity
+    - responsibility
+    - spirituality
+    - stress
+    - success
+    - wealth
+    - well-being
+  core properties:
+    - abundance
+    - authority
+    - generosity
+    - growth
+    - honor
+    - justice
+    - luck
+    - prosperity
+    - success
+    - wealth
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+saturn:
+  properties:
+    - agriculture
+    - ambition
+    - astral realm
+    - authority
+    - banish
+    - bind
+    - business
+    - concentration/focus
+    - darkness
+    - death
+    - discipline
+    - endings
+    - endurance
+    - freedom
+    - goals
+    - grounding
+    - justice
+    - karma
+    - knowledge
+    - limitations/boundaries
+    - longevity
+    - loyalty
+    - lust
+    - mind
+    - obstacles
+    - order/organize
+    - peace
+    - purification
+    - relationships
+    - responsibility
+    - stability
+  core properties:
+    - banish
+    - bind
+    - death
+    - discipline
+    - endurance
+    - justice
+    - karma
+    - knowledge
+    - limitations/boundaries
+    - obstacles
+    - responsibility
+    - stability
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+uranus:
+  properties:
+    - ambition
+    - anger
+    - changes
+    - community
+    - cooperation
+    - creativity
+    - freedom
+    - goals
+    - hope
+    - illumination
+    - improvement
+    - motivation
+    - power
+    - relationships
+    - transformation
+    - unexpected changes
+  core properties:
+    - ambition
+    - changes
+    - community
+    - freedom
+    - hope
+    - illumination
+    - improvement
+    - transformation
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+neptune:
+  properties:
+    - clairvoyance
+    - community
+    - dream work
+    - enchantment
+    - expand awareness
+    - guardian
+    - guidance
+    - healing
+    - illumination
+    - imagination
+    - inspiration
+    - intuition
+    - life
+    - otherworld/underworld
+    - power
+    - protection
+    - psychic ability
+    - psychic energy
+    - sensitivity
+    - spirituality
+    - subconscious
+    - visions
+  core properties:
+    - clairvoyance
+    - dream work
+    - enchantment
+    - healing
+    - illumination
+    - imagination
+    - inspiration
+    - psychic ability
+    - sensitivity
+    - spirituality
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+pluto:
+  properties:
+    - afterlife
+    - changes
+    - cycles
+    - danger
+    - death
+    - destruction
+    - dream work
+    - face danger
+    - inner darkness
+    - justice
+    - karma
+    - memory/memories
+    - otherworld/underworld
+    - rebirth/renewal
+    - secrets
+    - sexuality
+    - spirituality
+    - transformation
+    - wealth
+  core properties:
+    - changes
+    - death
+    - karma
+    - otherworld/underworld
+    - rebirth/renewal
+    - secrets
+    - transformation
+    - wealth
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

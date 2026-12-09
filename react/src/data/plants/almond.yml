@@ -1,0 +1,17 @@
+almond:
+  botanical name: Prunus amygdalus
+  parts used: nuts, oil
+  planet: mercury
+  element: air
+  properties:
+    - money
+    - prosperity
+    - wisdom
+  toxicity:
+    livestock: true
+    notes:
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
+  citation:
+    - cunningham-herbs
+    - csu-poisonous-plants
+    - gbif-backbone

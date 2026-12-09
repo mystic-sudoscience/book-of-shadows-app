@@ -1,0 +1,17 @@
+gazelle:
+  type: mammal
+  properties:
+    - accomplishment
+    - beauty
+    - grace
+    - insight
+    - introspection
+    - law
+    - sight
+    - spirituality
+    - trust
+  notes:
+    - wheel of law
+    - inner vision
+  citation:
+    - kynes-correspondences

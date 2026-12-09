@@ -1,0 +1,96 @@
+diana:
+  type: goddess
+  description: Goddess of fertility, wild places, and childbirth
+  culture: Roman
+  properties:
+    - animals
+    - authority
+    - beauty
+    - discipline
+    - empowerment
+    - enmity
+    - fertility
+    - freedom
+    - friendship
+    - knowledge
+    - long-term goals
+    - love
+    - moon magic
+    - needs
+    - night magic
+    - nightmares
+    - pregnancy/childbirth
+    - protection
+    - secrets
+    - shamanic work
+    - strength
+    - witches/witchcraft
+    - youth
+  core properties:
+    - animals
+    - authority
+    - fertility
+    - freedom
+    - moon magic
+    - night magic
+    - pregnancy/childbirth
+    - protection
+    - strength
+    - witches/witchcraft
+  notes:
+    - young animals
+  correspondences:
+    imagery:
+      - deer
+      - bee
+      - bat
+      - bear
+      - cat
+      - cattle (cow)
+      - dog
+      - pearl
+      - scorpion
+    crystal:
+      - amethyst
+      - moonstone
+    holiday:
+      - beltane
+      - ostara
+    metal:
+      - silver
+    number:
+      - 1
+    planet:
+      - moon
+    plant:
+      - acacia
+      - apple
+      - beech
+      - cypress
+      - dittany
+      - elm
+      - fir
+      - hazel
+      - horse chestnut
+      - jasmine
+      - lily
+      - mandrake
+      - moonwort
+      - mugwort
+      - oak
+      - palm
+      - pine
+      - poppy
+      - rue
+      - vervain
+      - walnut
+      - willow
+      - wormwood
+    zodiac:
+      - cancer
+      - leo
+      - pisces
+      - sagittarius
+      - virgo
+  citation:
+    - kynes-correspondences

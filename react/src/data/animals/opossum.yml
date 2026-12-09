@@ -1,0 +1,16 @@
+opossum:
+  type: mammal
+  properties:
+    - guidance
+    - skills
+    - wisdom
+  notes:
+    - unveil falsities
+    - guidance to find talents
+  correspondences:
+    number:
+      - 13
+    season:
+      - spring
+  citation:
+    - kynes-correspondences

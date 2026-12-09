@@ -1,0 +1,61 @@
+belenus:
+  type: god
+  description: Fire and possibly solar deity
+  culture: Celtic — Continent
+  also known as:
+    - be
+    - belenos
+  properties:
+    - astral realm
+    - cunning
+    - death
+    - destiny
+    - healing
+    - light
+    - memory/memories
+    - prosperity
+    - purification
+    - solar magic
+    - success
+    - warmth
+    - weather
+    - well-being
+    - wisdom
+  core properties:
+    - healing
+    - light
+    - prosperity
+    - purification
+    - solar magic
+    - success
+    - warmth
+    - well-being
+  notes:
+    - lightning weather
+    - past life memories
+  correspondences:
+    imagery:
+      - eagle
+      - horse
+      - robin
+    element:
+      - fire
+      - water
+    holiday:
+      - beltane
+      - samhain
+    metal:
+      - brass
+      - gold
+    planet:
+      - sun
+    plant:
+      - ash
+      - blackthorn
+      - gorse
+      - hawthorn
+      - willow
+    zodiac:
+      - aries
+  citation:
+    - kynes-correspondences

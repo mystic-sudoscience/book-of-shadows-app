@@ -1,0 +1,25 @@
+hellebore:
+  botanical name: Helleborus niger
+  parts used: leaves, flowers, seeds, root
+  planet: saturn, mars
+  element: water
+  moon: full
+  zodiac: pisces
+  chakra: crown
+  properties:
+    - banish
+    - set hexes
+    - contact spirits
+    - exorcism
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - all parts are deadly if ingested
+      - wear gloves when handling
+  citation:
+    - morgana-green-witch
+    - aspca-plants
+    - cunningham-herbs

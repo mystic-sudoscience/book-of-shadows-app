@@ -1,0 +1,43 @@
+stork:
+  type: bird
+  properties:
+    - beginnings
+    - compassion
+    - creativity
+    - dedication/devotion
+    - emotions
+    - fertility
+    - fidelity
+    - honor
+    - longevity
+    - luck
+    - nurture
+    - pregnancy/childbirth
+    - protection
+    - rebirth/renewal
+    - spirits
+    - sympathy
+    - wealth
+  core properties:
+    - beginnings
+    - fertility
+    - fidelity
+    - luck
+    - nurture
+    - pregnancy/childbirth
+    - protection
+    - rebirth/renewal
+  notes:
+    - opportunities
+    - protection of the young
+  correspondences:
+    deity:
+      - hera
+      - hermes
+      - juno
+    element:
+      - water
+    zodiac:
+      - pisces
+  citation:
+    - kynes-correspondences

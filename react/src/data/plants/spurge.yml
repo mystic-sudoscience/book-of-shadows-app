@@ -1,0 +1,23 @@
+spurge:
+  botanical name: Euphorbia spp.
+  parts used: flowers, leaves
+  planet: saturn
+  element: water
+  moon: waning
+  zodiac: taurus
+  chakra: solar plexus
+  properties:
+    - purification
+    - protection
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - wear gloves when handling
+      - sap is irritating to the skin
+      - milky sap may blister the skin
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - cunningham-herbs

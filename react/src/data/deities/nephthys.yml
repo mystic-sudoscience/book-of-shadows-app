@@ -1,0 +1,52 @@
+nephthys:
+  type: goddess
+  description: Goddess of the dead
+  culture: Egyptian
+  also known as:
+    - nebet-het
+  properties:
+    - afterlife
+    - consciousness
+    - death
+    - dedication/devotion
+    - divination
+    - dream work
+    - gratitude
+    - grief
+    - healing
+    - intuition
+    - life
+    - lust
+    - magic
+    - night magic
+    - nightmares
+    - otherworld/underworld
+    - rebirth/renewal
+    - security
+    - sorrow
+    - spirits
+    - support
+  core properties:
+    - afterlife
+    - consciousness
+    - death
+    - dream work
+    - grief
+    - magic
+    - night magic
+    - otherworld/underworld
+  notes:
+    - general magic
+  correspondences:
+    imagery:
+      - falcon
+      - gorilla
+      - hawk
+      - kite
+      - vulture
+    element:
+      - earth
+    holiday:
+      - samhain
+  citation:
+    - kynes-correspondences

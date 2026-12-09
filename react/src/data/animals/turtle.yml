@@ -1,0 +1,46 @@
+turtle:
+  type: reptile & amphibian
+  properties:
+    - abundance
+    - courage
+    - cycles
+    - defense
+    - energy
+    - fairness
+    - fertility
+    - grounding
+    - healing
+    - knowledge
+    - life
+    - psychic energy
+    - relationships
+    - respect
+    - security
+    - skills
+    - travel
+    - wisdom
+  core properties:
+    - abundance
+    - courage
+    - cycles
+    - fertility
+    - grounding
+    - healing
+    - security
+    - wisdom
+  varieties:
+    sea:
+      properties:
+        - balance
+        - determination
+        - hearing
+        - longevity
+        - manifest dreams
+        - motivation
+        - success
+        - trust senses
+      citation:
+        - johnson-mystical-stitches
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

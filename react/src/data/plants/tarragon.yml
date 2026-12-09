@@ -1,0 +1,31 @@
+tarragon:
+  botanical name: Artemisia dracunculus
+  parts used: leaves
+  planet: neptune, mars
+  element: water, fire
+  zodiac: scorpio, leo, capricorn
+  chakra: root, sacral, heart
+  properties:
+    - banish
+    - goddess magic
+    - intuition
+    - love
+    - luck
+    - protection
+    - provide comfort
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+  medicinal:
+    herbal actions:
+      western:
+        - digestive tonic
+        - sedative
+        - antioxidant
+        - emmenagogue
+    uses:
+      - toothache
+  citation:
+    - riteofritual-apothecary
+    - aspca-plants

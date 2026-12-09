@@ -1,0 +1,47 @@
+lynx:
+  type: mammal
+  properties:
+    - astral realm
+    - clairvoyance
+    - divination
+    - hidden or secret knowledge
+    - integrity
+    - intellectual
+    - intelligence
+    - knowledge
+    - love
+    - motivation
+    - power
+    - secrets
+    - shyness
+    - sight
+    - skills
+    - truth
+  core properties:
+    - clairvoyance
+    - divination
+    - hidden or secret knowledge
+    - intelligence
+    - knowledge
+    - secrets
+    - sight
+    - truth
+  notes:
+    - hidden knowledge
+    - psychic power
+  correspondences:
+    deity:
+      - dionysus
+      - freya
+      - lugh
+    direction:
+      - north
+    number:
+      - 11
+    planet:
+      - venus
+    season:
+      - autumn
+      - winter
+  citation:
+    - kynes-correspondences

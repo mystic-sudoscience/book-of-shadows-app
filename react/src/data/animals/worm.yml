@@ -1,0 +1,19 @@
+worm:
+  type: insect & misc
+  properties:
+    - agriculture
+    - avert obstacles
+    - purification
+    - rebirth/renewal
+  varieties:
+    earthworm:
+      properties:
+        - fertility of the land
+        - grounding
+        - support
+        - transformation
+      citation:
+        - johnson-mystical-stitches
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

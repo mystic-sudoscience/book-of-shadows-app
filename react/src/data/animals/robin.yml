@@ -1,0 +1,32 @@
+robin:
+  type: bird
+  properties:
+    - changes
+    - growth
+    - happiness
+    - luck
+    - messages/omens
+    - spirits
+    - wisdom
+    - wishes
+  notes:
+    - wisdom of change
+  correspondences:
+    chakra:
+      - throat
+    deity:
+      - belenus
+    element:
+      - fire
+    holiday:
+      - imbolc
+      - new year's day
+      - summer solstice
+      - yule
+    season:
+      - spring
+    zodiac:
+      - aries
+      - taurus
+  citation:
+    - kynes-correspondences

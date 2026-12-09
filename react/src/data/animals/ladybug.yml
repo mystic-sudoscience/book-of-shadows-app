@@ -1,0 +1,17 @@
+ladybug:
+  type: insect & misc
+  properties:
+    - aggression
+    - agriculture
+    - goals
+    - happiness
+    - long-term goals
+    - luck
+    - messages/omens
+    - obstacles
+    - wishes
+  correspondences:
+    element:
+      - fire
+  citation:
+    - kynes-correspondences

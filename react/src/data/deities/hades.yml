@@ -1,0 +1,35 @@
+hades:
+  type: god
+  description: God of death and the underworld; provider of fertility and wealth
+  culture: Greek
+  properties:
+    - abundance
+    - acceptance
+    - afterlife
+    - darkness
+    - death
+    - fertility
+    - generosity
+    - money
+    - otherworld/underworld
+    - prosperity
+    - wealth
+  correspondences:
+    imagery:
+      - dog
+      - owl (screech)
+      - sheep (black)
+      - snake
+      - wolf
+    holiday:
+      - samhain
+    number:
+      - 13
+    plant:
+      - cypress
+      - oak
+      - poplar
+    zodiac:
+      - sagittarius
+  citation:
+    - kynes-correspondences

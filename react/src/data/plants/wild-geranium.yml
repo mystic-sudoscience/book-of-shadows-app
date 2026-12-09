@@ -1,0 +1,38 @@
+wild geranium:
+  botanical name: Geranium maculatum
+  type: herb & garden
+  parts used: leaves, flowers
+  planet: venus
+  element: water
+  moon: full
+  zodiac: cancer
+  chakra: root
+  properties:
+    - fertility
+    - love
+    - protection
+  toxicity:
+    humans: false
+    dogs: false
+    cats: false
+    notes:
+      - take for only a few weeks at a time
+  medicinal:
+    parts used: root, aerial parts
+    key constituents:
+      - tannins
+    herbal actions:
+      western:
+        - astringent
+        - styptic
+    uses:
+      - irritable bowel syndrome
+      - hemorrhoids
+      - cuts and scrapes
+      - heavy menstrual bleeding
+      - vaginal discharge
+  citation:
+    - morgana-green-witch
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - gbif-backbone

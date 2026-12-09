@@ -1,0 +1,80 @@
+goat:
+  type: mammal
+  properties:
+    - abundance
+    - beginnings
+    - connections
+    - fertility
+    - freedom
+    - independence
+    - life
+    - magic
+    - past lives
+    - rebirth/renewal
+    - security
+    - sex magic
+    - sexuality
+    - sight
+    - sorrow
+    - spirits
+    - stability
+    - support
+    - vitality
+  core properties:
+    - abundance
+    - fertility
+    - freedom
+    - magic
+    - security
+    - sexuality
+    - stability
+    - vitality
+  notes:
+    - connection to past lives
+    - vitality
+    - emotional security (mountain goat)
+    - sexual vigor
+  correspondences:
+    deity:
+      - agni
+      - aphrodite
+      - artemis
+      - holle
+      - athena
+      - bacchus
+      - cailleach bheur
+      - dionysus
+      - faunus
+      - freya
+      - hermes
+      - mercury
+      - pan
+      - pushan
+      - silvanus
+      - thor
+      - zeus
+    element:
+      - earth
+      - fire
+    holiday:
+      - beltane
+      - lupercalia
+    planet:
+      - moon
+      - saturn
+      - sun
+    plant:
+      - ash
+    season:
+      - spring
+      - summer
+    zodiac:
+      - aries
+      - capricorn
+      - taurus
+  varieties:
+    mountain:
+      properties:
+        - emotional security
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,34 @@
+condor:
+  type: bird
+  properties:
+    - action
+    - authority
+    - connections
+    - contact spirits
+    - healing
+    - insight
+    - leadership
+    - limitations/boundaries
+    - manifestation
+    - prophecy
+    - protection
+    - purification
+    - rebirth/renewal
+    - sight
+    - strength
+  core properties:
+    - contact spirits
+    - healing
+    - insight
+    - manifestation
+    - prophecy
+    - protection
+    - purification
+    - rebirth/renewal
+  correspondences:
+    element:
+      - air
+    planet:
+      - sun
+  citation:
+    - kynes-correspondences

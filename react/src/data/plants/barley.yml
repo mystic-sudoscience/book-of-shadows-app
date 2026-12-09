@@ -1,0 +1,37 @@
+barley:
+  botanical name: Hordeum vulgare
+  type: grain
+  planet: venus, earth
+  element: earth
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - healing
+    - love
+    - protection
+    - wealth
+  holiday:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    color:
+      - yellow
+    deity:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - geb
+      - inanna
+      - lugh
+      - odin
+    moon:
+      - full (august)
+      - full (september)
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

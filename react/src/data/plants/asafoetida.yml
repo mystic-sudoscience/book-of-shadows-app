@@ -1,0 +1,79 @@
+asafoetida:
+  botanical name: Ferula assa-foetida, Ferula foetida, Ferula rubricaulis
+  type: misc
+  planet: mars
+  element: fire
+  properties:
+    - assertiveness
+    - banish
+    - black magic
+    - calm
+    - healing
+    - protection
+    - purification
+    - set hexes
+    - smell
+    - spirits
+    - exorcism
+  toxicity:
+    notes:
+      - avoid if pregnant
+      - do not give to a child with colic
+      - may be harmful to young babies
+  medicinal:
+    botanical name: Ferula assa-foetida
+    parts used: oleo-gum-resin
+    key constituents:
+      - volatile oil
+      - disulphides
+      - resin
+      - sesquiterpenoid coumarins
+      - foetidin
+      - gum
+    herbal actions:
+      western:
+        - carminative
+        - expectorant
+        - antihypertensive
+    energetics:
+      western:
+        temperature:
+          - warm
+        taste:
+          - pungent
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - heavy
+          - unctuous
+        dosha:
+          - pitta increasing
+          - vata decreasing
+        channel:
+          - female reproductive
+          - nervous
+    uses:
+      - gas
+      - bloating
+      - indigestion
+      - constipation
+      - bronchitis
+      - asthma
+      - whooping cough
+      - neurotic states
+    preparations:
+      - tablets
+      - tincture
+    dosage:
+      - a low dose, 100 mg to 1 g a day, or 1-3 ml a day of a 1:3 tincture in 75%
+    interactions:
+      - none known
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - herbalreality-herbs

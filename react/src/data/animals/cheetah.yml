@@ -1,0 +1,13 @@
+cheetah:
+  type: mammal
+  properties:
+    - adaptability
+    - community
+    - concentration/focus
+    - freedom
+    - respect
+    - self-improvement
+    - self-respect
+    - sight
+  citation:
+    - kynes-correspondences

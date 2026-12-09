@@ -1,0 +1,76 @@
+aconite:
+  botanical name: Aconitum napellus
+  parts used: leaves, flowers
+  planet: saturn
+  element: water
+  moon: waning
+  zodiac: scorpio
+  chakra: root
+  properties:
+    - anxiety
+    - astral realm
+    - calm
+    - consecrate/bless
+    - enchantment
+    - fear
+    - invisibility
+    - protection
+    - relationships
+    - self-improvement
+    - sensitivity
+    - skills
+    - soothe mind
+    - stimulation
+    - strength
+    - support
+    - witches/witchcraft
+  core properties:
+    - anxiety
+    - astral realm
+    - calm
+    - consecrate/bless
+    - enchantment
+    - protection
+    - strength
+    - witches/witchcraft
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - all parts are toxic, especially the roots, seeds and leaves before flowering
+      - root has been mistaken for wild horseradish
+      - wear gloves when handling
+      - use only under professional supervision
+      - contains aconitine, which is toxic
+      - contains aconitine, which is toxic to horses and livestock
+  holiday:
+    - samhain
+  medicinal:
+    restriction: practitioner only
+    parts used: root
+    key constituents:
+      - terpenoid alkaloids
+      - aconitine
+    herbal actions:
+      western:
+        - analgesic
+        - sedative
+    uses:
+      - bruises
+      - neuralgia
+      - asthma
+      - heart failure
+    safety:
+      - all parts are toxic, especially the root and seeds
+      - use only under professional supervision
+      - wear gloves when handling
+  citation:
+    - morgana-green-witch
+    - chevallier-herbal-medicine
+    - kynes-correspondences
+    - csu-poisonous-plants
+    - pubchem
+    - cunningham-herbs

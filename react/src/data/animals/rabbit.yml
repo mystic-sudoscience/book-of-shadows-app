@@ -1,0 +1,55 @@
+rabbit:
+  type: mammal
+  properties:
+    - abundance
+    - alert mind
+    - anxiety
+    - attract love
+    - attraction
+    - awareness
+    - cunning
+    - divination
+    - fertility
+    - home
+    - intuition
+    - life
+    - love
+    - moon magic
+    - overcome fear
+    - quick mind
+    - security
+    - sensitivity
+    - sexuality
+    - spirits
+    - well-being
+    - witches/witchcraft
+  core properties:
+    - abundance
+    - anxiety
+    - divination
+    - fertility
+    - love
+    - moon magic
+    - quick mind
+    - sensitivity
+    - sexuality
+    - witches/witchcraft
+  notes:
+    - gentleness
+  correspondences:
+    deity:
+      - hecate
+      - ostara
+    holiday:
+      - beltane
+      - ostara
+    planet:
+      - moon
+    season:
+      - spring
+    time:
+      - dawn
+      - dusk
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

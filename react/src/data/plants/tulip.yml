@@ -1,0 +1,23 @@
+tulip:
+  botanical name: Tulipa spp.
+  parts used: flower
+  planet: venus
+  element: earth
+  moon: full
+  zodiac: virgo
+  chakra: heart
+  properties:
+    - prosperity
+    - love
+    - protection
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - bulbs are toxic to humans; flowers are nontoxic
+  citation:
+    - morgana-green-witch
+    - aspca-plants
+    - cunningham-herbs

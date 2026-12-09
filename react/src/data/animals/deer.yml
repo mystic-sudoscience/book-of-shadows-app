@@ -1,0 +1,117 @@
+deer:
+  type: mammal
+  properties:
+    - activate/awaken
+    - adaptability
+    - affection
+    - awareness
+    - balance
+    - calm
+    - clarity
+    - cycles
+    - generosity
+    - grace
+    - guidance
+    - guidance of souls
+    - innocence
+    - kindness
+    - light
+    - listening
+    - motivation
+    - peace
+    - purification
+    - purity
+    - purpose
+    - secrets
+    - sensitivity
+    - spirits
+    - touch
+    - unconditional love
+    - wisdom
+  core properties:
+    - activate/awaken
+    - grace
+    - guidance
+    - innocence
+    - kindness
+    - peace
+    - purity
+    - sensitivity
+    - spirits
+    - unconditional love
+  notes:
+    - awaken new adventures
+    - gentleness
+    - guide souls
+  correspondences:
+    deity:
+      - artemis
+      - athena
+      - cailleach bheur
+      - diana
+    holiday:
+      - imbolc
+    number:
+      - 7
+    planet:
+      - sun
+    plant:
+      - pine
+    season:
+      - autumn
+      - spring
+    zodiac:
+      - gemini
+  varieties:
+    doe:
+      properties:
+        - communication
+        - enchantment
+        - goals
+        - gratitude
+        - long-term goals
+      correspondences:
+        zodiac:
+          - leo
+          - sagittarius
+    fawn:
+      properties:
+        - rebirth/renewal
+    stag:
+      energy:
+        - yang
+      properties:
+        - knowledge
+        - longevity
+        - messages/omens
+        - otherworld/underworld
+        - rebirth/renewal
+        - shamanic work
+        - shyness
+        - support
+      notes:
+        - messages/omens from the otherworld/udi/fe
+        - white otherworld/underworld
+        - white quests
+      correspondences:
+        deity:
+          - adonis
+          - aphrodite
+          - apollo
+          - cernunnos
+          - gwydion
+          - nemesis
+          - silvanus
+        element:
+          - earth
+        holiday:
+          - yule
+        planet:
+          - earth
+          - jupiter
+    white stag:
+      properties:
+        - otherworld/underworld
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

@@ -1,0 +1,53 @@
+njord:
+  type: god
+  description: God of wealth, fertility, seacoasts, ships, and sailors
+  culture: Norse, Teutonic
+  also known as:
+    - niord
+    - nordur
+  properties:
+    - authority
+    - business
+    - calm
+    - discipline
+    - fertility
+    - generosity
+    - home
+    - luck
+    - money
+    - prophecy
+    - prosperity
+    - protection
+    - strength
+    - success
+    - travel
+    - wealth
+  core properties:
+    - fertility
+    - luck
+    - money
+    - prosperity
+    - protection
+    - success
+    - travel
+    - wealth
+  correspondences:
+    imagery:
+      - seagull
+      - swan
+    crystal:
+      - amber
+      - jet
+      - malachite
+    element:
+      - fire
+      - water
+    season:
+      - summer
+    time:
+      - dusk
+    zodiac:
+      - libra
+      - scorpio
+  citation:
+    - kynes-correspondences

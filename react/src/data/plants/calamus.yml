@@ -1,0 +1,71 @@
+calamus:
+  botanical name: Acorus calamus
+  planet: moon
+  element: water
+  zodiac: cancer
+  chakra: root, solar plexus
+  properties:
+    - luck
+    - healing
+    - money
+    - protection
+    - prosperity
+    - manifestation
+  toxicity:
+    humans: true
+    notes:
+      - toxic, and several plants sold as calamus are very dangerous; do not take internally
+      - contains asarone, which is toxic in large amounts
+  medicinal:
+    restriction: with caution
+    parts used: rhizome
+    key constituents:
+      - volatile oil
+      - sesquiterpenes
+      - asarone
+      - saponins
+      - bitter principle acorin
+      - mucilage
+    herbal actions:
+      ayurvedic:
+        - clear the head
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - bitter
+          - pungent
+      chinese:
+        temperature:
+          - aromatic
+    uses:
+      - weak digestion
+      - bloating
+      - gas
+      - colic
+      - abdominal cramps
+      - digestive headaches
+      - poor appetite
+      - nervous system tonic
+      - gastritis
+    preparations:
+      - decoction
+      - tincture
+      - powder
+    dosage:
+      - dried root, 1-5 g a day, or tincture 1:5 in 60%, 1-5 ml a day
+      - combine with aromatic herbs such as fennel, cardamom and peppermint to offset its emetic effect
+    safety:
+      - banned by the us fda because of beta-asarone, which is not present in all varieties
+    interactions:
+      - none known
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - pubchem
+    - herbalreality-herbs

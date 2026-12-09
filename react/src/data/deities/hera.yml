@@ -1,0 +1,67 @@
+hera:
+  type: goddess
+  description: Sky goddess and wife of Zeus
+  culture: Greek
+  also known as:
+    - here
+  properties:
+    - anger
+    - banish
+    - business
+    - communication
+    - community
+    - death
+    - energy
+    - fertility
+    - fidelity
+    - jealousy
+    - love
+    - marriage
+    - prophecy
+    - protection
+    - rebirth/renewal
+    - wisdom
+  core properties:
+    - anger
+    - fertility
+    - fidelity
+    - jealousy
+    - love
+    - marriage
+    - protection
+    - wisdom
+  correspondences:
+    imagery:
+      - cattle (cow)
+      - crane
+      - cuckoo
+      - dog
+      - goose
+      - hare
+      - hawk
+      - lion
+      - peacock
+      - stork
+    element:
+      - air
+    holiday:
+      - new year's day
+      - ostara
+    number:
+      - 8
+    planet:
+      - jupiter
+      - pluto
+      - saturn
+    plant:
+      - apple
+      - iris
+      - lily
+      - oak
+      - orris
+      - pomegranate
+      - willow
+    zodiac:
+      - leo
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,586 @@
+/* ----------------------------------------  PAGE  --------------------------------- */
+main {
+  padding: 24px;
+  text-align: left;
+}
+
+main > section {
+  margin-bottom: 40px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+/* ----------------------------------------  ITEM CARD  --------------------------------- */
+.item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.item-card header h2 {
+  margin: 2px 0 0;
+}
+
+.item-kind {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--accent);
+}
+
+.item-description {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.card-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.card-section h3 {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--text);
+}
+
+.item-card h3 {
+  margin: 0;
+}
+
+/* ----------------------------------------  INLINE LIST  --------------------------------- */
+.inline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.inline-list li:not(:last-child)::after {
+  content: '·';
+  margin: 0 6px;
+  color: var(--border);
+}
+
+.other-intentions {
+  font-size: 13px;
+}
+
+.inline-link {
+  font: inherit;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.inline-link:hover,
+.inline-link:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ----------------------------------------  CORRESPONDENCES  --------------------------------- */
+.correspondences {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 14px;
+  margin: 0;
+  align-items: baseline;
+}
+
+.correspondences div {
+  display: contents;
+}
+
+.correspondences dt {
+  font-size: 12px;
+  text-transform: capitalize;
+  color: var(--text);
+}
+
+.correspondences dd {
+  margin: 0;
+  color: var(--text-h);
+}
+
+/* ----------------------------------------  COLLAPSIBLE  --------------------------------- */
+.card-more {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.card-more:empty {
+  display: none;
+}
+
+.collapsible {
+  font-size: 13px;
+}
+
+.collapsible summary {
+  cursor: pointer;
+  color: var(--accent);
+  width: fit-content;
+}
+
+.collapsible[open] summary {
+  margin-bottom: 6px;
+}
+
+.card-section .collapsible summary {
+  font-size: 12px;
+}
+
+/* ----------------------------------------  TAGS  --------------------------------- */
+.tag-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag {
+  display: inline-block;
+  font: inherit;
+  font-size: 13px;
+  padding: 2px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: inherit;
+}
+
+button.tag {
+  cursor: pointer;
+}
+
+button.tag:hover,
+button.tag:focus-visible {
+  border-color: var(--accent-border);
+  color: var(--text-h);
+}
+
+/* ----------------------------------------  ITEM BUTTON  --------------------------------- */
+.item-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+  text-align: left;
+}
+
+.item-button:hover,
+.item-button:focus-visible {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+}
+
+.item-button-kind {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+/* ----------------------------------------  MEDICINAL  --------------------------------- */
+.medicinal-link {
+  align-self: flex-start;
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 12px;
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.medicinal-link:hover,
+.medicinal-link:focus-visible {
+  background: var(--accent-bg);
+}
+
+.medicinal .restriction {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b45309;
+  background: rgba(217, 119, 6, 0.12);
+}
+
+.medicinal .energetics {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.medicinal .energetics div {
+  display: contents;
+}
+
+.medicinal .energetics dt {
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.medicinal .energetics dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.notes {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.toxic-to {
+  font-size: 14px;
+  color: #dc2626;
+}
+
+/* ----------------------------------------  CITATIONS  --------------------------------- */
+.citations {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+}
+
+.citations li + li {
+  margin-top: 4px;
+}
+
+/* ----------------------------------------  HOVER TAGS  --------------------------------- */
+.hover {
+  position: relative;
+  display: inline-block;
+}
+
+.tag-hover {
+  cursor: help;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+
+.tag-warning {
+  background: rgba(217, 119, 6, 0.15);
+  color: #b45309;
+}
+
+.hover-tip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 280px;
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  text-align: left;
+}
+
+.hover-tip::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 0;
+  right: 0;
+  height: 6px;
+}
+
+.hover:hover .hover-tip,
+.hover:focus-within .hover-tip {
+  display: flex;
+}
+
+.hover-tip .notes {
+  padding-left: 16px;
+  font-size: 13px;
+}
+
+.hover-tip strong {
+  color: var(--text-h);
+}
+
+.hover-tip dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 10px;
+  margin: 0;
+}
+
+.hover-tip dl div {
+  display: contents;
+}
+
+.hover-tip dt {
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.hover-tip dd {
+  margin: 0;
+}
+
+.hover-tip small {
+  font-size: 11px;
+}
+
+.compound-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.compound-sources a {
+  color: var(--accent);
+}
+
+/* ----------------------------------------  CARD DETAILS  --------------------------------- */
+.also-known-as {
+  font-size: 13px;
+  font-style: italic;
+}
+
+.botanical-name {
+  font-style: italic;
+  font-size: 14px;
+  margin-top: -8px;
+}
+
+/* ----------------------------------------  FACTS  --------------------------------- */
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.facts div {
+  display: contents;
+}
+
+.facts dt {
+  color: var(--text-h);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+/* ----------------------------------------  VARIETIES  --------------------------------- */
+.variety-row {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 13px;
+}
+
+.variety-row > span {
+  flex-shrink: 0;
+  color: var(--text);
+}
+
+.variety-row .inline-list {
+  font-size: 13px;
+}
+
+.variety-row .inline-link {
+  color: var(--accent);
+}
+
+.varieties {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.variety {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.variety summary {
+  cursor: pointer;
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.variety[open] {
+  padding-bottom: 8px;
+}
+
+.variety .tag-list,
+.variety .inline-list,
+.variety .correspondences {
+  margin-top: 6px;
+}
+
+
+/* ----------------------------------------  SIDE PANEL  --------------------------------- */
+.side-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  width: min(420px, 100vw);
+  overflow-y: auto;
+  padding: 48px 16px 16px;
+  box-sizing: border-box;
+  background: var(--bg);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.side-panel .item-card {
+  box-shadow: none;
+}
+
+.side-panel-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  font-size: 22px;
+  line-height: 1;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.side-panel-close:hover,
+.side-panel-close:focus-visible {
+  border-color: var(--accent-border);
+}
+
+/* ----------------------------------------  FOCUSED VARIETY  --------------------------------- */
+.variety-focus {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.variety-focus > h3 {
+  margin: 0;
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+.variety-focus .card-section:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.variety-row .inline-link.is-current {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ----------------------------------------  SIDE PANEL BACK  --------------------------------- */
+.side-panel-back {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+
+/* ----------------------------------------  TOGGLE  --------------------------------- */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.toggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.toggle button {
+  font: inherit;
+  font-size: 12px;
+  padding: 3px 10px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.toggle button[aria-pressed='true'] {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.empty-note {
+  font-size: 13px;
+  color: var(--text);
+}

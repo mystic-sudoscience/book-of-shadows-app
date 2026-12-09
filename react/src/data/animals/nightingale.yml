@@ -1,0 +1,23 @@
+nightingale:
+  type: bird
+  properties:
+    - beauty
+    - communication
+    - connections
+    - darkness
+    - eloquence
+    - energy
+    - grief
+    - healing
+    - hope
+    - night magic
+  notes:
+    - eloquence
+    - connection between death and love
+  correspondences:
+    planet:
+      - moon
+    plant:
+      - lotus
+  citation:
+    - kynes-correspondences

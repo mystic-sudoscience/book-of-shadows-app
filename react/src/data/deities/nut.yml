@@ -1,0 +1,29 @@
+nut:
+  type: goddess
+  description: Goddess of the night sky
+  culture: Egyptian
+  properties:
+    - astral realm
+    - cosmic energy
+    - night magic
+    - nightmares
+    - protection
+    - rebirth/renewal
+    - weather
+  correspondences:
+    imagery:
+      - boar
+      - cattle (cow)
+      - pig (sow)
+    crystal:
+      - lapis lazuli
+    element:
+      - air
+    planet:
+      - jupiter
+    plant:
+      - sycamore
+    zodiac:
+      - aquarius
+  citation:
+    - kynes-correspondences

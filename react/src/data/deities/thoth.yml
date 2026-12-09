@@ -1,0 +1,73 @@
+thoth:
+  type: god
+  description: God of wisdom, time, magic, medicine; messenger and secretary of the gods
+  culture: Egyptian
+  also known as:
+    - djehuty
+  properties:
+    - balance
+    - business
+    - clarity
+    - communication
+    - creativity
+    - destiny
+    - divination
+    - guardian
+    - guidance
+    - healing
+    - honesty
+    - intellectual
+    - justice
+    - knowledge
+    - learning
+    - life
+    - magic
+    - mental power
+    - messages/omens
+    - mind
+    - moon magic
+    - otherworld/underworld
+    - peace
+    - prophecy
+    - rebirth/renewal
+    - secrets
+    - success
+    - truth
+    - wisdom
+  core properties:
+    - communication
+    - divination
+    - healing
+    - justice
+    - knowledge
+    - magic
+    - mind
+    - prophecy
+    - truth
+    - wisdom
+  notes:
+    - general magic
+    - writing communication
+  correspondences:
+    imagery:
+      - baboon
+      - dog
+      - gorilla
+      - ibis
+      - lizard
+    element:
+      - air
+    holiday:
+      - mabon
+    planet:
+      - mercury
+      - moon
+    plant:
+      - bamboo
+    weekday:
+      - monday
+    zodiac:
+      - gemini
+      - libra
+  citation:
+    - kynes-correspondences

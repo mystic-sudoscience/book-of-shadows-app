@@ -1,0 +1,19 @@
+sea horse:
+  type: marine life
+  properties:
+    - confidence
+    - creativity
+    - determination
+    - family
+    - grace
+    - happiness
+    - romance
+  notes:
+    - fatherhood
+  correspondences:
+    deity:
+      - manannan
+      - neptune
+      - poseidon
+  citation:
+    - kynes-correspondences

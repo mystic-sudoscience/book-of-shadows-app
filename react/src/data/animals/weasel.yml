@@ -1,0 +1,29 @@
+weasel:
+  type: mammal
+  properties:
+    - awareness
+    - clarity
+    - creativity
+    - integrity
+    - intellectual
+    - intelligence
+    - power
+    - prophecy
+    - provide comfort
+    - revenge
+    - secrets
+    - success
+    - warrior energy
+    - witches/witchcraft
+  notes:
+    - clarity for hidden meaning
+    - comfort in solitude
+    - deceit
+    - discover secrets
+    - supernatural power
+    - warriors
+  correspondences:
+    deity:
+      - demeter
+  citation:
+    - kynes-correspondences

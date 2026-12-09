@@ -1,0 +1,46 @@
+helios:
+  type: god
+  description: Sun god
+  culture: Greek
+  also known as:
+    - helius
+  properties:
+    - agriculture
+    - beauty
+    - business
+    - fertility
+    - growth
+    - light
+    - solar energy
+    - solar magic
+    - warmth
+    - wealth
+    - wishes
+  correspondences:
+    imagery:
+      - cattle (ox)
+      - chicken (rooster)
+      - crocodile
+      - horse (white)
+      - lion
+    crystal:
+      - beryl (golden)
+    holiday:
+      - imbolc
+      - yule
+    metal:
+      - brass
+      - gold
+    planet:
+      - sun
+    plant:
+      - frankincense
+      - laurel
+      - oak 
+      - heliotrope
+    weekday:
+      - sunday
+    zodiac:
+      - leo
+  citation:
+    - kynes-correspondences

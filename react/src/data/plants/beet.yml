@@ -1,0 +1,57 @@
+beet:
+  botanical name: Beta vulgaris
+  planet: saturn
+  element: earth
+  properties:
+    - love
+  medicinal:
+    parts used: root
+    key constituents:
+      - betaine
+      - betanin
+      - inorganic nitrate
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - carminative
+        - expectorant
+        - galactagogue
+        - hepatoprotective
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - salty
+          - sour
+          - sweet
+    uses:
+      - high cholesterol
+      - liver support
+      - gallbladder problems
+      - high blood pressure
+      - immune support
+    preparations:
+      - juice
+      - powder
+      - capsules
+    dosage:
+      - fresh as food or juice; the leaves are nutritious too
+      - dried powder, 1-2 teaspoons a day
+    safety:
+      - turns urine red or pink in about 10-14% of people, which is harmless
+    interactions:
+      - none known
+    contraindications:
+      - use with caution with kidney weakness
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - herbalreality-herbs

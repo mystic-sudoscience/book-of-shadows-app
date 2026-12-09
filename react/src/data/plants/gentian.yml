@@ -1,0 +1,96 @@
+gentian:
+  botanical name: Gentiana lutea
+  planet: mars
+  element: fire
+  zodiac: aries
+  chakra: solar plexus
+  properties:
+    - love
+    - power
+    - break hexes
+    - inner strength
+    - strength
+    - protection
+  toxicity:
+    notes:
+      - may cause ulcers
+      - may upset digestion if taken internally
+      - do not take with acid indigestion or a peptic ulcer
+  medicinal:
+    parts used: root
+    key constituents:
+      - bitter principles
+      - gentiopicroside
+      - amarogentin
+      - gentianose
+      - inulin
+      - phenolic acids
+    herbal actions:
+      western:
+        - antiemetic
+        - bitter
+        - cholagogue and choleretic
+        - digestive tonic
+        - febrifuge
+        - hepatoprotective
+        - stomachic
+        - vermifuge
+      chinese:
+        - clear heat and dry damp
+        - clear heat and relieve toxicity
+        - drain dampness
+        - drain fire
+        - expel parasites
+    energetics:
+      western:
+        temperature:
+          - cold
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - aromatic
+          - bitter
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - bitter
+        channel:
+          - gallbladder
+          - liver
+    uses:
+      - weak digestion
+      - poor appetite
+      - gas
+      - bloating
+      - indigestion
+      - nutrient absorption
+      - anemia
+      - heavy menstrual bleeding
+      - fevers
+    preparations:
+      - tincture
+      - decoction
+      - powder
+      - extract
+      - infusion
+    dosage:
+      - tincture 1:5 in 45%, 1-2 ml 3 times a day, 10-20 minutes before meals
+      - fluid extract 1:1 in 45%, 0.5-1 ml up to twice a day
+      - decoction, 1-2 g dried root per cup simmered 10 minutes, drunk warm before a meal
+      - dried root, 0.5-2 g 3 times a day before meals
+    safety:
+      - long history of use with few side effects
+      - not recommended in pregnancy or breastfeeding
+    interactions:
+      - may in theory add to blood pressure medication
+    contraindications:
+      - stomach or duodenal ulcers
+      - excess stomach acid, gastritis or acid reflux
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - herbalreality-herbs

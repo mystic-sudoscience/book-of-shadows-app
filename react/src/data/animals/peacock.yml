@@ -1,0 +1,65 @@
+peacock:
+  type: bird
+  properties:
+    - abundance
+    - attraction
+    - beauty
+    - confidence
+    - connections
+    - death
+    - dignity
+    - funeral rites
+    - harmony
+    - honesty
+    - longevity
+    - manifestation
+    - past lives
+    - peace
+    - power
+    - pride
+    - prosperity
+    - protection
+    - psychic ability
+    - rebirth/renewal
+    - visions
+    - wisdom
+  core properties:
+    - abundance
+    - beauty
+    - confidence
+    - dignity
+    - pride
+    - prosperity
+    - protection
+    - psychic ability
+    - rebirth/renewal
+    - wisdom
+  notes:
+    - connection to past lives
+    - funerary symbol
+  correspondences:
+    deity:
+      - amun
+      - brahma
+      - devi
+      - hera
+      - hermes
+      - hestia
+      - horus
+      - iris
+      - juno
+      - pan
+      - sarasvati
+      - zeus
+    element:
+      - fire
+    moon:
+      - full
+    planet:
+      - moon
+      - sun
+    zodiac:
+      - aquarius
+      - leo
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,46 @@
+salmon:
+  type: marine life
+  properties:
+    - abundance
+    - changes
+    - cycles
+    - determination
+    - divination
+    - endurance
+    - guardian
+    - guidance
+    - healing
+    - insight
+    - intuition
+    - knowledge
+    - motivation
+    - rebirth/renewal
+    - reversal
+    - shamanic work
+    - shape shift
+    - strength
+    - support
+    - wisdom
+  core properties:
+    - abundance
+    - cycles
+    - determination
+    - endurance
+    - insight
+    - knowledge
+    - rebirth/renewal
+    - wisdom
+  notes:
+    - ancient knowledge
+    - shapeshifting
+    - spiritual knowledge
+    - understanding divination
+  correspondences:
+    deity:
+      - cerridwen
+      - mabon
+    plant:
+      - hazel
+      - rowan
+  citation:
+    - kynes-correspondences

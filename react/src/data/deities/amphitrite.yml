@@ -1,0 +1,26 @@
+amphitrite:
+  type: goddess
+  description: Sea goddess and personification of the sea
+  culture: Greek
+  properties:
+    - calm
+    - emotions
+    - energy
+    - freedom
+    - weather
+  notes:
+    - calm storms
+  correspondences:
+    imagery:
+      - dolphin
+      - seal
+      - conch
+      - mussel
+    element:
+      - water
+    number:
+      - 6
+    planet:
+      - neptune
+  citation:
+    - kynes-correspondences

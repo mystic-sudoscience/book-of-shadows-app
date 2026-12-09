@@ -1,0 +1,98 @@
+bear:
+  type: mammal
+  energy:
+    - yang
+    - yin
+  properties:
+    - activate/awaken
+    - adaptability
+    - astral realm
+    - authority
+    - changes
+    - communicate with spirits
+    - communication
+    - connections
+    - courage
+    - cunning
+    - cycles
+    - danger
+    - death
+    - defense
+    - dream work
+    - endurance
+    - energy
+    - growth
+    - healing
+    - hearing
+    - introspection
+    - maternal protection
+    - nurture
+    - otherworld/underworld
+    - pleasure
+    - power
+    - protection
+    - rebirth/renewal
+    - revenge
+    - self-improvement
+    - self-knowledge
+    - shamanic work
+    - sleep
+    - smell
+    - spirits
+    - strength
+    - subconscious
+    - transformation
+    - travel
+    - wealth
+    - wisdom
+  core properties:
+    - courage
+    - dream work
+    - healing
+    - introspection
+    - maternal protection
+    - power
+    - protection
+    - rebirth/renewal
+    - shamanic work
+    - sleep
+    - strength
+    - wisdom
+  notes:
+    - awaken potentials
+    - communication with spirits
+    - inner stores of energy
+    - nurture the inner self
+    - protective power
+    - spiritual growth
+  correspondences:
+    color:
+      - black
+    deity:
+      - artemis
+      - artio
+      - brigid
+      - diana
+    direction:
+      - north
+    element:
+      - earth
+    holiday:
+      - yule
+    planet:
+      - moon
+    season:
+      - spring
+      - summer
+    zodiac:
+      - virgo
+  varieties:
+    black:
+      properties:
+        - crossroads
+    grizzly:
+      properties:
+        - face danger
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

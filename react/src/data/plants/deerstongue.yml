@@ -1,0 +1,27 @@
+deerstongue:
+  botanical name: Carphephorus odoratissimus, Frasera speciosa
+  type: misc
+  planet: mars
+  element: fire
+  properties:
+    - animals
+    - authority
+    - awareness
+    - challenges
+    - justice
+    - love
+    - lust
+    - marriage
+    - passion
+    - power
+    - psychic ability
+    - skills
+  notes:
+    - attracts men
+  toxicity:
+    notes:
+      - do not take internally
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - gbif-backbone

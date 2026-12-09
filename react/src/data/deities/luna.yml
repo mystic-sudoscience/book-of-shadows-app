@@ -1,0 +1,33 @@
+luna:
+  type: goddess
+  description: Goddess of the moon
+  culture: Rom an
+  properties:
+    - enchantment
+    - love
+    - moon magic
+    - romance
+  notes:
+    - sleep
+  correspondences:
+    color:
+      - silver
+    crystal:
+      - moonstone
+      - selenite
+    holiday:
+      - festival of luna
+    metal:
+      - silver
+    number:
+      - 9
+    planet:
+      - moon
+    plant:
+      - moonwort
+      - rowan
+      - willow
+    zodiac:
+      - cancer
+  citation:
+    - kynes-correspondences

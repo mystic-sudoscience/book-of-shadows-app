@@ -1,0 +1,41 @@
+gorilla:
+  type: mammal
+  properties:
+    - adaptability
+    - aggression
+    - authority
+    - communication
+    - community
+    - family
+    - generosity
+    - goodness
+    - grounding
+    - integrity
+    - intellectual
+    - intelligence
+    - intuition
+    - leadership
+    - peace
+    - power
+    - strength
+    - support
+  core properties:
+    - community
+    - family
+    - generosity
+    - grounding
+    - intelligence
+    - peace
+    - power
+    - strength
+  notes:
+    - gentleness
+    - leadership (silverback)
+    - maternal intuition
+  correspondences:
+    deity:
+      - nephthys
+      - osiris
+      - thoth
+  citation:
+    - kynes-correspondences

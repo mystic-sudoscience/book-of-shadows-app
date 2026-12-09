@@ -1,0 +1,85 @@
+borage:
+  botanical name: Borago officinalis
+  type: herb & garden
+  parts used: young leaves, flowers
+  planet: jupiter
+  element: air
+  moon: new
+  zodiac: leo, aquarius
+  chakra: solar plexus
+  properties:
+    - authority
+    - awareness
+    - beauty
+    - beginnings
+    - business
+    - calm
+    - cheerfulness
+    - courage
+    - healing
+    - inner purification
+    - money
+    - peace
+    - power
+    - psychic ability
+    - skills
+    - soothe mind
+    - sorrow
+    - happiness
+    - inner strength
+    - passion
+  core properties:
+    - business
+    - cheerfulness
+    - courage
+    - healing
+    - money
+    - peace
+    - psychic ability
+    - soothe mind
+  toxicity:
+    humans: false
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - contains pyrrolizidine alkaloids
+      - do not take internally
+      - seed oil is exempt from these cautions
+      - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
+  holiday:
+    - summer solstice
+  medicinal:
+    parts used: aerial parts, flowers, seed oil
+    key constituents:
+      - mucilage
+      - tannins
+      - pyrrolizidine alkaloids
+      - gamma-linolenic acid in seeds
+    herbal actions:
+      western:
+        - demulcent
+        - emollient
+        - diuretic
+        - diaphoretic
+    uses:
+      - respiratory problems
+      - inflamed skin
+      - premenstrual syndrome
+      - rheumatism
+      - eczema
+      - skin conditions
+    preparations:
+      - juice
+      - poultice
+      - oil
+  citation:
+    - morgana-green-witch
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - johnson-mystical-stitches
+    - merck-vet-manual
+    - nccih-herbs
+    - aspca-plants
+    - cunningham-herbs

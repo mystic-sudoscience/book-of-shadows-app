@@ -1,0 +1,73 @@
+poseidon:
+  type: god
+  description: God of the sea and rivers
+  culture: Greek
+  properties:
+    - action
+    - animal magic
+    - animals
+    - authority
+    - discipline
+    - divination
+    - energy
+    - fertility
+    - freedom
+    - jealousy
+    - learning
+    - life
+    - loss
+    - power
+    - rebirth/renewal
+    - sex magic
+    - shamanic work
+    - skills
+    - success
+    - transformation
+    - travel
+    - weather
+  core properties:
+    - action
+    - animal magic
+    - animals
+    - authority
+    - energy
+    - fertility
+    - power
+    - transformation
+    - travel
+    - weather
+  notes:
+    - animal fertility
+    - ocean storms
+  correspondences:
+    imagery:
+      - cattle (bull)
+      - dolphin
+      - horse
+      - porpoise
+      - sea horse
+      - sheep (ram )
+      - pearl
+      - triton
+    crystal:
+      - beryl
+      - salt (sea)
+    element:
+      - water
+    number:
+      - 8
+    planet:
+      - neptune
+    plant:
+      - ash
+      - blackberry
+      - olive
+      - pine
+      - reed
+      - spruce
+      - willow
+    zodiac:
+      - pisces
+      - taurus
+  citation:
+    - kynes-correspondences

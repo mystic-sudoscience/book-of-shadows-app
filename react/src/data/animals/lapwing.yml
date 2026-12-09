@@ -1,0 +1,16 @@
+lapwing:
+  type: bird
+  properties:
+    - cunning
+    - divination
+    - guidance
+    - secrets
+  notes:
+    - deceit
+  correspondences:
+    deity:
+      - gwydion
+    holiday:
+      - yule
+  citation:
+    - kynes-correspondences

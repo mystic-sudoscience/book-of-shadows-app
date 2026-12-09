@@ -1,0 +1,50 @@
+persephone:
+  type: goddess
+  description: The name by which Kore was known after she be came Queen of the Underworld
+  culture: Greek
+  properties:
+    - acceptance
+    - afterlife
+    - agriculture
+    - changes
+    - clairvoyance
+    - cycles
+    - death
+    - knowledge
+    - magic
+    - otherworld/underworld
+    - rebirth/renewal
+    - sleep
+    - wisdom
+  notes:
+    - crone magic
+  correspondences:
+    imagery:
+      - bat
+      - owl (screech)
+    holiday:
+      - lughnasadh
+      - mabon
+      - ostara
+      - twelfth night
+    planet:
+      - moon
+      - pluto
+    plant:
+      - cedar
+      - cherry
+      - aspen
+      - fir
+      - pomegranate
+      - poplar
+      - corn
+      - daffodil
+      - dittany
+      - ivy
+      - poppy
+      - vervain
+    zodiac:
+      - scorpio
+      - virgo
+  citation:
+    - kynes-correspondences

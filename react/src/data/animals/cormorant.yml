@@ -1,0 +1,20 @@
+cormorant:
+  type: bird
+  properties:
+    - burial customs
+    - community
+    - death
+    - freedom
+    - independence
+    - prophecy
+    - skills
+    - transformation
+  notes:
+    - burial customs
+  correspondences:
+    element:
+      - water
+    holiday:
+      - ostara
+  citation:
+    - kynes-correspondences

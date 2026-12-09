@@ -1,0 +1,103 @@
+spring:
+  properties:
+    - activate/awaken
+    - beauty
+    - beginnings
+    - calm
+    - fertility
+    - gentleness
+    - healing
+    - hope
+    - increase
+    - innocence
+    - life
+    - light
+    - magic
+    - purification
+    - rebirth/renewal
+    - youth
+  core properties:
+    - activate/awaken
+    - beginnings
+    - fertility
+    - healing
+    - hope
+    - purification
+    - rebirth/renewal
+    - youth
+  correspondences:
+    holiday:
+      - beltane
+      - ostara
+  citation:
+    - kynes-correspondences
+summer:
+  properties:
+    - encouragement
+    - friendship
+    - growth
+    - life
+    - love
+    - marriage
+    - nurture
+    - patience
+    - protection
+    - strength
+    - warmth
+  correspondences:
+    holiday:
+      - lughnasadh
+      - summer solstice
+  citation:
+    - kynes-correspondences
+autumn:
+  properties:
+    - abundance
+    - accomplishment
+    - battle/war
+    - death
+    - goals
+    - home
+    - magic
+    - manifestation
+    - money
+    - sorrow
+    - transformation
+  correspondences:
+    holiday:
+      - mabon
+      - samhain
+  citation:
+    - kynes-correspondences
+winter:
+  properties:
+    - banish
+    - darkness
+    - death
+    - destruction
+    - dream work
+    - endings
+    - grounding
+    - illumination
+    - insight
+    - introspection
+    - magic
+    - power
+    - self-improvement
+    - sleep
+    - sorrow
+  core properties:
+    - banish
+    - darkness
+    - death
+    - destruction
+    - dream work
+    - endings
+    - introspection
+    - sleep
+  correspondences:
+    holiday:
+      - imbolc
+      - yule
+  citation:
+    - kynes-correspondences

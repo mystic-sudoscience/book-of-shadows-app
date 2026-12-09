@@ -1,0 +1,27 @@
+selkies:
+  type: mythical
+  properties:
+    - danger
+    - desire
+    - destiny
+    - emotions
+    - face danger
+    - lust
+    - passion
+    - revenge
+    - secrets
+    - shamanic work
+    - shape shift
+    - storms
+    - weather
+  notes:
+    - shapeshifting
+    - raise storms
+  correspondences:
+    element:
+      - earth
+      - water
+    holiday:
+      - midsummer's eve
+  citation:
+    - kynes-correspondences

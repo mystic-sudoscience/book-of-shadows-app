@@ -1,0 +1,28 @@
+pele:
+  type: goddess
+  description: Mother and fire goddess
+  culture: Hawaiian, Polynesian
+  properties:
+    - astral realm
+    - energy
+    - home
+    - lust
+    - magic
+    - power
+    - purification
+    - shamanic work
+    - transformation
+    - travel
+    - weather
+  notes:
+    - lightning weather
+  correspondences:
+    crystal:
+      - obsidian
+      - peridot
+    element:
+      - fire
+    plant:
+      - olive
+  citation:
+    - kynes-correspondences

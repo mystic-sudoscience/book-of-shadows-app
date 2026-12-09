@@ -1,0 +1,25 @@
+wild tobacco:
+  botanical name: Nicotiana spp.
+  parts used: leaves
+  planet: mars
+  element: fire
+  moon: full
+  zodiac: sagittarius
+  chakra: heart
+  properties:
+    - healing
+    - purification
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
+    notes:
+      - wear gloves when handling
+      - all parts contain nicotine and related alkaloids, which are toxic to all animals
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - cunningham-herbs

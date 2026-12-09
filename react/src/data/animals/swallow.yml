@@ -1,0 +1,53 @@
+swallow:
+  type: bird
+  energy:
+    - yang
+    - yin
+  properties:
+    - community
+    - divination
+    - family
+    - fertility
+    - healing
+    - home
+    - hope
+    - light
+    - love
+    - manifestation
+    - new love
+    - protection
+    - rebirth/renewal
+    - reversal
+    - security
+    - warmth
+  core properties:
+    - community
+    - family
+    - fertility
+    - home
+    - hope
+    - love
+    - protection
+    - rebirth/renewal
+  notes:
+    - loneliness
+  correspondences:
+    imagery:
+      - thunderbird
+    deity:
+      - aphrodite
+      - inanna
+      - isis
+      - ra
+    element:
+      - fire
+    holiday:
+      - mabon
+      - ostara
+    planet:
+      - sun
+    season:
+      - spring
+      - summer
+  citation:
+    - kynes-correspondences

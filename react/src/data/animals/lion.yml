@@ -1,0 +1,105 @@
+lion:
+  type: mammal
+  energy:
+    - yin
+  properties:
+    - affection
+    - authority
+    - communication
+    - community
+    - cooperation
+    - courage
+    - dignity
+    - elemental power
+    - energy
+    - family
+    - integrity
+    - jealousy
+    - justice
+    - knowledge
+    - leadership
+    - light
+    - passion
+    - patience
+    - power
+    - pride
+    - prosperity
+    - protection
+    - rebirth/renewal
+    - release
+    - release attachments
+    - respect
+    - spirituality
+    - strength
+    - stress
+    - unity
+    - wisdom
+  core properties:
+    - authority
+    - community
+    - courage
+    - dignity
+    - family
+    - justice
+    - leadership
+    - power
+    - pride
+    - protection
+    - strength
+    - wisdom
+  notes:
+    - divine knowledge
+    - female power (lioness)
+    - fire power (lion)
+  correspondences:
+    imagery:
+      - griffin
+    deity:
+      - amun
+      - anat
+      - artemis
+      - buddha
+      - cybele
+      - devi
+      - dionysus
+      - durga
+      - hathor
+      - helios
+      - hera
+      - inanna
+      - ishtar
+      - isis
+      - khnum
+      - krishna
+      - lugh
+      - mithras
+      - nergal
+      - parvati
+      - rhea
+      - sekhmet
+      - vishnu
+    direction:
+      - south
+    element:
+      - fire
+    metal:
+      - gold
+    planet:
+      - sun
+    season:
+      - spring
+      - summer
+    zodiac:
+      - capricorn
+      - leo
+      - sagittarius
+  varieties:
+    lioness:
+      properties:
+        - female power
+      correspondences:
+        deity:
+          - astarte
+          - brigantia
+  citation:
+    - kynes-correspondences

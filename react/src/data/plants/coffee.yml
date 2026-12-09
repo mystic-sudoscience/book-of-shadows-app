@@ -1,0 +1,41 @@
+coffee:
+  botanical name: Coffea arabica
+  parts used: beans, grounds, oil
+  planet: mars
+  element: fire, air, earth
+  zodiac: sagittarius, aries
+  chakra: root, sacral
+  properties:
+    - remove obstacles
+    - energy
+    - vitality
+    - protection
+    - grounding
+    - happiness
+    - cheerfulness
+    - luck
+    - love
+    - lust
+    - romance
+    - banish
+  core properties:
+    - remove obstacles
+    - energy
+    - protection
+    - grounding
+    - banish
+    - vitality
+    - luck
+    - love
+    - happiness
+  toxicity:
+    humans: false
+    dogs: true
+    cats: true
+    notes:
+      - safe for humans in moderation; too much caffeine can cause anxiety or trouble sleeping
+      - limit caffeine if pregnant
+      - caffeine is toxic to dogs and cats, so keep grounds, beans and drinks away from them
+  citation:
+    - awesomeon20-herbs
+    - gbif-backbone

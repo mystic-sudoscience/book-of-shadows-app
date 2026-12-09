@@ -1,0 +1,15 @@
+agaric:
+  botanical name: Amanita muscaria
+  parts used: caps
+  planet: mercury
+  element: air
+  properties:
+    - fertility
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    notes:
+      - highly toxic
+  citation:
+    - cunningham-herbs

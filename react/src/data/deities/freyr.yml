@@ -1,0 +1,39 @@
+freyr:
+  type: god
+  description: God of fertility, patron of married couples, brother of Freya
+  culture: Norse, Teutonic
+  also known as:
+    - frey
+  properties:
+    - beginnings
+    - defense
+    - fertility
+    - happiness
+    - light
+    - magic
+    - marriage
+    - peace
+    - pleasure
+    - prosperity
+    - protection
+    - travel
+    - weather
+  notes:
+    - rune magic
+  correspondences:
+    imagery:
+      - boar
+      - horse
+    holiday:
+      - beltane
+    number:
+      - 1
+    plant:
+      - ash
+      - elder
+      - gorse
+      - ivy
+    zodiac:
+      - capricorn
+  citation:
+    - kynes-correspondences

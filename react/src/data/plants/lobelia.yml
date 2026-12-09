@@ -1,0 +1,66 @@
+lobelia:
+  botanical name: Lobelia inflata
+  planet: saturn, neptune
+  element: water
+  zodiac: gemini
+  properties:
+    - storms
+    - love
+    - banish
+    - protection
+    - communicate with spirits
+    - fairy magic
+    - purification
+    - dream work
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - toxic
+      - avoid if pregnant
+      - do not take internally in high doses
+      - use only under professional supervision
+      - do not eat the fresh plant
+      - may be fatal in excess
+      - contains lobeline, which is toxic
+  notes:
+    - also known as indian tobacco, pukeweed, gagroot.
+  medicinal:
+    restriction: practitioner only
+    parts used: aerial parts
+    key constituents:
+      - piperidine alkaloids
+      - lobeline
+      - carboxylic acids
+    herbal actions:
+      western:
+        - antispasmodic
+        - expectorant
+        - diaphoretic
+    uses:
+      - asthma
+      - bronchitis
+      - sprains
+      - back pain
+      - quitting smoking
+      - chest infections
+      - coughs
+      - respiratory problems
+    preparations:
+      - infusion
+      - tincture
+      - tablets
+    safety:
+      - use only under professional supervision
+      - high doses are toxic and may be fatal
+      - do not eat the fresh plant
+    contraindications:
+      - pregnancy
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - pubchem
+    - aspca-plants

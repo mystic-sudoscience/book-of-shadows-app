@@ -1,0 +1,13 @@
+dogbane:
+  botanical name: Apocynum androsaemifolium
+  properties:
+    - love
+  toxicity:
+    horses: true
+    livestock: true
+    notes:
+      - do not take internally
+      - all parts contain heart-affecting glycosides, especially the leaves; very small amounts are toxic
+  citation:
+    - cunningham-herbs
+    - csu-poisonous-plants

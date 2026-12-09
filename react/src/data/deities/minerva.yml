@@ -1,0 +1,58 @@
+minerva:
+  type: goddess
+  description: Goddess of war, schools, commerce, and artisans
+  culture: Etruscan, Roman
+  properties:
+    - action
+    - business
+    - community
+    - creativity
+    - freedom
+    - guidance
+    - healing
+    - intellectual
+    - knowledge
+    - learning
+    - mind
+    - money
+    - peace
+    - power
+    - protection
+    - skills
+    - warrior energy
+    - wisdom
+  core properties:
+    - business
+    - healing
+    - knowledge
+    - mind
+    - power
+    - protection
+    - skills
+    - wisdom
+  notes:
+    - decisions
+  correspondences:
+    imagery:
+      - antelope
+      - cattle (ox)
+      - owl
+    holiday:
+      - feast of epona
+      - ostara
+    number:
+      - 5
+      - 7
+    planet:
+      - mars
+      - mercury
+    plant:
+      - ash
+      - olive
+      - spindletree
+      - thistle
+    zodiac:
+      - aries
+      - libra
+  citation:
+    - kynes-correspondences

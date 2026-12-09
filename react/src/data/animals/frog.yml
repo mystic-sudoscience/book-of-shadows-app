@@ -1,0 +1,57 @@
+frog:
+  type: reptile & amphibian
+  energy:
+    - yin
+  properties:
+    - abundance
+    - changes
+    - communication
+    - connections
+    - emotions
+    - energy
+    - fertility
+    - healing
+    - hearing
+    - life
+    - luck
+    - magic
+    - mind
+    - nurture
+    - peace
+    - pregnancy/childbirth
+    - purification
+    - rebirth/renewal
+    - shamanic work
+    - transformation
+    - weather
+  core properties:
+    - abundance
+    - emotions
+    - fertility
+    - healing
+    - luck
+    - purification
+    - rebirth/renewal
+    - transformation
+  notes:
+    - emotional healing
+    - opportunities
+    - understand emotions
+  correspondences:
+    deity:
+      - chalchiuhtlicue
+      - coatlicue
+    element:
+      - water
+    planet:
+      - moon
+    season:
+      - spring
+  varieties:
+    tadpole:
+      properties:
+        - beginnings
+        - pregnancy/childbirth
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

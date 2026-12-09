@@ -1,0 +1,92 @@
+anemone:
+  botanical name: Pulsatilla vulgaris
+  type: herb & garden
+  parts used: flowers
+  planet: mars
+  element: fire
+  properties:
+    - beauty
+    - beginnings
+    - calm
+    - community
+    - endurance
+    - energy
+    - friendship
+    - grief
+    - harmony
+    - healing
+    - innocence
+    - karma
+    - loss
+    - protection
+    - well-being
+  core properties:
+    - beauty
+    - beginnings
+    - energy
+    - grief
+    - harmony
+    - healing
+    - loss
+    - protection
+  toxicity:
+    horses: true
+    livestock: true
+    notes:
+      - fresh plant is toxic
+      - do not take internally except under professional supervision
+      - avoid if pregnant
+      - contains protoanemonin, which can irritate the skin and eyes
+      - contains protoanemonin, which is toxic to horses and livestock
+  medicinal:
+    parts used: dried aerial parts
+    key constituents:
+      - protoanemonin which forms anemonin on drying
+      - triterpenoid saponins
+      - tannins
+      - volatile oil
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - relaxant
+        - sedative
+        - uterine tonic
+    uses:
+      - cramps
+      - premenstrual syndrome
+      - period pain
+      - reproductive system spasms
+      - emotional distress
+      - nervous exhaustion
+      - coughs
+      - insomnia
+      - cataracts
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+    dosage:
+      - small doses only; tincture 1:10 in 40%, 1-2 ml in a little water up to 3 times a day
+      - drop doses are sometimes used for acute anxiety
+      - infusion, half to 1 teaspoon dried herb per cup steeped 15-20 minutes, up to 3 times a day
+    safety:
+      - the fresh plant is poisonous and irritates skin and mucous membranes; its toxin breaks down on drying
+      - use only under a qualified herbal practitioner and keep to the dose
+      - large doses can cause kidney and urinary problems, paralysis and convulsions
+      - not for pregnancy or breastfeeding
+    interactions:
+      - little is known; work with a qualified herbalist
+    contraindications:
+      - little is known; work with a qualified herbalist
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - herbalreality-herbs
+    - gbif-backbone

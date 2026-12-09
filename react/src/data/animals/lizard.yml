@@ -1,0 +1,59 @@
+lizard:
+  type: reptile & amphibian
+  properties:
+    - agriculture
+    - changes
+    - consciousness
+    - control
+    - defense
+    - discipline
+    - divination
+    - dream work
+    - energy
+    - fear
+    - growth
+    - illumination
+    - intuition
+    - learning
+    - longevity
+    - loss
+    - mind
+    - otherworld/underworld
+    - peace
+    - prophecy
+    - psychic ability
+    - rebirth/renewal
+    - sensitivity
+    - sleep
+    - visions
+  core properties:
+    - changes
+    - consciousness
+    - divination
+    - dream work
+    - illumination
+    - otherworld/underworld
+    - prophecy
+    - psychic ability
+    - rebirth/renewal
+    - sensitivity
+  notes:
+    - control dream work
+    - dream control
+    - subtle energy
+  correspondences:
+    chakra:
+      - third eye
+    deity:
+      - amun
+      - hermes
+      - thoth
+    element:
+      - fire
+  varieties:
+    newt:
+      properties:
+        - inspiration
+        - transformation
+  citation:
+    - kynes-correspondences

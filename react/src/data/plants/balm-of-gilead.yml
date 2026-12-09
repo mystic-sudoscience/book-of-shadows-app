@@ -1,0 +1,47 @@
+balm of gilead:
+  botanical name: Commiphora gileadensis, Abies balsamea, Populus balsamifera, Populus × jackii
+  planet: venus
+  element: water
+  properties:
+    - love
+    - manifestation
+    - protection
+    - healing
+  toxicity:
+    notes:
+      - avoid if nursing
+      - do not take if allergic to aspirin
+  medicinal:
+    botanical name: Populus balsamifera, Populus × jackii
+    parts used: buds, stem bark
+    key constituents:
+      - flavonoids
+      - phenolic glycosides
+      - salicin
+      - fatty acids
+    herbal actions:
+      western:
+        - expectorant
+        - antiseptic
+        - analgesic
+        - anti-inflammatory
+        - antifungal
+    uses:
+      - sore throats
+      - dry coughs
+      - bronchitis
+      - cuts and scrapes
+      - dry skin
+      - itchy skin
+      - sunburn
+      - chilblains
+      - hemorrhoids
+      - rheumatism
+      - muscle pain
+    preparations:
+      - syrup
+      - ointment
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - gbif-backbone

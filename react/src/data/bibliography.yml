@@ -1,0 +1,140 @@
+awesomeon20-herbs:
+  author:
+    last: Renee
+  title: Herbs in Witchcraft
+  website: Awesome On 20
+  url: awesomeon20.com
+  accessed: 2026-11-23
+  citation: Renee. “Herbs in Witchcraft.” Awesome On 20, awesomeon20.com. Accessed 23 Nov. 2026.
+aspca-plants:
+  title: Toxic and Non-Toxic Plant List
+  website: ASPCA Animal Poison Control
+  publisher: American Society for the Prevention of Cruelty to Animals
+  url: www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants
+  accessed: 2026-12-04
+  citation: Toxic and Non-Toxic Plant List. ASPCA Animal Poison Control, American Society for the Prevention of Cruelty to Animals, www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants. Accessed 4 Dec. 2026.
+chevallier-herbal-medicine:
+  author:
+    last: Chevallier
+    first: Andrew
+  title: Encyclopedia of Herbal Medicine
+  edition: 3rd American ed.
+  publisher: DK Publishing
+  year: 2016
+  isbn: 978-1-4654-4981-8
+  citation: Chevallier, Andrew. Encyclopedia of Herbal Medicine. 3rd American ed., DK Publishing, 2016.
+csu-poisonous-plants:
+  title: Guide to Poisonous Plants
+  website: Guide to Poisonous Plants
+  publisher: College of Veterinary Medicine and Biomedical Sciences, Colorado State University
+  url: poisonousplants.cvmbs.colostate.edu
+  accessed: 2026-12-04
+  citation: Guide to Poisonous Plants. College of Veterinary Medicine and Biomedical Sciences, Colorado State University, poisonousplants.cvmbs.colostate.edu. Accessed 4 Dec. 2026.
+cunningham-herbs:
+  author:
+    last: Cunningham
+    first: Scott
+  title: Cunningham’s Encyclopedia of Magical Herbs
+  publisher: Llewellyn Publications
+  year: 1985
+  citation: Cunningham, Scott. Cunningham’s Encyclopedia of Magical Herbs. Llewellyn Publications, 1985.
+gbif-backbone:
+  title: GBIF Backbone Taxonomy
+  website: Global Biodiversity Information Facility
+  publisher: GBIF Secretariat
+  url: www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
+  accessed: 2026-12-08
+  citation: GBIF Backbone Taxonomy. Global Biodiversity Information Facility, GBIF Secretariat, www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c. Accessed 8 Dec. 2026.
+healthline-chakras:
+  author:
+    last: Stelter
+    first: Gretchen
+  title: "Your 7 Chakras: What They Mean, How to Find Them, and What Happens If They’re Blocked"
+  website: Healthline
+  publisher: Healthline Media
+  date: 2016-10-04
+  url: www.healthline.com/health/fitness-exercise/7-chakras
+  accessed: 2026-11-07
+  citation: "Stelter, Gretchen. “Your 7 Chakras: What They Mean, How to Find Them, and What Happens If They’re Blocked.” Healthline, Healthline Media, 4 Oct. 2016, www.healthline.com/health/fitness-exercise/7-chakras. Accessed 7 Nov. 2026."
+herbalreality-herbs:
+  title: Herbs
+  website: Herbal Reality
+  publisher: The Earthsong Foundation
+  url: www.herbalreality.com/herbs/
+  accessed: 2026-12-08
+  citation: Herbs. Herbal Reality, The Earthsong Foundation, www.herbalreality.com/herbs/. Accessed 8 Dec. 2026.
+hermitsmirror-minor-sequences:
+  author:
+    last: Thomas of Hermit's Mirror
+  title: "Tarot Numerology: Minor Sequences"
+  website: Hermit's Mirror
+  url: www.hermitsmirror.com/musings/tarot-numerology-minor-sequences
+  accessed: 2026-11-18
+  citation: "Thomas of Hermit's Mirror. “Tarot Numerology: Minor Sequences.” Hermit's Mirror, www.hermitsmirror.com/musings/tarot-numerology-minor-sequences. Accessed 18 Nov. 2026."
+johnson-mystical-stitches:
+  author:
+    last: Johnson
+    first: Christi
+  title: Mystical Stitches
+  publisher: Storey Publishing, LLC
+  year: 2021
+  citation: Johnson, Christi. Mystical Stitches. Storey Publishing, LLC, 2021.
+kynes-correspondences:
+  author:
+    last: Kynes
+    first: Sandra
+  title: Llewellyn’s Complete Book of Correspondences
+  publisher: Llewellyn Publications
+  year: 2013
+  citation: Kynes, Sandra. Llewellyn’s Complete Book of Correspondences. Llewellyn Publications, 2013.
+merck-vet-manual:
+  title: Merck Veterinary Manual
+  website: Merck Veterinary Manual
+  publisher: Merck & Co., Inc.
+  url: www.merckvetmanual.com
+  accessed: 2026-12-04
+  citation: Merck Veterinary Manual. Merck & Co., Inc., www.merckvetmanual.com. Accessed 4 Dec. 2026.
+morgana-green-witch:
+  author:
+    last: Morgana
+    first: Rowan
+  title: The Green Witch’s Herb and Plant Encyclopedia
+  publisher: Sourcebooks, Inc.
+  year: 2024
+  citation: Morgana, Rowan. The Green Witch’s Herb and Plant Encyclopedia. Sourcebooks, Inc., 2024.
+nccih-herbs:
+  title: Herbs at a Glance
+  website: National Center for Complementary and Integrative Health
+  publisher: U.S. Department of Health and Human Services, National Institutes of Health
+  url: www.nccih.nih.gov
+  accessed: 2026-12-04
+  citation: National Center for Complementary and Integrative Health. U.S. Department of Health and Human Services, National Institutes of Health, www.nccih.nih.gov. Accessed 4 Dec. 2026.
+pubchem:
+  title: PubChem
+  website: PubChem
+  publisher: National Center for Biotechnology Information, National Library of Medicine
+  url: pubchem.ncbi.nlm.nih.gov
+  accessed: 2026-12-04
+  citation: PubChem. National Center for Biotechnology Information, National Library of Medicine, pubchem.ncbi.nlm.nih.gov. Accessed 4 Dec. 2026.
+riteofritual-apothecary:
+  author:
+    last: Rite of Ritual
+  title: Apothecary
+  website: Rite of Ritual
+  url: riteofritual.com/collections/apothecary
+  accessed: 2026-11-18
+  citation: Rite of Ritual. “Apothecary.” Rite of Ritual, riteofritual.com/collections/apothecary. Accessed 18 Nov. 2026.
+riteofritual-crystals:
+  author:
+    last: Rite of Ritual
+  title: Crystals
+  website: Rite of Ritual
+  url: riteofritual.com/collections/crystals
+  accessed: 2026-11-18
+  citation: Rite of Ritual. “Crystals.” Rite of Ritual, riteofritual.com/collections/crystals. Accessed 18 Nov. 2026.
+vikingeskibsmuseet-weekday:
+  title: The Names of the Weekdays
+  website: Vikingeskibsmuseet i Roskilde
+  url: www.vikingeskibsmuseet.dk/en/professions/education/viking-age-people/the-names-of-the-weekdays
+  accessed: 2026-11-07
+  citation: “The Names of the Weekdays.” Vikingeskibsmuseet i Roskilde, www.vikingeskibsmuseet.dk/en/professions/education/viking-age-people/the-names-of-the-weekdays. Accessed 7 Nov. 2026.

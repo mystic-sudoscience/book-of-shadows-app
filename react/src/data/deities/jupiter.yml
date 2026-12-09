@@ -1,0 +1,87 @@
+jupiter:
+  type: god
+  description: Sky, fertility, and war 1 god
+  culture: Roman
+  properties:
+    - abundance
+    - agriculture
+    - animals
+    - authority
+    - bind
+    - business
+    - changes
+    - creativity
+    - defense
+    - dignity
+    - fear
+    - fertility
+    - guardian
+    - guidance
+    - honor
+    - intuition
+    - justice
+    - life
+    - light
+    - marriage
+    - prosperity
+    - protection
+    - skills
+    - storms
+    - truth
+    - warrior energy
+    - wealth
+    - weather
+    - wisdom
+  core properties:
+    - abundance
+    - agriculture
+    - authority
+    - guardian
+    - honor
+    - justice
+    - prosperity
+    - protection
+    - wealth
+    - weather
+  notes:
+    - decisions
+    - general weather
+    - lightning weather
+    - protection of youths
+  correspondences:
+    imagery:
+      - cattle (bull)
+      - eagle
+      - sheep (ram )
+      - woodpecker
+    crystal:
+      - topaz
+    holiday:
+      - new year's day
+      - summer solstice
+    metal:
+      - iron
+    number:
+      - 4
+    planet:
+      - jupiter
+      - moon
+      - sun
+    plant:
+      - carnation
+      - cypress
+      - gorse
+      - henbane
+      - mistletoe
+      - mullein
+      - oak
+      - olive
+      - vervain
+      - walnut
+    weekday:
+      - thursday
+    zodiac:
+      - sagittarius
+      - taurus
+  citation:
+    - kynes-correspondences

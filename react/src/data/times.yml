@@ -1,0 +1,51 @@
+dawn:
+  properties:
+    - activate/awaken
+    - beginnings
+    - crossroads
+    - fertility
+    - hope
+    - light
+    - nurture
+    - purpose
+    - romance
+    - vitality
+    - youth
+  correspondences:
+    holiday:
+      - ostara
+  citation:
+    - kynes-correspondences
+noon:
+  properties:
+    - determination
+    - obstacles
+    - strength
+    - willpower
+  correspondences:
+    holiday:
+      - summer solstice
+  citation:
+    - kynes-correspondences
+dusk:
+  properties:
+    - banish
+    - changes
+    - endings
+    - otherworld/underworld
+    - sorrow
+  correspondences:
+    holiday:
+      - mabon
+  citation:
+    - kynes-correspondences
+midnight:
+  properties:
+    - crossroads
+    - endings
+    - release
+  correspondences:
+    holiday:
+      - yule
+  citation:
+    - kynes-correspondences

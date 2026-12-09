@@ -1,0 +1,45 @@
+buchu:
+  botanical name: Agathosma betulina
+  planet: moon
+  element: water
+  properties:
+    - psychic ability
+    - prophetic dreams
+  toxicity:
+    notes:
+      - avoid if pregnant
+      - avoid with kidney problems
+      - toxic in excess
+  medicinal:
+    parts used: leaves
+    key constituents:
+      - volatile oil
+      - pulegone
+      - menthone
+      - diosphenol
+      - sulphur compounds
+      - flavonoids
+      - diosmin
+      - rutin
+      - mucilage
+    herbal actions:
+      western:
+        - antiseptic
+        - diuretic
+        - stimulant
+    uses:
+      - cystitis
+      - urethritis
+      - urinary tract infections
+      - prostatitis
+      - urinary relief
+      - gas
+      - bloating
+      - yeast infections
+    preparations:
+      - infusion
+      - tincture
+      - capsules
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

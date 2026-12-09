@@ -1,0 +1,50 @@
+kingfisher:
+  type: bird
+  properties:
+    - abundance
+    - beauty
+    - beginnings
+    - clarity
+    - concentration/focus
+    - fidelity
+    - goals
+    - happiness
+    - harmony
+    - long-term goals
+    - love
+    - marriage
+    - peace
+    - prophecy
+    - prosperity
+    - relationships
+    - storms
+    - warmth
+    - weather
+  core properties:
+    - abundance
+    - fidelity
+    - harmony
+    - love
+    - marriage
+    - peace
+    - prosperity
+    - weather
+  notes:
+    - clarity of emotions
+    - happy marriage
+    - lightning weather
+    - weather prophecy
+  correspondences:
+    color:
+      - blue
+    direction:
+      - north
+    element:
+      - water
+    holiday:
+      - summer solstice
+      - yule
+    season:
+      - winter
+  citation:
+    - kynes-correspondences

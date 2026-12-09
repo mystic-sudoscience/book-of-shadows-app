@@ -1,0 +1,71 @@
+foxglove:
+  botanical name: Digitalis purpurea
+  type: herb & garden
+  parts used: flowers, leaves
+  planet: venus
+  element: water
+  moon: full
+  zodiac: taurus
+  chakra: third eye
+  properties:
+    - challenges
+    - enchantment
+    - harmony
+    - healing
+    - protection
+    - quiet mind
+    - release attachments
+    - stimulation
+    - stress
+    - fairy magic
+    - energy
+    - release
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - highly toxic
+      - potentially fatal in overdose
+      - use only under professional supervision
+      - restricted
+      - all parts are toxic, even when dried
+      - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic
+      - contains cardiac glycosides, digoxin and digitoxin, which can interact with medicines
+      - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic to dogs, cats, horses and livestock
+  holiday:
+    - summer solstice
+  medicinal:
+    restriction: historical
+    parts used: leaves
+    key constituents:
+      - cardiac glycosides
+      - digoxin
+      - digitoxin
+      - lanatosides
+      - anthraquinones
+      - flavonoids
+      - saponins
+    herbal actions:
+      western:
+        - cardiotonic
+        - diuretic
+    uses:
+      - heart disease
+      - heart failure
+    safety:
+      - highly toxic, even when dried, and potentially fatal in overdose
+      - restricted; use only under professional supervision
+    interactions:
+      - its cardiac glycosides can interact with medicines
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual
+    - pubchem
+    - aspca-plants

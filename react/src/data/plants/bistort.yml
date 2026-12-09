@@ -1,0 +1,46 @@
+bistort:
+  botanical name: Polygonum bistorta
+  planet: saturn
+  element: earth
+  properties:
+    - psychic ability
+    - fertility
+  toxicity:
+    notes:
+      - do not take internally for more than 3 to 4 weeks at a time
+  medicinal:
+    parts used: leaves, rhizome
+    key constituents:
+      - polyphenols
+      - ellagic acid
+      - tannins
+      - phlobaphenes
+      - flavonoids
+      - emodin
+    herbal actions:
+      western:
+        - astringent
+        - styptic
+    uses:
+      - gingivitis
+      - mouth ulcers
+      - sore throats
+      - burns
+      - cuts and scrapes
+      - vaginal discharge
+      - hemorrhoids
+      - anal fissures
+      - peptic ulcers
+      - colitis
+      - diarrhea
+      - dysentery
+      - irritable bowel syndrome
+    preparations:
+      - mouthwash
+      - gargle
+      - wash
+      - douche
+      - ointment
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

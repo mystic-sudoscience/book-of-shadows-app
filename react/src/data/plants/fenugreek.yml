@@ -1,0 +1,81 @@
+fenugreek:
+  botanical name: Trigonella foenum-graecum
+  planet: mercury
+  element: air
+  properties:
+    - money
+  toxicity:
+    notes:
+      - avoid if pregnant
+  medicinal:
+    parts used: seeds
+    key constituents:
+      - volatile oil
+      - alkaloids
+      - trigonelline
+      - saponins based on diosgenin
+      - flavonoids
+      - mucilage
+      - protein
+      - fixed oil
+      - vitamin a
+      - vitamin b1
+      - vitamin c
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - demulcent
+        - galactagogue
+      ayurvedic:
+        - enkindle digestion
+        - moves vitality downwards
+        - strong laxative
+        - toxin digester
+      chinese:
+        - tonify the yang
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+          - moist
+        taste:
+          - bitter
+          - pungent
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - bitter
+        channel:
+          - kidney
+          - liver
+    uses:
+      - convalescence
+      - weight gain
+      - fevers
+      - gastritis
+      - peptic ulcers
+      - low breast milk
+      - insulin resistance
+      - type 2 diabetes
+      - high cholesterol
+      - period pain
+      - abscesses
+      - boils
+      - burns
+      - vaginal discharge
+    preparations:
+      - paste
+      - douche
+      - food
+    dosage:
+      - seed, 3-10 g a day; up to 50 g as a food is safe
+    safety:
+      - a very safe food
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - herbalreality-herbs

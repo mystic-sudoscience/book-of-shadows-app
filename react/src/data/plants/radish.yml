@@ -1,0 +1,35 @@
+radish:
+  botanical name: Raphanus sativus
+  planet: mars
+  element: fire
+  properties:
+    - protection
+    - lust
+  toxicity:
+    notes:
+      - avoid with gallstones
+  medicinal:
+    parts used: root
+    key constituents:
+      - glucosinolates
+      - raphanin
+      - phenolic compounds
+      - vitamin c
+    herbal actions:
+      western:
+        - digestive tonic
+        - laxative
+        - antibacterial
+        - antioxidant
+    uses:
+      - poor appetite
+      - weak digestion
+      - gas
+      - constipation
+      - bloating
+      - chest complaints
+    preparations:
+      - juice
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

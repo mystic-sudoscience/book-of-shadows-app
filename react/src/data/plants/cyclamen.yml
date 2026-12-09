@@ -1,0 +1,26 @@
+cyclamen:
+  botanical name: Cyclamen spp.
+  parts used: flowers, leaves
+  planet: venus
+  element: water
+  moon: full
+  zodiac: scorpio
+  chakra: heart
+  properties:
+    - fertility
+    - protection
+    - cheerfulness
+    - lust
+    - happiness
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - may cause skin irritation
+      - do not take internally in high doses
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - aspca-plants

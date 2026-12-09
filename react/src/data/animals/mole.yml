@@ -1,0 +1,38 @@
+mole:
+  type: mammal
+  properties:
+    - awareness
+    - darkness
+    - death
+    - energy
+    - enmity
+    - fear
+    - guardian
+    - guidance
+    - hidden or secret knowledge
+    - introspection
+    - knowledge
+    - magic
+    - self-improvement
+    - sensitivity
+    - skills
+  core properties:
+    - darkness
+    - death
+    - guardian
+    - guidance
+    - hidden or secret knowledge
+    - introspection
+    - magic
+    - sensitivity
+  notes:
+    - earth energy
+    - earth magic
+    - hidden knowledge
+  correspondences:
+    deity:
+      - asclepius
+    element:
+      - earth
+  citation:
+    - kynes-correspondences

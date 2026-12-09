@@ -1,0 +1,34 @@
+orange:
+  botanical name: Citrus × sinensis
+  planet: sun
+  element: fire
+  zodiac: leo
+  chakra: sacral, solar plexus
+  properties:
+    - confidence
+    - divination
+    - happiness
+    - love
+    - luck
+    - money
+    - prosperity
+    - purification
+    - subconscious
+    - vitality
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+  medicinal:
+    herbal actions:
+      western:
+        - circulatory stimulant
+        - digestive tonic
+        - antioxidant
+        - immunomodulant
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - riteofritual-apothecary
+    - aspca-plants
+    - gbif-backbone

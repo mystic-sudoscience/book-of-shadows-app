@@ -1,0 +1,44 @@
+apricot:
+  botanical name: Prunus armeniaca
+  parts used: fruit, blossoms
+  planet: venus
+  element: water
+  properties:
+    - love
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
+      - contains amygdalin (in the seeds), which is toxic in large amounts
+      - contains amygdalin (in the seeds), which is toxic to livestock
+      - contains amygdalin (in the seeds), which is toxic to horses in large amounts
+  medicinal:
+    parts used: fruit, seeds, bark
+    key constituents:
+      - fruit sugars
+      - vitamins
+      - iron
+      - amygdalin in seeds
+      - tannins in bark
+    herbal actions:
+      western:
+        - nutritive
+        - laxative
+        - astringent
+    uses:
+      - constipation
+      - inflamed skin
+      - coughs
+      - asthma
+      - congestion
+    preparations:
+      - decoction
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem
+    - aspca-plants

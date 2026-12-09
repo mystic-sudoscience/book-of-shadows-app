@@ -1,0 +1,110 @@
+raven:
+  type: bird
+  properties:
+    - affection
+    - changes
+    - clairvoyance
+    - clarity
+    - communicate with spirits
+    - communication
+    - connections
+    - consciousness
+    - courage
+    - crossroads
+    - cunning
+    - death
+    - destiny
+    - divination
+    - gratitude
+    - growth
+    - guardian
+    - guidance
+    - healing
+    - honor
+    - honor ancestors
+    - integrity
+    - intellectual
+    - intelligence
+    - introspection
+    - learning
+    - life
+    - listening
+    - loss
+    - magic
+    - manifestation
+    - memory/memories
+    - messages/omens
+    - mind
+    - otherworld/underworld
+    - prophecy
+    - protection
+    - rebirth/renewal
+    - shamanic work
+    - shape shift
+    - visions
+    - warrior energy
+    - wisdom
+  core properties:
+    - death
+    - divination
+    - healing
+    - intelligence
+    - magic
+    - messages/omens
+    - otherworld/underworld
+    - prophecy
+    - protection
+    - rebirth/renewal
+    - shape shift
+    - wisdom
+  notes:
+    - family affection
+    - connection to the crone
+    - favors
+    - general magic
+    - honor elders
+    - crone magic
+    - thought
+    - opportunities
+    - quests
+    - shapeshifting
+    - battlefields
+  correspondences:
+    deity:
+      - amaterasu
+      - apollo
+      - asclepius
+      - athena
+      - badb
+      - cailleach bheur
+      - danu
+      - freya
+      - inanna
+      - lugh
+      - macha
+      - maeve
+      - mars
+      - mithras
+      - odin
+      - rhiannon
+      - saturn
+      - morrigan
+      - tiamat
+    direction:
+      - east
+    holiday:
+      - yule
+    moon:
+      - march
+    planet:
+      - saturn
+      - sun
+      - venus
+    plant:
+      - aspen
+    zodiac:
+      - gemini
+      - libra
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

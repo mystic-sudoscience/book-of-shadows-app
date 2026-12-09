@@ -1,0 +1,69 @@
+juno:
+  type: goddess
+  description: Goddess of light, childbirth, marriage
+  culture: Roman
+  properties:
+    - beginnings
+    - business
+    - cheerfulness
+    - cycles
+    - fear
+    - fertility
+    - goodness
+    - guardian
+    - guidance
+    - jealousy
+    - kindness
+    - light
+    - lust
+    - marriage
+    - money
+    - prosperity
+    - protection
+    - purification
+    - romance
+    - security
+    - wealth
+    - well-being
+  core properties:
+    - beginnings
+    - fertility
+    - guardian
+    - light
+    - marriage
+    - money
+    - prosperity
+    - protection
+    - security
+    - well-being
+  correspondences:
+    imagery:
+      - cattle (cow)
+      - cuckoo
+      - goose
+      - peacock
+      - stork
+    holiday:
+      - imbolc
+      - new year's day
+      - ostara
+    number:
+      - 1
+      - 9
+    planet:
+      - moon
+      - saturn
+    plant:
+      - iris
+      - lily
+      - lotus
+      - myrrh
+      - vervain
+    weekday:
+      - thursday
+    zodiac:
+      - aquarius
+      - cancer
+      - leo
+  citation:
+    - kynes-correspondences

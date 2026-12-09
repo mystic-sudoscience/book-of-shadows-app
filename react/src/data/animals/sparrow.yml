@@ -1,0 +1,35 @@
+sparrow:
+  type: bird
+  properties:
+    - activate/awaken
+    - assertiveness
+    - desire
+    - dignity
+    - fertility
+    - fidelity
+    - grounding
+    - happiness
+    - love
+    - loyalty
+    - magic
+    - manifestation
+    - sex magic
+  correspondences:
+    chakra:
+      - heart
+      - throat
+    deity:
+      - aphrodite
+      - venus
+    element:
+      - earth
+    holiday:
+      - ostara
+    planet:
+      - moon
+      - sun
+    zodiac:
+      - libra
+      - virgo
+  citation:
+    - kynes-correspondences

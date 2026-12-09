@@ -1,0 +1,29 @@
+hephaestus:
+  type: god
+  description: God of artisans and blacksmiths
+  culture: Greek
+  also known as:
+    - hephaistos
+  properties:
+    - bind
+    - creativity
+    - jealousy
+    - revenge
+    - skills
+    - wisdom
+  correspondences:
+    imagery:
+      - crane
+      - donkey
+    element:
+      - fire
+    number:
+      - 1
+    plant:
+      - fennel
+    season:
+      - winter
+    zodiac:
+      - libra
+  citation:
+    - kynes-correspondences

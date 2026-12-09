@@ -1,0 +1,105 @@
+apollo:
+  type: god
+  description: God of medicine, music, prophecy
+  culture: Greek
+  properties:
+    - beauty
+    - black magic
+    - communication
+    - compassion
+    - creativity
+    - divination
+    - forgiveness
+    - healing
+    - intellectual
+    - justice
+    - light
+    - lust
+    - mind
+    - passion
+    - prophecy
+    - purification
+    - release attachments
+    - sensitivity
+    - sensuality
+    - solar energy
+    - solar magic
+    - strength
+    - success
+    - support
+    - transformation
+    - travel
+    - truth
+    - warmth
+    - warrior energy
+    - well-being
+    - wisdom
+    - youth
+  core properties:
+    - beauty
+    - communication
+    - divination
+    - healing
+    - light
+    - prophecy
+    - purification
+    - solar magic
+    - success
+    - truth
+    - wisdom
+    - youth
+  correspondences:
+    imagery:
+      - bee
+      - cattle (ox)
+      - chicken (rooster)
+      - crane
+      - crow
+      - deer (stag)
+      - dolphin
+      - donkey
+      - grasshopper
+      - griffin
+      - horse
+      - kite
+      - mouse
+      - porpoise
+      - quail
+      - raven
+      - snake
+      - swan
+      - vulture
+      - wolf
+    crystal:
+      - amber
+      - sapphire
+    holiday:
+      - summer solstice
+      - yule
+    number:
+      - 1
+    planet:
+      - sun
+    plant:
+      - anise
+      - apple
+      - aspen
+      - beech
+      - cypress
+      - elm
+      - walnut
+      - heliotrope
+      - hyacinth
+      - laurel
+      - lily of the valley
+      - mistletoe
+      - oak
+      - olive
+      - palm
+      - sunflower
+    season:
+      - summer
+    zodiac:
+      - gemini
+  citation:
+    - kynes-correspondences

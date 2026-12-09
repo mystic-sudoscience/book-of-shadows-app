@@ -1,0 +1,51 @@
+hyacinth:
+  botanical name: Hyacinthus orientalis
+  type: herb & garden
+  planet: venus
+  element: water
+  properties:
+    - affection
+    - attract luck
+    - attraction
+    - cheerfulness
+    - emotions
+    - friendship
+    - grief
+    - jealousy
+    - kindness
+    - love
+    - nightmares
+    - pregnancy/childbirth
+    - protection
+    - purification
+    - spiritual protection
+    - stability
+    - stress
+    - wisdom
+    - happiness
+    - sorrow
+    - gentleness
+    - influence
+    - loneliness
+    - optimism
+  core properties:
+    - cheerfulness
+    - friendship
+    - grief
+    - kindness
+    - love
+    - nightmares
+    - protection
+    - sorrow
+    - spiritual protection
+    - stress
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - do not take internally
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - aspca-plants

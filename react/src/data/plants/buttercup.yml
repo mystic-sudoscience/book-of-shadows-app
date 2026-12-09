@@ -1,0 +1,24 @@
+buttercup:
+  botanical name: Ranunculus spp.
+  parts used: flowers
+  planet: sun
+  element: fire
+  moon: full
+  zodiac: leo
+  chakra: heart
+  properties:
+    - love
+    - divination
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - fresh plant blisters the mouth; dried plant is nontoxic
+      - toxic to cattle and horses
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - aspca-plants

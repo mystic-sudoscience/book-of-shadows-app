@@ -1,0 +1,155 @@
+root:
+  color: red
+  location: base of the spine
+  meaning:
+    - grounding
+    - stability
+  signs of blockage:
+    - stomach issues
+    - arthritis
+  properties:
+    - attachments
+    - comfort
+    - endurance
+    - grounding
+    - manifestation
+    - motivation
+    - needs
+    - security
+    - stability
+    - support
+    - vitality
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+sacral:
+  color: orange
+  location: lower abdomen
+  meaning:
+    - creativity
+    - sexuality
+    - pleasure
+  signs of blockage:
+    - lower back pain
+    - uti
+    - sexual dysfunction
+  properties:
+    - abundance
+    - connections
+    - desire
+    - emotions
+    - fertility
+    - freedom
+    - motivation
+    - passion
+    - sexuality
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+solar plexus:
+  color: yellow
+  location: upper abdomen
+  meaning:
+    - confidence
+    - self-esteem
+  signs of blockage:
+    - ulcers
+    - indigestion
+  properties:
+    - authority
+    - confidence
+    - courage
+    - energy
+    - personal power
+    - pride
+    - respect
+    - sensitivity
+    - transformation
+    - willpower
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+heart:
+  color: green
+  location: center of the chest
+  meaning:
+    - love
+    - compassion
+  signs of blockage:
+    - heart problems
+    - respiratory issues
+  properties:
+    - affection
+    - balance
+    - beauty
+    - compassion
+    - empathy
+    - healing
+    - love
+    - mindfulness
+    - nurture
+    - relationships
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+throat:
+  color: blue
+  location: throat
+  meaning:
+    - communication
+  signs of blockage:
+    - sore throat
+    - dental issues
+  properties:
+    - communication
+    - inspiration
+    - release
+    - truth
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+third eye:
+  color: indigo
+  location: forehead, between the eyes
+  meaning:
+    - intuition
+    - imagination
+  signs of blockage:
+    - headaches
+    - vision problems
+    - concentration issues
+  properties:
+    - clairaudience
+    - clairvoyance
+    - clarity
+    - healing
+    - illumination
+    - imagination
+    - insight
+    - psychic ability
+    - visions
+    - wisdom
+  citation:
+    - healthline-chakras
+    - kynes-correspondences
+crown:
+  color: violet
+  location: top of the head
+  meaning:
+    - awareness
+    - intelligence
+  signs of blockage:
+    - stubbornness
+    - narrow-mindedness
+  properties:
+    - consciousness
+    - cosmic energy
+    - divine connections
+    - enlightenment
+    - illumination
+    - knowledge
+    - spirituality
+    - wisdom
+  citation:
+    - healthline-chakras
+    - kynes-correspondences

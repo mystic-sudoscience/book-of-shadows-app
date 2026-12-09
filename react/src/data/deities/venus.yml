@@ -1,0 +1,97 @@
+venus:
+  type: goddess
+  description: Goddess of love, fertility, beauty, springtime, and fruitful ness; protector of gardens
+  culture: Roman
+  properties:
+    - affection
+    - agriculture
+    - attraction
+    - authority
+    - beauty
+    - cycles
+    - desire
+    - discipline
+    - fertility
+    - freedom
+    - love
+    - marriage
+    - passion
+    - pleasure
+    - prosperity
+    - protection
+    - purification
+    - sensuality
+    - sex magic
+    - sexual needs
+    - sexuality
+  core properties:
+    - attraction
+    - beauty
+    - desire
+    - fertility
+    - love
+    - passion
+    - sensuality
+    - sexuality
+  notes:
+    - attract affection
+  correspondences:
+    imagery:
+      - dove
+      - scallop
+      - sparrow
+      - swan
+      - coral
+      - cowry
+      - pearl
+    crystal:
+      - amethyst
+      - emerald
+      - lapis lazuli
+      - onyx
+      - rose quartz
+    holiday:
+      - beltane
+      - ostara
+    metal:
+      - copper
+    number:
+      - 2
+      - 8
+    planet:
+      - venus
+    plant:
+      - anemone
+      - angelica
+      - apple
+      - aster
+      - cinnamon
+      - daisy
+      - elder
+      - hazel
+      - heather
+      - honeysuckle
+      - lily
+      - linden
+      - magnolia
+      - maple
+      - marjoram
+      - mistletoe
+      - myrtle
+      - pine
+      - raspberry
+      - rose
+      - sandalwood
+      - strawberry
+      - vervain
+      - violet
+    season:
+      - spring
+    weekday:
+      - friday
+    zodiac:
+      - libra
+      - pisces
+      - taurus
+  citation:
+    - kynes-correspondences

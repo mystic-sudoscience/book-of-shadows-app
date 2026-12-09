@@ -1,0 +1,26 @@
+rhododendron:
+  botanical name: Rhododendron spp.
+  parts used: flowers
+  planet: venus
+  element: water
+  moon: full
+  zodiac: cancer
+  chakra: solar plexus
+  properties:
+    - personal power
+    - protection
+    - secrets
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - safe to handle without gloves
+      - all parts are toxic, including the nectar
+      - honey made from its nectar (mad honey) is toxic
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - aspca-plants

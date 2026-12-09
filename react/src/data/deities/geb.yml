@@ -1,0 +1,25 @@
+geb:
+  type: god
+  description: Earth god
+  culture: Egyptian
+  properties:
+    - beginnings
+    - face danger
+    - fertility
+    - grounding
+    - justice
+  notes:
+    - judge
+  correspondences:
+    imagery:
+      - crocodile
+      - goose
+    element:
+      - earth
+    planet:
+      - earth
+    plant:
+      - barley
+      - reed
+  citation:
+    - kynes-correspondences

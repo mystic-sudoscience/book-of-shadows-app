@@ -1,0 +1,31 @@
+sorrel, sheep:
+  botanical name: Rumex acetosella
+  planet: moon, venus
+  element: earth, water
+  zodiac: taurus
+  chakra: sacral
+  properties:
+    - healing
+    - heartbreak
+    - protection
+    - purification
+    - rebirth/renewal
+    - vitality
+    - well-being
+  notes:
+    - also known as red sorrel, sour weed.
+  toxicity:
+    notes:
+      - contains oxalates; large amounts are toxic, especially to grazing livestock
+  medicinal:
+    herbal actions:
+      western:
+        - digestive tonic
+        - antihypertensive
+        - diuretic
+        - laxative
+        - immunomodulant
+  citation:
+    - riteofritual-apothecary
+    - csu-poisonous-plants
+    - gbif-backbone

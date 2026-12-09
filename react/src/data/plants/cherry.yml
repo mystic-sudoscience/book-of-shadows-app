@@ -1,0 +1,80 @@
+cherry:
+  botanical name: Prunus avium
+  planet: venus
+  element: water
+  properties:
+    - accomplishment
+    - action
+    - activate/awaken
+    - attraction
+    - beauty
+    - cheerfulness
+    - compassion
+    - creativity
+    - deceit
+    - divination
+    - goodness
+    - happiness
+    - harmony
+    - knowledge
+    - learning
+    - love
+    - mental balance
+    - moods
+    - peace
+    - rebirth/renewal
+    - romance
+    - spirituality
+    - stimulation
+  core properties:
+    - activate/awaken
+    - beauty
+    - cheerfulness
+    - compassion
+    - divination
+    - harmony
+    - love
+    - peace
+    - rebirth/renewal
+    - romance
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - seeds are toxic and should not be eaten
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
+      - ripe fruit flesh is safe
+  medicinal:
+    parts used: stems, fruit
+    key constituents:
+      - phenols
+      - salicylic acid
+      - tannins
+      - anthocyanins
+      - flavonoids
+      - quercetin
+      - carotenoids
+      - vitamin c
+      - melatonin
+    herbal actions:
+      western:
+        - diuretic
+        - astringent
+        - anti-inflammatory
+        - laxative
+    uses:
+      - cystitis
+      - nephritis
+      - urinary retention
+      - gout
+      - arthritis
+    preparations:
+      - juice
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

@@ -1,0 +1,34 @@
+thistle, blessed:
+  botanical name: Centaurea benedicta
+  planet: sun, mars
+  element: fire
+  zodiac: aries
+  chakra: solar plexus
+  properties:
+    - blessings
+    - break hexes
+    - consecrate/bless
+    - healing
+    - memory/memories
+    - prosperity
+    - protection
+    - purification
+    - stimulation
+  notes:
+    - also known as holy thistle.
+  medicinal:
+    herbal actions:
+      western:
+        - antitussive
+        - febrifuge
+        - antibacterial
+        - galactagogue
+    uses:
+      - colds
+  holiday:
+    - yule
+  citation:
+    - riteofritual-apothecary
+    - kynes-correspondences
+    - cunningham-herbs
+    - gbif-backbone

@@ -1,0 +1,45 @@
+beaver:
+  type: mammal
+  properties:
+    - action
+    - balance
+    - changes
+    - community
+    - cooperation
+    - creativity
+    - determination
+    - family
+    - fidelity
+    - goals
+    - harmony
+    - home
+    - long-term goals
+    - motivation
+    - skills
+    - unity
+  core properties:
+    - action
+    - community
+    - determination
+    - family
+    - harmony
+    - home
+    - motivation
+    - skills
+  notes:
+    - turn dreams into reality
+    - working together in community
+    - creativity with available resources
+    - never limit options
+  correspondences:
+    element:
+      - water
+    plant:
+      - aspen
+      - poplar
+    time:
+      - dusk
+    zodiac:
+      - taurus
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,56 @@
+bloodroot:
+  botanical name: Sanguinaria canadensis
+  type: misc
+  planet: mars
+  element: fire
+  properties:
+    - courage
+    - divination
+    - family
+    - love
+    - protection
+    - purification
+    - release
+    - release attachments
+    - strength
+  toxicity:
+    humans: true
+    notes:
+      - toxic
+      - may cause nausea and vomiting except in very small doses
+      - use only under professional supervision
+      - avoid if pregnant
+      - avoid if nursing
+      - avoid with glaucoma
+  medicinal:
+    restriction: practitioner only
+    parts used: rhizome
+    key constituents:
+      - isoquinoline alkaloids
+      - sanguinarine
+      - berberine
+    herbal actions:
+      western:
+        - expectorant
+        - antispasmodic
+        - antiseptic
+    uses:
+      - bronchitis
+      - asthma
+      - whooping cough
+      - sore throats
+      - athlete's foot
+      - warts
+    preparations:
+      - gargle
+      - ointment
+    safety:
+      - use only under professional supervision
+      - may cause nausea and vomiting except in very small doses
+    contraindications:
+      - pregnancy and breastfeeding
+      - glaucoma
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+    - chevallier-herbal-medicine

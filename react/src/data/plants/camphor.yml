@@ -1,0 +1,47 @@
+camphor:
+  botanical name: Cinnamomum camphora
+  planet: moon
+  element: water
+  properties:
+    - subdue passion
+    - healing
+    - divination
+  toxicity:
+    notes:
+      - do not take internally
+      - do not use on the faces of small children
+      - contains camphor and safrole, which are toxic in large amounts
+      - contains camphor, which can irritate the skin and eyes
+      - contains camphor, which can cause allergic skin reactions
+  medicinal:
+    parts used: stems, root, wood, leaves, twigs, volatile oil
+    key constituents:
+      - volatile oil
+      - camphor
+      - safrole
+      - eugenol
+      - terpineol
+      - lignans
+    herbal actions:
+      western:
+        - antiseptic
+        - rubefacient
+        - analgesic
+        - stimulant
+        - antispasmodic
+    uses:
+      - arthritis
+      - rheumatism
+      - neuralgia
+      - back pain
+      - cold sores
+      - chilblains
+      - bronchitis
+      - chest infections
+    preparations:
+      - lotion
+      - ointment
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - pubchem

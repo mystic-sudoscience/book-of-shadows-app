@@ -1,0 +1,53 @@
+buckthorn:
+  botanical name: Rhamnus cathartica, Frangula alnus, Rhamnus spp.
+  planet: saturn, moon, mercury
+  element: water
+  zodiac: scorpio, sagittarius
+  chakra: root, sacral
+  properties:
+    - protection
+    - banish
+    - wishes
+    - legal matters
+    - purification
+    - luck
+    - transformation
+  toxicity:
+    notes:
+      - avoid if pregnant
+      - avoid if nursing
+      - not for long-term internal use
+      - avoid with intestinal obstruction
+      - avoid with abdominal pain
+      - avoid with intestinal inflammation
+      - not suitable for children under 12
+      - fresh bark is violently purgative
+      - use only bark dried and stored for at least two years
+      - berries may be harmful if eaten
+      - contains frangulin, which is toxic in large amounts
+  medicinal:
+    botanical name: Frangula alnus
+    parts used: dried bark
+    key constituents:
+      - anthraquinones
+      - frangulin
+      - emodin
+      - anthrones
+      - anthranols
+      - alkaloid armepavine
+      - tannins
+      - flavonoids
+    herbal actions:
+      western:
+        - laxative
+        - digestive tonic
+        - antibacterial
+    uses:
+      - constipation
+      - gallbladder problems
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - pubchem
+    - gbif-backbone

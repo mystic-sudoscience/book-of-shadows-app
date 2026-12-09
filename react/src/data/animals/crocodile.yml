@@ -1,0 +1,59 @@
+crocodile:
+  type: reptile & amphibian
+  properties:
+    - abundance
+    - balance
+    - beginnings
+    - clairvoyance
+    - death
+    - defense
+    - destruction
+    - endurance
+    - fear
+    - fertility
+    - knowledge
+    - maternal protection
+    - messages/omens
+    - otherworld/underworld
+    - power
+    - rebirth/renewal
+    - revenge
+    - secrets
+    - self-protection
+    - strength
+    - weather
+    - wisdom
+  core properties:
+    - abundance
+    - death
+    - fertility
+    - knowledge
+    - maternal protection
+    - power
+    - rebirth/renewal
+    - secrets
+    - strength
+    - wisdom
+  notes:
+    - deceit
+  correspondences:
+    imagery:
+      - dragon
+      - conch
+    deity:
+      - ganga
+      - coatlicue
+      - geb
+      - helios
+      - khensu
+      - osiris
+      - set
+    element:
+      - earth
+      - water
+    planet:
+      - moon
+    plant:
+      - lily
+  citation:
+    - kynes-correspondences

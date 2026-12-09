@@ -1,0 +1,57 @@
+purslane:
+  botanical name: Portulaca oleracea, Portulaca sativa
+  parts used: leaves, stems, flowers, seeds
+  planet: moon
+  element: water
+  moon: full
+  zodiac: cancer
+  chakra: third eye
+  properties:
+    - sleep
+    - love
+    - attract luck
+  toxicity:
+    humans: false
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - avoid if pregnant
+      - may cause kidney stones
+      - contains up to 9% oxalates; can cause oxalate poisoning in livestock
+  medicinal:
+    parts used: aerial parts
+    key constituents:
+      - flavonoids
+      - alkaloids
+      - omega-3 fatty acids
+      - terpenoids
+      - polysaccharides
+      - vitamin a
+      - vitamin b1
+      - vitamin c
+      - minerals
+      - calcium
+    herbal actions:
+      western:
+        - diuretic
+        - demulcent
+        - antioxidant
+        - anti-inflammatory
+    uses:
+      - painful urination
+      - dysentery
+      - diarrhea
+      - stings
+      - boils
+      - fevers
+    preparations:
+      - juice
+      - decoction
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

@@ -1,0 +1,288 @@
+earth:
+  properties:
+    - money
+    - prosperity
+    - fertility
+    - healing
+    - business
+    - abundance
+    - acceptance
+    - agriculture
+    - anxiety
+    - balance
+    - beginnings
+    - consciousness
+    - consecrate/bless
+    - creativity
+    - cycles
+    - death
+    - endurance
+    - family
+    - grounding
+    - growth
+    - home
+    - justice
+    - life
+    - magic
+    - manifestation
+    - nature spirits
+    - nurture
+    - otherworld/underworld
+    - patience
+    - peace
+    - pregnancy/childbirth
+    - rebirth/renewal
+    - receptive energy
+    - relationships
+    - sensuality
+    - sexuality
+    - smell
+    - stability
+    - strength
+    - success
+    - support
+    - travel
+    - warmth
+    - wealth
+    - weather
+    - well-being
+    - willpower
+    - comfort
+    - gentleness
+    - purpose
+    - set hexes
+  core properties:
+    - abundance
+    - fertility
+    - grounding
+    - growth
+    - healing
+    - home
+    - manifestation
+    - money
+    - nurture
+    - prosperity
+    - stability
+    - wealth
+  correspondences:
+    holiday:
+      - earth day
+      - hunting of the wren
+      - yule
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+air:
+  properties:
+    - mental clarity
+    - divination
+    - visions
+    - wisdom
+    - communication
+    - acceptance
+    - action
+    - animal magic
+    - astral realm
+    - beginnings
+    - clairvoyance
+    - clarity
+    - concentration/focus
+    - consecrate/bless
+    - creativity
+    - enchantment
+    - energy
+    - enlightenment
+    - fairness
+    - freedom
+    - harmony
+    - hearing
+    - imagination
+    - inspiration
+    - intuition
+    - justice
+    - knowledge
+    - learning
+    - life
+    - light
+    - loss
+    - memory/memories
+    - mind
+    - motivation
+    - order/organize
+    - power
+    - psychic ability
+    - relationships
+    - shamanic work
+    - spirits
+    - spirituality
+    - storms
+    - travel
+    - willpower
+    - intelligence
+    - release
+  core properties:
+    - clarity
+    - communication
+    - divination
+    - freedom
+    - imagination
+    - inspiration
+    - intelligence
+    - knowledge
+    - mind
+    - psychic ability
+    - travel
+    - wisdom
+  correspondences:
+    holiday:
+      - ostara
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+fire:
+  properties:
+    - lust
+    - courage
+    - protection
+    - healing
+    - break hexes
+    - action
+    - activate/awaken
+    - ambition
+    - anger
+    - authority
+    - cheerfulness
+    - concentration/focus
+    - confidence
+    - consecrate/bless
+    - creativity
+    - defense
+    - defensive magic
+    - desire
+    - destruction
+    - energy
+    - freedom
+    - honor
+    - illumination
+    - inspiration
+    - intuition
+    - justice
+    - life
+    - light
+    - mind
+    - motivation
+    - passion
+    - power
+    - psychic ability
+    - purity
+    - revenge
+    - sexuality
+    - stimulation
+    - transformation
+    - truth
+    - warmth
+    - weather
+    - willpower
+    - battle/war
+    - faith
+    - influence
+    - intelligence
+    - leadership
+    - purpose
+    - release
+  core properties:
+    - action
+    - courage
+    - desire
+    - destruction
+    - energy
+    - healing
+    - passion
+    - power
+    - protection
+    - sexuality
+    - transformation
+    - willpower
+  correspondences:
+    holiday:
+      - beltane
+      - imbolc
+      - summer solstice
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences
+water:
+  properties:
+    - sleep
+    - meditation
+    - purification
+    - divination
+    - visions
+    - healing
+    - love
+    - friendship
+    - fidelity
+    - adaptability
+    - agriculture
+    - animal magic
+    - balance
+    - beginnings
+    - changes
+    - clairvoyance
+    - compassion
+    - consecrate/bless
+    - creativity
+    - desire
+    - dream work
+    - emotions
+    - empathy
+    - grace
+    - growth
+    - heartbreak
+    - inner strength
+    - introspection
+    - intuition
+    - life
+    - memory/memories
+    - nurture
+    - patience
+    - power
+    - pregnancy/childbirth
+    - psychic ability
+    - psychic energy
+    - purity
+    - rebirth/renewal
+    - reconciliation
+    - reversal
+    - secrets
+    - sensitivity
+    - sensuality
+    - shamanic work
+    - sorrow
+    - spirituality
+    - storms
+    - stress
+    - subconscious
+    - transformation
+    - well-being
+    - influence
+  core properties:
+    - adaptability
+    - compassion
+    - divination
+    - dream work
+    - emotions
+    - healing
+    - intuition
+    - love
+    - psychic ability
+    - purification
+    - reconciliation
+    - sleep
+  correspondences:
+    holiday:
+      - mabon
+      - neptunalia
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

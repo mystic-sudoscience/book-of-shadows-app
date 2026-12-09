@@ -1,0 +1,23 @@
+praying mantis:
+  type: insect & misc
+  properties:
+    - agriculture
+    - battle/war
+    - cycles
+    - motivation
+    - power
+    - prophecy
+    - quiet mind
+    - warrior energy
+  notes:
+    - power of stillness
+  correspondences:
+    element:
+      - fire
+  varieties:
+    female:
+      properties:
+        - energy
+        - warrior energy
+  citation:
+    - kynes-correspondences

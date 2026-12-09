@@ -1,0 +1,59 @@
+avocado:
+  botanical name: Persea americana
+  parts used: fruit, pit, leaves
+  planet: venus
+  element: water
+  properties:
+    - love
+    - lust
+    - beauty
+  toxicity:
+    horses: true
+    livestock: true
+    birds: true
+    notes:
+      - do not use leaves or bark if pregnant
+      - unripe fruit, leaves, stems, bark and seeds are toxic to birds, rabbits, horses and livestock
+  medicinal:
+    parts used: leaves, bark, fruit, rind, seed oil
+    key constituents:
+      - volatile oil
+      - methylchavicol
+      - alpha-pinene
+      - flavonoids
+      - tannins
+      - unsaturated fats
+      - protein
+      - sesquiterpenes
+      - vitamin a
+      - vitamin b1
+      - vitamin b2
+    herbal actions:
+      western:
+        - astringent
+        - carminative
+        - antitussive
+        - emmenagogue
+        - emollient
+        - anthelmintic
+    uses:
+      - diarrhea
+      - dysentery
+      - bloating
+      - gas
+      - coughs
+      - gout
+      - intestinal parasites
+      - cuts and scrapes
+      - dry skin
+      - hair loss
+      - high cholesterol
+    preparations:
+      - decoction
+      - raw herb
+      - oil
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

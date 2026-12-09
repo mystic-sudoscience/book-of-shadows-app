@@ -1,0 +1,31 @@
+blackbird:
+  type: bird
+  properties:
+    - courage
+    - energy
+    - guidance
+    - home
+    - knowledge
+    - life
+    - messages/omens
+    - otherworld/underworld
+    - rebirth/renewal
+    - shamanic work
+    - support
+    - wisdom
+  notes:
+    - access otherworld/underworld
+    - dark mother energy
+    - knowledge of the natural world
+    - go with the flow
+  correspondences:
+    deity:
+      - rhiannon
+    element:
+      - water
+    time:
+      - dusk
+    zodiac:
+      - cancer
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,89 @@
+parsley:
+  botanical name: Petroselinum crispum
+  parts used: leaves
+  planet: mercury
+  element: air, earth
+  moon: new
+  zodiac: gemini, cancer
+  chakra: root, heart
+  properties:
+    - ancestral connections
+    - communicate with spirits
+    - death
+    - fertility
+    - lust
+    - money
+    - prosperity
+    - protection
+    - psychic ability
+    - purification
+  toxicity:
+    humans: false
+    dogs: true
+    cats: true
+    horses: true
+    notes:
+      - do not take internally in high doses
+      - excessive quantities of seeds are toxic
+      - do not take seeds if pregnant or with kidney disease
+      - contains bergapten, which can increase sensitivity to sunlight
+  medicinal:
+    parts used: leaves, root, seeds
+    key constituents:
+      - volatile oil
+      - myristicin
+      - apiole
+      - flavonoids
+      - phthalides
+      - coumarins
+      - bergapten
+      - vitamin a
+      - vitamin c
+      - vitamin e
+      - iron
+    herbal actions:
+      western:
+        - antimicrobial
+        - carminative
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - laxative
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - neutralising
+        taste:
+          - bitter
+          - pungent
+          - salty
+    uses:
+      - nutritional supplement
+      - gout
+      - rheumatism
+      - arthritis
+      - gas
+      - cystitis
+      - delayed periods
+      - period pain
+    preparations:
+      - tincture
+      - lotion
+      - poultice
+    dosage:
+      - tincture 1:5 in 40%, 1-2 ml 3 times a day
+      - infusion, 1-2 teaspoons dried herb per cup
+      - poultice or compress for bruises, sprains, bites and stings, or a lotion for the skin
+    interactions:
+      - use with caution with diuretics, lithium and warfarin
+      - may raise blood levels of some drugs by slowing liver enzymes
+  citation:
+    - morgana-green-witch
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - pubchem
+    - aspca-plants
+    - herbalreality-herbs

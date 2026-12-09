@@ -1,0 +1,157 @@
+licorice:
+  botanical name: Glycyrrhiza glabra
+  planet: venus, mercury
+  element: water
+  zodiac: gemini, virgo
+  chakra: throat
+  properties:
+    - lust
+    - love
+    - fidelity
+    - passion
+    - authority
+    - clarity
+    - protection
+  toxicity:
+    notes:
+      - avoid if pregnant
+      - may cause kidney problems
+      - may cause liver problems
+      - may cause high blood pressure
+      - may cause diabetes
+      - may deplete potassium
+      - not for long-term internal use
+      - do not take internally in high doses
+      - avoid large doses with high blood pressure
+      - contains glycyrrhizin, which is toxic in large amounts
+      - contains glycyrrhizin, which can interact with medicines
+  medicinal:
+    parts used: root
+    key constituents:
+      - triterpene saponins
+      - glycyrrhizin
+      - isoflavones
+      - liquiritin
+      - isoliquiritin
+      - formononetin
+      - polysaccharides
+      - phytosterols
+    herbal actions:
+      western:
+        - adaptogen
+        - anti-inflammatory
+        - antioxidant
+        - antirheumatic
+        - antitussive
+        - carminative
+        - demulcent
+        - expectorant
+        - hepatic
+        - hepatoprotective
+        - immunomodulant
+        - laxative
+        - stomachic
+        - vulnerary
+      ayurvedic:
+        - eyesight improver
+        - life-bringing
+        - rejuvenating
+        - reproductive strength increasing
+        - stop bleeding
+        - throat soothing
+      chinese:
+        - clear heat and dry damp
+        - tonify the blood
+        - tonify the qi
+        - treat cough and stop wheezing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        taste:
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - sweet
+        quality:
+          - heavy
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - neutral
+        taste:
+          - sweet
+        channel:
+          - heart
+          - lung
+          - spleen
+          - stomach
+    uses:
+      - mouth ulcers
+      - gastritis
+      - peptic ulcers
+      - heartburn
+      - coughs
+      - bronchitis
+      - asthma
+      - arthritis
+      - joint pain
+      - sore eyes
+      - hot flashes
+      - addison's disease
+      - constipation
+      - oral thrush
+      - poor appetite
+      - vomiting
+    preparations:
+      - extract
+      - powder
+      - tincture
+      - decoction
+      - infusion
+      - capsules
+    dosage:
+      - tincture 1:5 in 45%, 1-5 ml 3 times a day
+      - fluid extract 1:1 in 45%, 2-6 ml a day
+      - decoction, 3-12 g dried root per cup simmered 10-15 minutes, 3 times a day
+      - capsules, 1.5-5 g dried root a day
+      - deglycyrrhizinated extract, 1.2-4.8 ml a day
+    safety:
+      - safe in food amounts, but regular high intake can raise blood pressure, lower potassium and cause fluid retention
+      - keep glycyrrhizin under 10 mg a day; deglycyrrhizinated liquorice can be taken up to 4.5 g a day for 16 weeks
+      - not for pregnancy or breastfeeding
+      - use with caution in older people, men with impotence or infertility, and liver, kidney or heart disease
+    interactions:
+      - may interact with corticosteroids, potassium-depleting diuretics and laxatives
+      - avoid with digoxin, beta blockers and warfarin
+      - use with caution with oral contraceptives
+    contraindications:
+      - high blood pressure, fluid retention or congestive heart failure
+      - inflammatory liver disease or kidney disease
+      - severe obesity
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
+    - riteofritual-apothecary
+    - nccih-herbs
+    - pubchem
+    - herbalreality-herbs

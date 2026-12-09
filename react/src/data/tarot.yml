@@ -1,0 +1,346 @@
+chariot:
+  arcana: major
+  properties:
+    - battle/war
+    - changes
+    - concentration/focus
+    - revenge
+    - strength
+    - stress
+    - success
+  citation:
+    - kynes-correspondences
+cups:
+  arcana: minor
+  element: water
+  properties:
+    - compassion
+    - emotions
+    - empathy
+    - express emotions
+    - imagination
+    - nurture
+    - patience
+    - pleasure
+    - psychic ability
+    - relationships
+    - sensitivity
+    - stimulation
+    - subconscious
+    - sympathy
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+death:
+  arcana: major
+  properties:
+    - endings
+  citation:
+    - kynes-correspondences
+devil:
+  arcana: major
+  properties:
+    - black magic
+    - endurance
+    - express anger
+    - influence
+    - limitations/boundaries
+    - subconscious
+  citation:
+    - kynes-correspondences
+emperor:
+  arcana: major
+  properties:
+    - ambition
+    - authority
+    - battle/war
+    - confidence
+    - control
+    - energy
+    - power
+    - strength
+  citation:
+    - kynes-correspondences
+empress:
+  arcana: major
+  properties:
+    - beauty
+    - fertility
+    - nurture
+    - pregnancy/childbirth
+    - stress
+  citation:
+    - kynes-correspondences
+fool:
+  arcana: major
+  properties:
+    - beginnings
+    - cycles
+    - needed discipline
+    - needed guidance
+    - spirituality
+  citation:
+    - kynes-correspondences
+hanged man:
+  arcana: major
+  properties:
+    - changes
+    - death
+    - loss
+    - reversal
+    - self-improvement
+  citation:
+    - kynes-correspondences
+hermit:
+  arcana: major
+  properties:
+    - illumination
+    - inner power
+    - introspection
+    - unutilized knowledge
+  citation:
+    - kynes-correspondences
+hierophant:
+  arcana: major
+  properties:
+    - authority
+    - forgiveness
+    - inspiration
+    - intuition
+    - manifestation
+    - spirituality
+    - wisdom
+  citation:
+    - kynes-correspondences
+high priestess:
+  arcana: major
+  properties:
+    - changes
+    - clairvoyance
+    - cycles
+    - illumination
+    - increase
+    - intuition
+    - secrets
+    - wisdom
+  citation:
+    - kynes-correspondences
+judgement:
+  arcana: major
+  properties:
+    - decisions
+    - determination
+    - introspection about the past
+    - justice
+    - rebirth/renewal
+  citation:
+    - kynes-correspondences
+justice:
+  arcana: major
+  properties:
+    - balance
+    - fairness
+    - legal matters
+    - strength
+  citation:
+    - kynes-correspondences
+lovers:
+  arcana: major
+  properties:
+    - attraction
+    - balance
+    - beauty
+    - emotions
+    - harmony
+    - love
+    - relationships
+    - romance
+    - sexuality
+  citation:
+    - kynes-correspondences
+magician:
+  arcana: major
+  properties:
+    - communication
+    - control
+    - creativity
+    - deceit
+    - integrity
+    - intelligence
+    - manifestation
+    - power
+    - skills
+    - willpower
+    - wisdom
+  citation:
+    - kynes-correspondences
+moon:
+  arcana: major
+  properties:
+    - danger
+    - darkness
+    - deceit
+    - face danger
+    - obstacles
+    - secrets
+    - truth
+  citation:
+    - kynes-correspondences
+pentacles:
+  arcana: minor
+  element: earth
+  properties:
+    - abundance
+    - attachments
+    - business
+    - endurance
+    - knowledge
+    - memory/memories
+    - money
+    - prosperity
+    - security
+    - senses
+    - stability
+    - stress
+    - success
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+star:
+  arcana: major
+  properties:
+    - balance
+    - clarity
+    - fairness
+    - faith
+    - hope
+    - influence
+    - insight
+    - inspiration
+    - spiritual guidance
+  citation:
+    - kynes-correspondences
+strength:
+  arcana: major
+  properties:
+    - action
+    - control
+    - courage
+    - energy
+    - overcome weakness
+    - power
+    - strength
+  citation:
+    - kynes-correspondences
+sun:
+  arcana: major
+  properties:
+    - accomplishment
+    - enlightenment
+    - happiness
+    - healing
+    - optimism
+    - pleasure
+    - stress
+    - success
+    - truth
+  citation:
+    - kynes-correspondences
+swords:
+  arcana: minor
+  element: air
+  properties:
+    - balance the subconscious
+    - control
+    - deceit
+    - defense
+    - desire
+    - determination
+    - freedom
+    - goals
+    - growth
+    - honesty
+    - inner guidance
+    - integrity
+    - intellectual
+    - intelligence
+    - justice
+    - knowledge
+    - learning
+    - mental power
+    - mind
+    - motivation
+  core properties:
+    - defense
+    - desire
+    - determination
+    - freedom
+    - intelligence
+    - justice
+    - knowledge
+    - mind
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+temperance:
+  arcana: major
+  properties:
+    - action
+    - adaptability
+    - harmony
+    - love
+    - patience
+    - unity
+  citation:
+    - kynes-correspondences
+tower:
+  arcana: major
+  properties:
+    - ambition
+    - battle/war
+    - courage
+    - danger
+    - destruction
+    - enmity
+    - face danger
+    - unexpected changes
+  citation:
+    - kynes-correspondences
+wands:
+  arcana: minor
+  element: fire
+  properties:
+    - action
+    - confidence
+    - creativity
+    - fairness
+    - faith
+    - inspiration
+    - intuition
+    - personal power
+    - power
+    - transformation
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches
+wheel of fortune:
+  arcana: major
+  properties:
+    - changes
+    - destiny
+    - luck
+    - stress
+    - success
+  citation:
+    - kynes-correspondences
+world:
+  arcana: major
+  properties:
+    - accomplishment
+    - cycles
+    - manifestation
+    - patience
+    - stress
+    - success
+  citation:
+    - kynes-correspondences

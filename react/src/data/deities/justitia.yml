@@ -1,0 +1,34 @@
+justitia:
+  type: goddess
+  description: Goddess of justice
+  culture: Roman
+  also known as:
+    - iustitia
+  properties:
+    - balance
+    - fairness
+    - guidance
+    - honor
+    - justice
+    - morality
+    - protection
+  notes:
+    - punishment
+  correspondences:
+    imagery:
+      - eagle
+    color:
+      - blue (dark)
+      - purple
+    crystal:
+      - amethyst
+      - lapis lazuli
+      - sapphire
+    metal:
+      - tin
+    planet:
+      - jupiter
+    zodiac:
+      - libra
+  citation:
+    - kynes-correspondences

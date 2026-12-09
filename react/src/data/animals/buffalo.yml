@@ -1,0 +1,50 @@
+buffalo:
+  type: mammal
+  properties:
+    - abundance
+    - community
+    - connections
+    - courage
+    - determination
+    - encouragement
+    - endurance
+    - fidelity
+    - generosity
+    - gratitude
+    - grounding
+    - harmony
+    - healing
+    - honor
+    - increase
+    - knowledge
+    - life
+    - luck
+    - manifestation
+    - order/organize
+    - prosperity
+    - relationships
+    - strength
+    - truth
+    - warmth
+  core properties:
+    - abundance
+    - community
+    - endurance
+    - gratitude
+    - grounding
+    - healing
+    - honor
+    - manifestation
+    - prosperity
+    - strength
+  notes:
+    - connection between mundane and divine
+  correspondences:
+    deity:
+      - durga
+    element:
+      - earth
+    planet:
+      - earth
+  citation:
+    - kynes-correspondences

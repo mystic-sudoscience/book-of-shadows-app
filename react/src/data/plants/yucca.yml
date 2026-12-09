@@ -1,0 +1,27 @@
+yucca:
+  botanical name: Yucca aloifolia, Yucca brevifolia, Yucca glauca, Hesperoyucca whipplei
+  planet: mars, saturn
+  element: fire, earth
+  zodiac: capricorn
+  properties:
+    - transformation
+    - protection
+    - purification
+    - clarity
+    - remove obstacles
+    - grounding
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+  medicinal:
+    herbal actions:
+      western:
+        - emollient
+        - styptic
+        - anti-inflammatory
+  citation:
+    - cunningham-herbs
+    - riteofritual-apothecary
+    - aspca-plants
+    - gbif-backbone

@@ -1,0 +1,87 @@
+athena:
+  type: goddess
+  description: Goddess of wisdom, war, and crafts, and protector
+  culture: Greek
+  also known as:
+    - athene
+  properties:
+    - affection
+    - authority
+    - beauty
+    - courage
+    - creativity
+    - death
+    - defense
+    - discipline
+    - freedom
+    - growth
+    - guardian
+    - guidance
+    - harmony
+    - healing
+    - inspiration
+    - intellectual
+    - jealousy
+    - justice
+    - mind
+    - peace
+    - power
+    - protection
+    - purity
+    - skills
+    - strength
+    - warrior energy
+    - wisdom
+  core properties:
+    - authority
+    - courage
+    - guardian
+    - guidance
+    - justice
+    - mind
+    - protection
+    - skills
+    - strength
+    - wisdom
+  correspondences:
+    imagery:
+      - cattle (ox)
+      - crane
+      - crow
+      - cuckoo
+      - deer
+      - goat
+      - horse
+      - owl
+      - partridge
+      - raven
+      - snake
+      - sphinx
+    color:
+      - yellow
+    element:
+      - air
+    holiday:
+      - feast of epona
+      - imbolc
+      - ostara
+    number:
+      - 6
+      - 7
+    planet:
+      - mercury
+    plant:
+      - apple
+      - beech
+      - fir
+      - maple
+      - olive
+      - spindletree
+      - willow
+    weekday:
+      - wednesday
+    zodiac:
+      - libra
+      - sagittarius
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,26 @@
+wood sorrel:
+  botanical name: Oxalis acetosella
+  parts used: leaves, flowers
+  planet: venus
+  element: earth
+  moon: waxing
+  zodiac: virgo
+  chakra: solar plexus
+  properties:
+    - healing
+  toxicity:
+    humans: true
+    dogs: true
+    cats: true
+    livestock: true
+    notes:
+      - nontoxic to humans in small amounts
+      - avoid if pregnant
+      - avoid with gout
+      - contains oxalates; large amounts are toxic, especially to grazing livestock
+  holiday:
+    - summer solstice
+  citation:
+    - morgana-green-witch
+    - csu-poisonous-plants
+    - cunningham-herbs

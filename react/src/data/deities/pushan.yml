@@ -1,0 +1,34 @@
+pushan:
+  type: god
+  description: Solar god; patron of herds and travelers
+  culture: Hindu — India
+  also known as:
+    - puchan
+  properties:
+    - abundance
+    - animals
+    - fertility
+    - growth
+    - guardian
+    - love
+    - marriage
+    - motivation
+    - relationships
+    - reversal
+    - travel
+    - wealth
+  notes:
+    - guardian of cattle
+    - guardian of roads
+    - guardian of the dead
+  correspondences:
+    imagery:
+      - cattle
+      - goat
+    metal:
+      - brass
+      - gold
+    planet:
+      - sun
+  citation:
+    - kynes-correspondences

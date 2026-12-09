@@ -1,0 +1,33 @@
+rat:
+  type: mammal
+  properties:
+    - adaptability
+    - community
+    - cooperation
+    - cunning
+    - defense
+    - determination
+    - fertility
+    - integrity
+    - intellectual
+    - intelligence
+    - money
+    - obstacles
+    - success
+    - unity
+    - wealth
+  core properties:
+    - adaptability
+    - community
+    - cunning
+    - determination
+    - fertility
+    - intelligence
+    - success
+    - wealth
+  correspondences:
+    deity:
+      - ganesh
+      - shiva
+  citation:
+    - kynes-correspondences

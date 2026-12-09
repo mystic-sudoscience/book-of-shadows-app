@@ -1,0 +1,29 @@
+sedna:
+  type: goddess
+  description: Sea goddess and mother of sea creatures
+  culture: Eskimo — North America
+  properties:
+    - abundance
+    - balance
+    - blessings
+    - consecrate/bless
+    - death
+    - life
+    - loss
+    - magic
+    - purification
+    - rebirth/renewal
+    - release attachments
+    - shamanic work
+  notes:
+    - crone magic
+  correspondences:
+    element:
+      - water
+    planet:
+      - moon
+      - neptune
+    zodiac:
+      - pisces
+  citation:
+    - kynes-correspondences

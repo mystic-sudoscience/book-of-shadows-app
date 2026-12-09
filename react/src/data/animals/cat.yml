@@ -1,0 +1,54 @@
+cat:
+  type: mammal
+  properties:
+    - affection
+    - afterlife
+    - concentration/focus
+    - connections
+    - darkness
+    - defense
+    - destruction
+    - dignity
+    - enchantment
+    - enmity
+    - family
+    - friendship
+    - grace
+    - healing
+    - inner power
+    - love
+    - magic
+    - maternal protection
+    - moon magic
+    - night magic
+    - otherworld/underworld
+    - passion
+    - peace
+    - psychic ability
+    - revenge
+    - secrets
+    - security
+    - sensuality
+    - spirituality
+    - stress
+    - warmth
+  core properties:
+    - affection
+    - afterlife
+    - grace
+    - healing
+    - love
+    - magic
+    - moon magic
+    - night magic
+    - otherworld/underworld
+    - psychic ability
+    - secrets
+    - sensuality
+  varieties:
+    black:
+      properties:
+        - crossroads
+        - witches/witchcraft
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,56 @@
+durga:
+  type: goddess
+  description: Warrior goddess of death and invincible destroyer
+  culture: Hindu — India
+  properties:
+    - activate/awaken
+    - ambition
+    - anger
+    - assertiveness
+    - authority
+    - balance
+    - banish
+    - cosmic energy
+    - death
+    - destiny
+    - discipline
+    - endings
+    - face danger
+    - fear
+    - jealousy
+    - life
+    - power
+    - strength
+    - success
+    - warrior energy
+  core properties:
+    - activate/awaken
+    - ambition
+    - banish
+    - death
+    - destiny
+    - power
+    - strength
+    - success
+  notes:
+    - morality
+  correspondences:
+    imagery:
+      - buffalo
+      - lion
+      - tiger
+      - conch
+    color:
+      - yellow
+    element:
+      - fire
+    holiday:
+      - samhain
+    planet:
+      - mars
+      - saturn
+    zodiac:
+      - aries
+      - leo
+  citation:
+    - kynes-correspondences

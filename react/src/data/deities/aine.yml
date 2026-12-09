@@ -1,0 +1,61 @@
+aine:
+  type: goddess
+  description: Goddess of the sun, fertility, and cattle; associated with fairies and the moon
+  culture: Celtic — Ireland
+  properties:
+    - abundance
+    - affection
+    - agriculture
+    - banish
+    - desire
+    - fairy magic
+    - fertility
+    - healing
+    - honor
+    - justice
+    - love
+    - magic
+    - moon magic
+    - prosperity
+    - protect animals
+    - protection
+    - romance
+    - solar magic
+  core properties:
+    - abundance
+    - agriculture
+    - fertility
+    - healing
+    - love
+    - moon magic
+    - prosperity
+    - solar magic
+  notes:
+    - general magic
+    - protection of women
+  correspondences:
+    imagery:
+      - cattle
+      - horse (red mare)
+    color:
+      - brown
+      - silver
+    element:
+      - fire
+    holiday:
+      - lughnasadh
+      - lunantishees
+      - midsummer's eve
+    moon:
+      - waxing
+    number:
+      - 9
+    planet:
+      - moon
+      - sun
+    plant:
+      - gorse
+      - meadowsweet
+      - moonwort
+  citation:
+    - kynes-correspondences

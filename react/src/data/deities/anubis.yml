@@ -1,0 +1,35 @@
+anubis:
+  type: god
+  description: God of the dead, the cemetery, and the Underworld
+  culture: Egyptian
+  also known as:
+    - anpu
+  properties:
+    - afterlife
+    - astral realm
+    - death
+    - divination
+    - guardian
+    - honesty
+    - justice
+    - magic
+    - otherworld/underworld
+    - protection
+    - security
+    - solar magic
+    - truth
+  notes:
+    - funeral rites
+    - general magic
+    - protection of the dead
+  correspondences:
+    imagery:
+      - antelope
+      - dog
+      - jackal
+    planet:
+      - mercury
+    zodiac:
+      - scorpio
+  citation:
+    - kynes-correspondences

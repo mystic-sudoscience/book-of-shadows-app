@@ -1,0 +1,30 @@
+moth:
+  type: insect & misc
+  properties:
+    - action
+    - changes
+    - defense
+    - love
+    - messages/omens
+    - moon magic
+    - rebirth/renewal
+    - self-improvement
+    - sexuality
+    - smell
+    - spiritual transformation
+    - transformation
+  notes:
+    - mystical love
+    - seek the soul
+  correspondences:
+    planet:
+      - moon
+  varieties:
+    silk:
+      properties:
+        - abundance
+        - fertility
+        - life
+  citation:
+    - kynes-correspondences
+    - johnson-mystical-stitches

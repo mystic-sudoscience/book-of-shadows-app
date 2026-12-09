@@ -1,0 +1,447 @@
+aluminum:
+  energy:
+    - yang
+  properties:
+    - air elemental power
+    - connections
+    - energy
+    - magic
+    - mind
+    - skills
+    - stimulation
+    - travel
+  correspondences:
+    element:
+      - air
+    planet:
+      - mercury
+    zodiac:
+      - aquarius
+  citation:
+    - kynes-correspondences
+antimony:
+  energy:
+    - yang
+  properties:
+    - build strength
+    - energy
+    - power of belief
+    - protect from negativity
+    - protection
+  correspondences:
+    element:
+      - fire
+    planet:
+      - sun
+  citation:
+    - kynes-correspondences
+bornite:
+  properties:
+    - clairvoyance
+    - communication
+    - community
+    - creativity
+    - desire
+    - guidance
+    - healing
+    - knowledge
+    - life
+    - psychic ability
+    - sight
+  citation:
+    - kynes-correspondences
+brass:
+  properties:
+    - attract wealth
+    - balance
+    - energy
+    - healing
+    - money
+    - prosperity
+    - return negativity to its origin
+    - reversal
+    - security
+    - solar magic
+  citation:
+    - kynes-correspondences
+copper:
+  properties:
+    - attract love
+    - balance
+    - concentration/focus
+    - connections
+    - consciousness
+    - energy
+    - fertility
+    - healing
+    - lust
+    - money
+    - prosperity
+    - protect from negativity
+    - receptive energy
+    - spirituality
+    - strength
+    - unity
+    - warmth
+    - well-being
+    - willpower
+  core properties:
+    - attract love
+    - balance
+    - concentration/focus
+    - energy
+    - fertility
+    - healing
+    - money
+    - prosperity
+  citation:
+    - kynes-correspondences
+gold:
+  energy:
+    - yang
+  properties:
+    - attract love
+    - authority
+    - balance
+    - comfort
+    - confidence
+    - divination
+    - energy
+    - healing
+    - honesty
+    - honor
+    - hope
+    - illumination
+    - light
+    - longevity
+    - love
+    - magic
+    - mind
+    - money
+    - personal power
+    - power of belief
+    - prosperity
+    - protection
+    - purification
+    - solar magic
+    - strength
+    - stress
+    - success
+    - wealth
+    - willpower
+    - wisdom
+  core properties:
+    - authority
+    - confidence
+    - divination
+    - healing
+    - honor
+    - money
+    - prosperity
+    - protection
+    - solar magic
+    - success
+    - wealth
+    - wisdom
+  correspondences:
+    imagery:
+      - lion
+    chakra:
+      - root
+      - heart
+      - crown
+    deity:
+      - aegir
+      - agni
+      - amaterasu
+      - asclepius
+      - belenus
+      - helios
+      - horus
+      - lugh
+      - manannan
+      - mithras
+      - ogma
+      - phoebe
+      - pushan
+      - ra
+      - ran
+      - surya
+      - vishnu
+    element:
+      - fire
+    holiday:
+      - yule
+    number:
+      - 1
+    planet:
+      - sun
+    weekday:
+      - sunday
+    zodiac:
+      - aries
+      - leo
+  citation:
+    - kynes-correspondences
+iron:
+  energy:
+    - yang
+  properties:
+    - battle/war
+    - defense from psychic attack
+    - enmity
+    - grounding
+    - healing
+    - manifestation
+    - negativity
+    - obstacles
+    - protection
+    - psychic ability
+    - reversal
+    - security
+    - strength
+  correspondences:
+    chakra:
+      - root
+    color:
+      - violet
+    deity:
+      - agni
+      - jupiter
+      - selene
+      - morrigan
+      - thor
+      - vulcan
+    element:
+      - fire
+    number:
+      - 9
+    planet:
+      - mars
+    weekday:
+      - tuesday
+    zodiac:
+      - aries
+      - leo
+      - scorpio
+  citation:
+    - kynes-correspondences
+lead:
+  energy:
+    - yin
+  properties:
+    - aggressive magic
+    - bind
+    - death
+    - defense
+    - divination
+    - energy
+    - lust
+    - protect from negativity
+    - protection
+    - receptive energy
+    - set hexes
+  correspondences:
+    chakra:
+      - root
+    deity:
+      - don
+    element:
+      - earth
+    number:
+      - 8
+    planet:
+      - saturn
+    zodiac:
+      - aquarius
+      - capricorn
+  citation:
+    - kynes-correspondences
+mercury:
+  energy:
+    - yang
+    - yin
+  properties:
+    - changes
+    - communication
+    - energy
+    - luck
+    - lust
+    - magic
+    - motivation
+    - power
+    - receptive energy
+    - shamanic work
+    - transformation
+  correspondences:
+    imagery:
+      - phoenix
+      - swan
+      - unicorn
+    chakra:
+      - solar plexus
+    element:
+      - air
+      - earth
+      - water
+    number:
+      - 5
+    planet:
+      - mercury
+    weekday:
+      - wednesday
+    zodiac:
+      - gemini
+      - virgo
+  citation:
+    - kynes-correspondences
+silver:
+  energy:
+    - yin
+  properties:
+    - ambition
+    - attract love
+    - attraction
+    - awareness
+    - beginnings
+    - break hexes
+    - calm
+    - clear mind
+    - communication
+    - creativity
+    - divination
+    - divine/higher power
+    - dream work
+    - emotions
+    - energy
+    - healing
+    - improvement
+    - influence
+    - intuition
+    - life
+    - light
+    - luck
+    - lust
+    - marriage
+    - money
+    - moods
+    - moon magic
+    - motivation
+    - negativity
+    - obstacles
+    - peace
+    - power
+    - prosperity
+    - protection
+    - psychic ability
+    - purification
+    - purity
+    - receptive energy
+    - security
+    - spirits
+    - stress
+    - subconscious
+    - travel
+    - water magic
+  core properties:
+    - ambition
+    - divination
+    - dream work
+    - emotions
+    - healing
+    - money
+    - moon magic
+    - peace
+    - protection
+    - psychic ability
+    - purification
+    - travel
+  correspondences:
+    chakra:
+      - throat
+    color:
+      - indigo
+    deity:
+      - artemis
+      - diana
+      - dionysus
+      - isis
+      - luna
+      - manannan
+      - rhiannon
+      - selene
+    element:
+      - water
+    holiday:
+      - yule
+    moon:
+      - full
+    number:
+      - 2
+    planet:
+      - moon
+    weekday:
+      - monday
+    zodiac:
+      - aquarius
+      - cancer
+      - capricorn
+      - pisces
+  citation:
+    - kynes-correspondences
+steel:
+  energy:
+    - yang
+  properties:
+    - battle/war
+    - defense
+    - dream work
+    - energy
+    - enmity
+    - healing
+    - negativity
+    - nightmares
+    - protection
+    - strength
+    - support
+  correspondences:
+    deity:
+      - morrigan
+    element:
+      - fire
+    planet:
+      - mars
+    zodiac:
+      - aries
+      - scorpio
+  citation:
+    - kynes-correspondences
+tin:
+  energy:
+    - yang
+  properties:
+    - divination
+    - energy
+    - gentleness
+    - hope
+    - luck
+    - lust
+    - money
+    - prosperity
+    - secrets
+  correspondences:
+    deity:
+      - justitia
+    element:
+      - air
+    number:
+      - 3
+    planet:
+      - jupiter
+    weekday:
+      - thursday
+    zodiac:
+      - pisces
+      - sagittarius
+  citation:
+    - kynes-correspondences

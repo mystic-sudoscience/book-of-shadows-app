@@ -1,0 +1,41 @@
+falcon:
+  type: bird
+  properties:
+    - beauty
+    - clarity
+    - elemental power
+    - guidance
+    - guidance of souls
+    - healing
+    - learning
+    - loyalty
+    - magic
+    - messages/omens
+    - personal growth
+    - power
+    - quests
+    - strength
+  notes:
+    - guide the soul on its journey
+    - soul healing
+    - learning and teaching
+    - morality
+    - power of air
+    - quests (gyrfalcon)
+  correspondences:
+    deity:
+      - freya
+      - frigg
+      - horus
+      - khensu
+      - nephthys
+      - ra
+    element:
+      - air
+      - fire
+    planet:
+      - sun
+    zodiac:
+      - capricorn
+  citation:
+    - kynes-correspondences

@@ -1,0 +1,30 @@
+mace:
+  botanical name: Myristica fragrans
+  planet: mercury
+  element: air
+  properties:
+    - psychic ability
+    - mental power
+  toxicity:
+    notes:
+      - do not take internally above normal food amounts
+      - take essential oil internally only under professional supervision
+      - toxic in excess
+      - avoid if pregnant
+  medicinal:
+    parts used: aril
+    key constituents:
+      - volatile oil similar to nutmeg but higher in myristicin
+    herbal actions:
+      western:
+        - stimulant
+        - carminative
+    uses:
+      - gas
+      - bloating
+      - digestive problems
+    preparations:
+      - powder
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine

@@ -1,0 +1,30 @@
+kelp:
+  botanical name: Laminariales spp.
+  planet: jupiter
+  element: water
+  properties:
+    - travel
+    - protection
+  toxicity:
+    notes:
+      - avoid if pregnant
+      - avoid if nursing
+      - take on professional advice with thyroid illness or if taking insulin
+  medicinal:
+    parts used: whole plant
+    key constituents:
+      - polyphenols
+      - polysaccharides
+      - minerals
+      - iodine
+    herbal actions:
+      western:
+        - immunomodulant
+    uses:
+      - goiter
+      - underactive thyroid
+      - weight loss
+      - rheumatism
+  citation:
+    - cunningham-herbs
+    - chevallier-herbal-medicine
