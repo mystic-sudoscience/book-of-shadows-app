@@ -1,6 +1,6 @@
 /* ----------------------------------------  PAGE  --------------------------------- */
 main {
-  padding: 24px;
+  padding: 16px;
   text-align: left;
 }
 
@@ -590,8 +590,8 @@ button.tag:focus-visible {
   position: sticky;
   top: 0;
   z-index: 10;
-  margin: 0 -24px 32px;
-  padding: 0 24px;
+  margin: 0 -16px 32px;
+  padding: 0 16px;
   background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
@@ -784,4 +784,87 @@ button.tag:focus-visible {
   margin-top: 24px;
   font-size: 13px;
   text-transform: capitalize;
+}
+
+/* ----------------------------------------  SEARCH  --------------------------------- */
+.search {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto 32px;
+}
+
+.search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 15px;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.search input:focus {
+  outline: none;
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.search-results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 15;
+  max-height: 60vh;
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.search-result {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.search-result:hover,
+.search-result:focus-visible {
+  background: var(--accent-bg);
+  outline: none;
+}
+
+.search-result-name {
+  text-transform: capitalize;
+}
+
+.search-result-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.search-empty {
+  padding: 8px 10px;
+  font-size: 14px;
+  color: var(--text);
 }

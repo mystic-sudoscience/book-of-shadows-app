@@ -4,6 +4,7 @@ import { SidePanel } from './components/base'
 import { IntentionCard } from './components/intention'
 import { ItemCard } from './components/item'
 import { NavBar, type PageId } from './components/nav'
+import { SearchBar } from './components/search'
 import { MedicinalProperties } from './components/plant'
 import type { Item, Variety } from './types/items'
 import type { Plant } from './types/plants'
@@ -73,6 +74,7 @@ function App() {
     <main>
       <h1>Book of Shadows</h1>
       <NavBar current={page} onChange={setPage} />
+      <SearchBar onOpen={(item) => open({ show: 'item', item })} onOpenIntention={openIntention} />
 
       {page === 'catalog' && <CatalogPage {...cardProps} />}
       {page === 'moon' && <MoonPage />}

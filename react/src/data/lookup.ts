@@ -127,3 +127,24 @@ export function themesFor(intention: string): string[] {
         .map(([theme]) => theme)
         .sort()
 }
+
+
+// ----------------------------------------  SEARCH  ---------------------------------
+export function search(query: string): { items: Item[]; intentions: string[] } {
+    const cursor = query.trim().toLowerCase()
+    if (!cursor) return { items: [], intentions: [] }
+
+    const startsWith = (name: string) => (name.toLowerCase().startsWith(cursor) ? 1 : 0)
+
+    const items = catalog
+        .filter((item) => item.name.toLowerCase().includes(cursor))
+        .sort((a, b) => startsWith(b.name) - startsWith(a.name) || byName(a, b))
+        .slice(0, 20)
+
+    const intentions = allIntentions
+        .filter((name) => name.includes(cursor))
+        .sort((a, b) => startsWith(b) - startsWith(a) || a.localeCompare(b))
+        .slice(0, 10)
+
+    return { intentions, items }
+}
