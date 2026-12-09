@@ -1,21 +1,20 @@
 import { useState } from 'react'
-import { catalog } from './data/loadCatalog'
 import { expandIntention, linkName, resolveLink } from './data/lookup'
 import { SidePanel } from './components/base'
 import { IntentionCard } from './components/intention'
 import { ItemCard } from './components/item'
+import { NavBar, type PageId } from './components/nav'
 import { MedicinalProperties } from './components/plant'
 import type { Item, Variety } from './types/items'
 import type { Plant } from './types/plants'
+import { CatalogPage } from './displays/catalog'
+import { MonthsPage } from './displays/months'
+import { MoonPage } from './displays/moon'
+import { TimesPage } from './displays/times'
+import { ZodiacPage } from './displays/zodiac'
 import './App.css'
 
-// ----------------------------------------  SAMPLE ITEMS  ---------------------------------
-const SAMPLE_SIZE = 10
-
-const plants = catalog.filter((item) => item.kind === 'plant').slice(0, SAMPLE_SIZE)
-const crystals = catalog.filter((item) => item.kind === 'crystal').slice(0, SAMPLE_SIZE)
-const deities = catalog.filter((item) => item.kind === 'deity').slice(0, SAMPLE_SIZE)
-
+// ----------------------------------------  LINK NAMES  ---------------------------------
 function resolveItemName(id: string) {
   return linkName(id) ?? id.split(':')[1]?.replace(/_/g, ' ')
 }
@@ -45,6 +44,7 @@ function varietyFor(item: Item, intention: string) {
 
 // ----------------------------------------  PAGE  ---------------------------------
 function App() {
+  const [page, setPage] = useState<PageId>('catalog')
   const [panels, setPanels] = useState<Panel[]>([])
   const [coreOnly, setCoreOnly] = useState(true)
   const panel = panels.at(-1)
@@ -72,33 +72,13 @@ function App() {
   return (
     <main>
       <h1>Book of Shadows</h1>
+      <NavBar current={page} onChange={setPage} />
 
-      <section>
-        <h2>Plants</h2>
-        <div className="card-grid">
-          {plants.map((item) => (
-            <ItemCard key={item.id} item={item} {...cardProps} />
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <h2>Crystals</h2>
-        <div className="card-grid">
-          {crystals.map((item) => (
-            <ItemCard key={item.id} item={item} {...cardProps} />
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <h2>Deities</h2>
-        <div className="card-grid">
-          {deities.map((item) => (
-            <ItemCard key={item.id} item={item} {...cardProps} />
-          ))}
-        </div>
-      </section>
+      {page === 'catalog' && <CatalogPage {...cardProps} />}
+      {page === 'moon' && <MoonPage />}
+      {page === 'times' && <TimesPage />}
+      {page === 'zodiac' && <ZodiacPage />}
+      {page === 'months' && <MonthsPage />}
 
       {panel && (
         <SidePanel label={panelLabel(panel)} onClose={close} onBack={panels.length > 1 ? back : undefined}>

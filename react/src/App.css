@@ -584,3 +584,154 @@ button.tag:focus-visible {
   font-size: 13px;
   color: var(--text);
 }
+
+/* ----------------------------------------  NAV BAR  --------------------------------- */
+.nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin: 0 -24px 32px;
+  padding: 0 24px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+}
+
+.nav-bar button {
+  font: inherit;
+  font-size: 14px;
+  padding: 12px 14px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-bar button:hover,
+.nav-bar button:focus-visible {
+  color: var(--text-h);
+}
+
+.nav-bar button[aria-current='page'] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.nav-bar .nav-sub {
+  border-top: 1px solid var(--border);
+}
+
+.nav-sub button {
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+/* ----------------------------------------  GLYPH PAGES  --------------------------------- */
+.glyph-page {
+  text-align: center;
+}
+
+/* ----------------------------------------  GLYPH GRID  --------------------------------- */
+.glyph-grid {
+  --art-rows: 7;
+  --art-size: 11px;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 16px;
+}
+
+.glyph-grid > li {
+  display: flex;
+  justify-content: center;
+}
+
+.glyph-row {
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  max-width: 880px;
+}
+
+.glyph-moon {
+  --art-rows: 9;
+  --art-size: 9px;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.glyph-moon > li:nth-child(9) {
+  grid-column: 2 / 5;
+}
+
+.glyph-moon > li:nth-child(10) {
+  grid-column: 6 / 9;
+}
+
+.glyph-zodiac,
+.glyph-months {
+  --art-rows: 7;
+  --art-size: 15px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 720px;
+}
+
+/* ----------------------------------------  GLYPH TILE  --------------------------------- */
+.glyph-tile.is-empty {
+  border-style: dashed;
+  opacity: 0.5;
+}
+
+.glyph-tile {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.glyph-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--art-size);
+  height: calc(var(--art-rows) * 1.15em);
+}
+
+.glyph-art {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: inherit;
+  line-height: 1.15;
+  text-align: left;
+  color: var(--text-h);
+}
+
+.glyph-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: var(--text-h);
+}
+
+.glyph-intentions {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}

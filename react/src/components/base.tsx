@@ -1,7 +1,7 @@
 import { useEffect, useId, type ReactNode } from 'react'
 import type { Item, Variety } from '../types/items'
 import { bibliography } from '../data/loadCatalog'
-import { CORRESPONDENCE_ORDER } from './order'
+import { CORRESPONDENCE_ORDER } from './constants'
 
 // ----------------------------------------  TYPES  ---------------------------------
 type BaseCardProps = {

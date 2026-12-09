@@ -2,7 +2,7 @@ import type { Item } from '../types/items'
 import { intentionGroups } from '../data/loadCatalog'
 import { broaderIntentions, byId, expandIntention, itemsFor, relatedIntentions } from '../data/lookup'
 import { InlineList, TagList } from './base'
-import { CORRESPONDENCE_ORDER } from './order'
+import { CORRESPONDENCE_ORDER } from './constants'
 
 // ----------------------------------------  INTENTION CARD  ---------------------------------
 type IntentionCardProps = {
