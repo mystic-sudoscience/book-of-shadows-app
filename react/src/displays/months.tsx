@@ -1,7 +1,7 @@
-import { MONTH_ORDER } from '../components/constants'
+import { MONTH_ORDER, SEASON_CALENDAR_ORDER } from '../components/constants'
 import { byKind } from '../data/lookup'
 import type { Holiday } from '../types/kinds'
-import { MONTH_ASCII } from './ascii'
+import { MONTH_ASCII, SEASON_ASCII } from './ascii'
 import { GlyphGrid } from './glyph-grid'
 
 // ----------------------------------------  HOLIDAY DATES  ---------------------------------
@@ -13,7 +13,7 @@ type DatedHoliday = { holiday: Holiday; month: string; day?: number }
 const holidays = (byKind.get('holiday') ?? []) as Holiday[]
 
 const dated: DatedHoliday[] = holidays.flatMap((holiday) => {
-	const match = holiday.date?.toLowerCase().match(MONTH_PATTERN)
+	const match = [holiday.date ?? []].flat().join(' ').toLowerCase().match(MONTH_PATTERN)
 	if (!match) return []
 	return [{ holiday, month: match[1], day: match[2] ? Number(match[2]) : undefined }]
 })
@@ -50,8 +50,8 @@ export function MonthsPage() {
 		<section className="glyph-page">
 			<h2>Months</h2>
 			<GlyphGrid
-				ids={MONTH_ORDER}
-				art={MONTH_ASCII}
+				ids={SEASON_CALENDAR_ORDER}
+				art={{ ...SEASON_ASCII, ...MONTH_ASCII }}
 				extra={(id) => <HolidayList monthId={id} />}
 				className="glyph-months"
 			/>

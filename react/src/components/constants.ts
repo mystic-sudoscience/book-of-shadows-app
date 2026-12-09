@@ -29,3 +29,10 @@ export const MONTH_ORDER = [
 	'moon:july', 'moon:august', 'moon:september',
 	'moon:october', 'moon:november', 'moon:december',
 ]
+
+export const SEASON_CALENDAR_ORDER = [
+	'season:winter', 'moon:december', 'moon:january', 'moon:february',
+	'season:spring', 'moon:march', 'moon:april', 'moon:may',
+	'season:summer', 'moon:june', 'moon:july', 'moon:august',
+	'season:autumn', 'moon:september', 'moon:october', 'moon:november',
+]

@@ -686,6 +686,17 @@ button.tag:focus-visible {
   max-width: 720px;
 }
 
+.glyph-months {
+  --art-size: 13px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: none;
+}
+
+.glyph-months > li:nth-child(4n + 1) .glyph-tile {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+}
+
 /* ----------------------------------------  GLYPH TILE  --------------------------------- */
 .glyph-tile.is-empty {
   border-style: dashed;

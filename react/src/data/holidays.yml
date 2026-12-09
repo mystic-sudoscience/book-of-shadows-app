@@ -182,16 +182,6 @@ ganesh chaturthi:
       - ganesh
   citation:
     - kynes-correspondences
-hunting of the wren:
-  properties:
-    - cunning
-    - death
-    - divination
-    - fertility
-    - prophecy
-    - rebirth/renewal
-  citation:
-    - kynes-correspondences
 imbolc:
   date: february 1 or 2
   also known as:
@@ -849,23 +839,6 @@ twelfth night:
       - elder
   citation:
     - kynes-correspondences
-vasant panchami:
-  date: 5th day of magha (january/february)
-  notes:
-    - start of spring
-  properties:
-    - changes
-    - sweetness of life
-  correspondences:
-    color:
-      - yellow
-    deity:
-      - sarasvati
-    plant:
-      - rice
-      - saffron
-  citation:
-    - kynes-correspondences
 walpurgis:
   date: april 30
   also known as:
@@ -913,6 +886,8 @@ walpurgis:
 winter solstice:
   also known as:
     - yule
+  date: 
+    - december 21 or 22
   properties:
     - darkness
     - divination

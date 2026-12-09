@@ -232,3 +232,39 @@ export const MONTH_ASCII: Record<string, string> = {
 	'moon:november': calendarPage('NOV', [' /\\ ', '(  )', ' \\/|']),
 	'moon:december': calendarPage('DEC', ['  *  ', ' /_\\ ', '/___\\']),
 }
+
+// ----------------------------------------  SEASONS  ---------------------------------
+export const SEASON_ASCII: Record<string, string> = {
+	'season:winter': String.raw`
+  *    \ | /   *
+     *  \|/  .
+  .   \  |  /  *
+    *  \ | /
+  *     \|/   .
+ ~~~~~~~~|~~~~~~
+`,
+	'season:spring': String.raw`
+   _         _
+  (@)  ,   (@)
+   |  (@)   |
+  \|/  |   \|/
+   | \ | /  |
+ ~~|~~\|/~~~|~~~
+`,
+	'season:summer': String.raw`
+     \  |  /
+   '. .---. .'
+  -- (     ) --
+   .' '---' '.
+     /  |  \
+ ~~~~~~~~~~~~~~~
+`,
+	'season:autumn': String.raw`
+   ,    .    ,
+ .   ,    ,
+    \  |  /   .
+  ,  \ | /  ,
+      \|/
+ ~~,~~~|~~~,~~~~
+`,
+}
