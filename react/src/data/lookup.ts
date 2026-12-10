@@ -4,11 +4,15 @@ import { catalog, intentionGroups, intentionRelations } from "./loadCatalog"
 import { intentionName } from "../types/intention"
 
 // ----------------------------------------  ITEM PARTS  ---------------------------------
-function itemIntentions(item: Item): IntentionId[] {
+export function itemIntentions(item: Item): IntentionId[] {
     return unique([...item.intentions, ...(item.varieties ?? []).flatMap((variety) => variety.intentions)])
 }
 
-function itemLinks(item: Item): string[] {
+export function itemCoreIntentions(item: Item): IntentionId[] {
+    return unique([...item.core_intentions, ...(item.varieties ?? []).flatMap((variety) => variety.core_intentions)])
+}
+
+export function itemLinks(item: Item): string[] {
     const entries = [item, ...(item.varieties ?? [])]
     return unique(entries.flatMap((entry) => Object.values(entry.correspondences).flat()))
 }
@@ -107,6 +111,11 @@ export function expandIntention(intention: IntentionId): IntentionId[] {
 export function itemsFor(intention: IntentionId): Item[] {
     const items = expandIntention(intention).flatMap((name) => byIntention.get(name) ?? [])
     return unique(items).sort(byName)
+}
+
+export function coreItemsFor(intention: IntentionId): Item[] {
+    const names = new Set(expandIntention(intention))
+    return itemsFor(intention).filter((item) => itemCoreIntentions(item).some((name) => names.has(name)))
 }
 
 export function broaderIntentions(intention: IntentionId): IntentionId[] {

@@ -7,9 +7,10 @@ import { NavBar, type PageId } from './components/nav'
 import { SearchBar } from './components/search'
 import { MedicinalProperties } from './components/plant'
 import type { Item, Variety } from './types/items'
-import { intentionName, type IntentionId } from './types/intention'
+import { intentionName, isIntentionId, type IntentionId } from './types/intention'
 import type { Plant } from './types/plants'
 import { CatalogPage } from './displays/catalog'
+import { ExplorePage } from './displays/explore'
 import { MonthsPage } from './displays/months'
 import { MoonPage } from './displays/moon'
 import { TimesPage } from './displays/times'
@@ -49,6 +50,8 @@ function App() {
   const [page, setPage] = useState<PageId>('catalog')
   const [panels, setPanels] = useState<Panel[]>([])
   const [coreOnly, setCoreOnly] = useState(true)
+  const [webCenter, setWebCenter] = useState('intention:protection')
+  const [hiddenKinds, setHiddenKinds] = useState<Set<string>>(new Set())
   const panel = panels.at(-1)
 
   const open = (next: Panel) => setPanels((stack) => [...stack, next])
@@ -62,6 +65,15 @@ function App() {
     const target = resolveLink(id)
     if (target) open({ show: 'item', item: target.item, variety: target.variety })
   }
+  const openNode = (id: string) => (isIntentionId(id) ? openIntention(id) : openLink(id))
+  const exploring = page === 'explore'
+  const toggleKind = (kind: string) =>
+    setHiddenKinds((hidden) => {
+      const next = new Set(hidden)
+      if (next.has(kind)) next.delete(kind)
+      else next.add(kind)
+      return next
+    })
 
   const cardProps = {
     resolveItemName,
@@ -75,9 +87,24 @@ function App() {
     <main>
       <h1>Book of Shadows</h1>
       <NavBar current={page} onChange={setPage} />
-      <SearchBar onOpen={(item) => open({ show: 'item', item })} onOpenIntention={openIntention} />
+      <SearchBar
+        onOpen={(item) => (exploring ? setWebCenter(item.id) : open({ show: 'item', item }))}
+        onOpenIntention={(intention) => (exploring ? setWebCenter(intention) : openIntention(intention))}
+      />
 
       {page === 'catalog' && <CatalogPage {...cardProps} />}
+      {exploring && (
+        <ExplorePage
+          key={webCenter}
+          centerId={webCenter}
+          coreOnly={coreOnly}
+          onToggleCore={setCoreOnly}
+          hiddenKinds={hiddenKinds}
+          onToggleKind={toggleKind}
+          onRecenter={setWebCenter}
+          onOpen={openNode}
+        />
+      )}
       {page === 'moon' && <MoonPage />}
       {page === 'times' && <TimesPage />}
       {page === 'zodiac' && <ZodiacPage />}

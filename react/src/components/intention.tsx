@@ -1,7 +1,7 @@
 import type { Item } from '../types/items'
 import { intentionName, type IntentionId } from '../types/intention'
 import { intentionGroups } from '../data/loadCatalog'
-import { broaderIntentions, byId, expandIntention, itemsFor, relatedIntentions } from '../data/lookup'
+import { broaderIntentions, byId, coreItemsFor, itemsFor, relatedIntentions } from '../data/lookup'
 import { InlineList, TagList } from './base'
 import { CORRESPONDENCE_ORDER } from './constants'
 
@@ -16,8 +16,7 @@ type IntentionCardProps = {
 
 export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly, onToggleCore }: IntentionCardProps) {
 	const allItems = itemsFor(intention)
-	const names = new Set(expandIntention(intention))
-	const coreItems = allItems.filter((item) => isCoreFor(item, names))
+	const coreItems = coreItemsFor(intention)
 	const items = coreOnly ? coreItems : allItems
 	const members = [...(intentionGroups[intention] ?? [])].sort()
 
@@ -87,12 +86,6 @@ export function IntentionCard({ intention, onOpenItem, onOpenIntention, coreOnly
 			</section>
 		</article>
 	)
-}
-
-// ----------------------------------------  CORE FILTER  ---------------------------------
-function isCoreFor(item: Item, names: Set<IntentionId>) {
-	const core = [...item.core_intentions, ...(item.varieties ?? []).flatMap((variety) => variety.core_intentions)]
-	return core.some((name) => names.has(name))
 }
 
 // ----------------------------------------  GROUPING  ---------------------------------

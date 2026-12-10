@@ -11,3 +11,7 @@ export function intentionId(name: string): IntentionId {
 export function intentionName(id: IntentionId): string {
     return id.slice('intention:'.length)
 }
+
+export function isIntentionId(id: string | IntentionId): id is IntentionId {
+    return id.startsWith('intention:')
+}

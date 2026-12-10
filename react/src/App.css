@@ -868,3 +868,132 @@ button.tag:focus-visible {
   font-size: 14px;
   color: var(--text);
 }
+
+/* ----------------------------------------  EXPLORE WEB  --------------------------------- */
+.explore-page {
+  padding: 16px 24px 32px;
+  text-align: left;
+}
+
+.explore-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.explore-header h2 {
+  margin: 0;
+}
+
+.explore-hint {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+}
+
+.web-canvas {
+  display: block;
+  width: 100%;
+  height: 72vh;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--code-bg);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.web-canvas:active {
+  cursor: grabbing;
+}
+
+.web-edge {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.web-edge.is-hovered {
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.web-node {
+  cursor: pointer;
+  fill: #8a94a6;
+}
+
+.web-node circle {
+  stroke: var(--bg);
+  stroke-width: 1.5;
+}
+
+.web-node:hover circle,
+.web-node:focus-visible circle {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.web-node:focus-visible {
+  outline: none;
+}
+
+.web-node text {
+  fill: var(--text-h);
+  font-size: 11px;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--code-bg);
+  stroke-width: 3px;
+  pointer-events: none;
+}
+
+.web-node.is-center text {
+  fill: #fff;
+  stroke: none;
+  font-size: 14px;
+  font-weight: 600;
+  dominant-baseline: middle;
+}
+
+.web-node.kind-intention { fill: var(--accent); }
+.web-node.kind-plant { fill: #4f9d69; }
+.web-node.kind-crystal { fill: #3aa6b9; }
+.web-node.kind-deity { fill: #d4a72c; }
+.web-node.kind-imagery { fill: #b07a4f; }
+.web-node.kind-color { fill: #e06c9f; }
+.web-node.kind-planet,
+.web-node.kind-zodiac,
+.web-node.kind-moon { fill: #6c7fd8; }
+
+.kind-filter {
+  margin-bottom: 12px;
+}
+
+.kind-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kind-chip[aria-pressed='false'] {
+  background: transparent;
+  border-color: var(--border);
+  opacity: 0.55;
+}
+
+.kind-swatch {
+  width: 10px;
+  height: 10px;
+  cursor: inherit;
+}
+
+.kind-swatch circle {
+  stroke: none;
+}
+
+.explore-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
