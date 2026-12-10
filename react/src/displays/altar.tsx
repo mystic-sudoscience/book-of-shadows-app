@@ -1,4 +1,4 @@
-import { altar, unmatchedAltar } from '../dataFunctions/loadAltar'
+import { useMemo } from 'react'
 import { resolveLink, type LinkTarget } from '../dataFunctions/lookup'
 import { CORRESPONDENCE_ORDER } from '../components/constants'
 import type { AltarEntry } from '../types/altar'
@@ -19,20 +19,42 @@ function ownedLabel({ target }: Owned) {
 	return target.variety ? `${target.item.name} ${target.variety.name}` : target.item.name
 }
 
-const owned: Owned[] = altar.flatMap((entry) => {
-	const target = resolveLink(entry.id)
-	return target ? [{ entry, target }] : []
-})
-
-const sections = CORRESPONDENCE_ORDER.flatMap((kind) => {
-	const items = owned.filter(({ target }) => target.item.kind === kind).sort((a, b) => ownedLabel(a).localeCompare(ownedLabel(b)))
-	return items.length > 0 ? [{ kind, title: SECTION_TITLES[kind] ?? kind, items }] : []
-})
+function buildSections(altar: AltarEntry[]) {
+	const owned: Owned[] = altar.flatMap((entry) => {
+		const target = resolveLink(entry.id)
+		return target ? [{ entry, target }] : []
+	})
+	return CORRESPONDENCE_ORDER.flatMap((kind) => {
+		const items = owned.filter(({ target }) => target.item.kind === kind).sort((a, b) => ownedLabel(a).localeCompare(ownedLabel(b)))
+		return items.length > 0 ? [{ kind, title: SECTION_TITLES[kind] ?? kind, items }] : []
+	})
+}
 
 // ----------------------------------------  ALTAR PAGE  ---------------------------------
-export function AltarPage({ onOpen }: { onOpen: (target: LinkTarget) => void }) {
+type AltarPageProps = {
+	altar: AltarEntry[]
+	onOpen: (target: LinkTarget) => void
+	onDownload: () => void
+	onReload: () => void
+}
+
+export function AltarPage({ altar, onOpen, onDownload, onReload }: AltarPageProps) {
+	const sections = useMemo(() => buildSections(altar), [altar])
+	const unmatched = useMemo(() => altar.filter((entry) => !resolveLink(entry.id)), [altar])
+
 	return (
 		<>
+			<div className="altar-actions">
+				<button type="button" className="item-button" onClick={onDownload}>
+					Download altar.csv
+				</button>
+				<button type="button" className="item-button" onClick={onReload}>
+					Reload from altar.csv
+				</button>
+			</div>
+
+			{sections.length === 0 && <p className="empty-note">Nothing on your altar yet. Open any plant or crystal and add it.</p>}
+
 			{sections.map((section) => (
 				<section key={section.kind}>
 					<h2>{`${section.title} (${section.items.length})`}</h2>
@@ -46,10 +68,10 @@ export function AltarPage({ onOpen }: { onOpen: (target: LinkTarget) => void }) 
 				</section>
 			))}
 
-			{unmatchedAltar.length > 0 && (
+			{unmatched.length > 0 && (
 				<section>
 					<h2>Not found in the catalog</h2>
-					<p className="empty-note">{unmatchedAltar.map((entry) => entry.id).join(', ')}</p>
+					<p className="empty-note">{unmatched.map((entry) => entry.id).join(', ')}</p>
 				</section>
 			)}
 		</>

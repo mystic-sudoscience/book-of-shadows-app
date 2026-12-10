@@ -1,5 +1,5 @@
 import { useEffect, useId, type ReactNode } from 'react'
-import type { Item, Variety } from '../types/items'
+import { isOwnableItem, type Item, type Variety } from '../types/items'
 import { intentionName, type IntentionId } from '../types/intention'
 import { bibliography } from '../dataFunctions/loadCatalog'
 import { CORRESPONDENCE_ORDER } from './constants'
@@ -12,6 +12,8 @@ type BaseCardProps = {
 	onOpenIntention?: (intention: IntentionId) => void
 	onOpenCorrespondences?: (kind: string, ids: string[]) => void
 	onOpenVariety?: (item: Item, variety: Variety) => void
+	isOwned?: (item: Item, variety?: Variety) => boolean
+	onToggleOwned?: (item: Item, variety?: Variety) => void
 	focusVariety?: Variety
 	details?: ReactNode
 	children?: ReactNode
@@ -23,7 +25,20 @@ type ItemButtonProps = {
 }
 
 // ----------------------------------------  BASE CARD  ---------------------------------
-export function BaseCard({ item, resolveItemName, onOpenLink, onOpenIntention, onOpenVariety, focusVariety, details, children }: BaseCardProps) {
+export function BaseCard({
+	item,
+	resolveItemName,
+	onOpenLink,
+	onOpenIntention,
+	onOpenVariety,
+	isOwned,
+	onToggleOwned,
+	focusVariety,
+	details,
+	children,
+}: BaseCardProps) {
+	const canOwn = isOwnableItem(item) && isOwned && onToggleOwned
+
 	return (
 		<article className="item-card">
 			<header>
@@ -32,6 +47,7 @@ export function BaseCard({ item, resolveItemName, onOpenLink, onOpenIntention, o
 				{item.also_known_as && item.also_known_as.length > 0 && (
 					<p className="also-known-as">{`also known as ${item.also_known_as.join(', ')}`}</p>
 				)}
+				{canOwn && <OwnedToggle owned={isOwned(item)} onToggle={() => onToggleOwned(item)} />}
 			</header>
 
 			{item.description && <p className="item-description">{item.description}</p>}
@@ -45,6 +61,8 @@ export function BaseCard({ item, resolveItemName, onOpenLink, onOpenIntention, o
 					resolveItemName={resolveItemName}
 					onOpenLink={onOpenLink}
 					onOpenIntention={onOpenIntention}
+					owned={canOwn ? isOwned(item, focusVariety) : undefined}
+					onToggleOwned={canOwn ? () => onToggleOwned(item, focusVariety) : undefined}
 				/>
 			)}
 
@@ -255,13 +273,16 @@ function varietyLabel(item: Item) {
 type VarietySectionProps = Pick<BaseCardProps, 'resolveItemName' | 'onOpenLink' | 'onOpenIntention'> & {
 	item: Item
 	variety: Variety
+	owned?: boolean
+	onToggleOwned?: () => void
 }
 
-function VarietySection({ item, variety, resolveItemName, onOpenLink, onOpenIntention }: VarietySectionProps) {
+function VarietySection({ item, variety, resolveItemName, onOpenLink, onOpenIntention, owned, onToggleOwned }: VarietySectionProps) {
 	return (
 		<section className="variety-focus">
 			<p className="item-kind">{VARIETY_SINGULAR[item.kind] ?? 'variety'}</p>
 			<h3>{variety.name}</h3>
+			{owned !== undefined && onToggleOwned && <OwnedToggle owned={owned} onToggle={onToggleOwned} />}
 			<IntentionsSection entry={variety} onOpenIntention={onOpenIntention} />
 			<CorrespondencesSection entry={variety} resolveItemName={resolveItemName} onOpenLink={onOpenLink} />
 			{variety.notes && variety.notes.length > 0 && (
@@ -271,6 +292,15 @@ function VarietySection({ item, variety, resolveItemName, onOpenLink, onOpenInte
 				</section>
 			)}
 		</section>
+	)
+}
+
+// ----------------------------------------  OWNED TOGGLE  ---------------------------------
+function OwnedToggle({ owned, onToggle }: { owned: boolean; onToggle: () => void }) {
+	return (
+		<button type="button" className="owned-toggle" aria-pressed={owned} onClick={onToggle}>
+			{owned ? '✓ On my altar' : '+ Add to altar'}
+		</button>
 	)
 }
 

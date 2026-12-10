@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { expandIntention, linkName, resolveLink } from './dataFunctions/lookup'
 import { SidePanel } from './components/base'
 import { IntentionCard } from './components/intention'
@@ -10,6 +10,8 @@ import type { Item, Variety } from './types/items'
 import { intentionName, isIntentionId, type IntentionId } from './types/intention'
 import type { Plant } from './types/plants'
 import { AltarPage } from './displays/altar'
+import { altar as csvAltar } from './dataFunctions/loadAltar'
+import { addToAltar, downloadAltarCsv, isOnAltar, loadSavedAltar, newAltarEntry, removeFromAltar, saveAltar } from './dataFunctions/altarStore'
 import { ExplorePage, MAX_CENTERS } from './displays/explore'
 import { MonthsPage } from './displays/months'
 import { MoonPage } from './displays/moon'
@@ -52,6 +54,10 @@ function App() {
   const [coreOnly, setCoreOnly] = useState(true)
   const [webCenters, setWebCenters] = useState<string[]>(['intention:protection'])
   const [hiddenKinds, setHiddenKinds] = useState<Set<string>>(new Set())
+  const [altar, setAltar] = useState(loadSavedAltar)
+  const ownedIds = useMemo(() => new Set(altar.map((entry) => entry.id)), [altar])
+
+  useEffect(() => saveAltar(altar), [altar])
   const panel = panels.at(-1)
 
   const open = (next: Panel) => setPanels((stack) => [...stack, next])
@@ -79,7 +85,15 @@ function App() {
       return next
     })
 
+  const isOwned = (item: Item, variety?: Variety) => ownedIds.has(newAltarEntry(item, [], '', variety).id)
+  const toggleOwned = (item: Item, variety?: Variety) => {
+    const entry = newAltarEntry(item, [], '', variety)
+    setAltar((current) => (isOnAltar(current, entry.id) ? removeFromAltar(current, entry.id) : addToAltar(current, entry)))
+  }
+
   const cardProps = {
+    isOwned,
+    onToggleOwned: toggleOwned,
     resolveItemName,
     onOpenMedicinal: openMedicinal,
     onOpenVariety: openVariety,
@@ -96,7 +110,14 @@ function App() {
         onOpenIntention={(intention) => (exploring ? addCenter(intention) : openIntention(intention))}
       />
 
-      {page === 'altar' && <AltarPage onOpen={(target) => open({ show: 'item', item: target.item, variety: target.variety })} />}
+      {page === 'altar' && (
+        <AltarPage
+          altar={altar}
+          onOpen={(target) => open({ show: 'item', item: target.item, variety: target.variety })}
+          onDownload={() => downloadAltarCsv(altar)}
+          onReload={() => setAltar(csvAltar)}
+        />
+      )}
       {exploring && (
         <ExplorePage
           key={webCenters.join('|')}
