@@ -1,5 +1,5 @@
 import { MONTH_ORDER, SEASON_CALENDAR_ORDER } from '../components/constants'
-import { byKind } from '../data/lookup'
+import { byKind } from '../dataFunctions/lookup'
 import type { Holiday } from '../types/kinds'
 import { MONTH_ASCII, SEASON_ASCII } from './ascii'
 import { GlyphGrid } from './glyph-grid'

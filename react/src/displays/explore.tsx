@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
-import { buildWeb, type Web, type WebNode } from '../data/web'
-import { linkName } from '../data/lookup'
+import { buildWeb, type Web, type WebNode } from '../dataFunctions/web'
+import { linkName } from '../dataFunctions/lookup'
 import { intentionName, isIntentionId } from '../types/intention'
 import { CORRESPONDENCE_ORDER } from '../components/constants'
 

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { search } from '../data/lookup'
+import { search } from '../dataFunctions/lookup'
 import type { Item } from '../types/items'
 import { intentionName, type IntentionId } from '../types/intention'
 

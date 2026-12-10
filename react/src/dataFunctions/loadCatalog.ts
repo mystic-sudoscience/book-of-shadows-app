@@ -4,12 +4,12 @@ import type { Chakra, Deity, Holiday, NumberItem, Tarot, Weekday } from "../type
 import type { ActionGuide, Constituent, EnergeticsGuide, Plant } from "../types/plants"
 import type { IntentionGroups, IntentionRelations } from "../types/intention"
 import type { Source } from "../types/sources"
-import bibliographyYaml from "./bibliography.yml?raw"
-import compoundsYaml from "./compounds.yml?raw"
-import herbalActionsYaml from "./herbalism-actions.yml?raw"
-import herbalEnergeticsYaml from "./herbalism-energetics.yml?raw"
-import intentionGroupsYaml from "./intention_groups.yml?raw"
-import intentionRelationsYaml from "./intention_relations.yml?raw"
+import bibliographyYaml from "../data/bibliography.yml?raw"
+import compoundsYaml from "../data/compounds.yml?raw"
+import herbalActionsYaml from "../data/herbalism-actions.yml?raw"
+import herbalEnergeticsYaml from "../data/herbalism-energetics.yml?raw"
+import intentionGroupsYaml from "../data/intention_groups.yml?raw"
+import intentionRelationsYaml from "../data/intention_relations.yml?raw"
 import { intentionId } from '../types/intention'
 
 type YamlData = Record<string, any>
@@ -43,11 +43,11 @@ export const kindBySource: Record<string, Item['kind']> = {
 }
 
 // ----------------------------------------  LOAD Yaml Files  ---------------------------------
-const folderFiles = import.meta.glob('./*/*.yml', { query: '?raw', import: 'default', eager: true })
-const listFiles = import.meta.glob('./*.yml', { query: '?raw', import: 'default', eager: true })
+const folderFiles = import.meta.glob('../data/*/*.yml', { query: '?raw', import: 'default', eager: true })
+const listFiles = import.meta.glob('../data/*.yml', { query: '?raw', import: 'default', eager: true })
 
 function sourceName(path: string) {
-    return path.replace('./', '').split(/[/.]/)[0]
+    return path.replace('../data/', '').split(/[/.]/)[0]
 }
 
 function loadItems(files: Record<string, unknown>): Item[] {

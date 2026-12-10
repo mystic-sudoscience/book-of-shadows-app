@@ -1,7 +1,7 @@
 import type { Item } from '../types/items'
 import { intentionName, type IntentionId } from '../types/intention'
-import { intentionGroups } from '../data/loadCatalog'
-import { broaderIntentions, byId, coreItemsFor, itemsFor, relatedIntentions } from '../data/lookup'
+import { intentionGroups } from '../dataFunctions/loadCatalog'
+import { broaderIntentions, byId, coreItemsFor, itemsFor, relatedIntentions } from '../dataFunctions/lookup'
 import { InlineList, TagList } from './base'
 import { CORRESPONDENCE_ORDER } from './constants'
 

@@ -1,5 +1,5 @@
 import type { ComponentProps } from 'react'
-import { compounds, herbalActions, herbalEnergetics } from '../data/loadCatalog'
+import { compounds, herbalActions, herbalEnergetics } from '../dataFunctions/loadCatalog'
 import type { Constituent, Energetics, Plant } from '../types/plants'
 import { BaseCard, Collapsible, Facts, HoverTag, Notes, TagList } from './base'
 

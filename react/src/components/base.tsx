@@ -1,7 +1,7 @@
 import { useEffect, useId, type ReactNode } from 'react'
 import type { Item, Variety } from '../types/items'
 import { intentionName, type IntentionId } from '../types/intention'
-import { bibliography } from '../data/loadCatalog'
+import { bibliography } from '../dataFunctions/loadCatalog'
 import { CORRESPONDENCE_ORDER } from './constants'
 
 // ----------------------------------------  TYPES  ---------------------------------

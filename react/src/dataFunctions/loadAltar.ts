@@ -2,7 +2,7 @@ import { parse } from "csv-parse/browser/esm/sync"
 import type { AltarEntry, AltarRow } from "../types/altar"
 import { kindBySource } from "./loadCatalog"
 import { resolveLink } from "./lookup"
-import altarCsv from "./altar.csv?raw"
+import altarCsv from "../data/altar.csv?raw"
 
 // ----------------------------------------  ROWS  ---------------------------------
 const altarRows = parse(altarCsv, { columns: true }) as AltarRow[]

@@ -1,5 +1,5 @@
-import { altar, unmatchedAltar } from '../data/loadAltar'
-import { resolveLink, type LinkTarget } from '../data/lookup'
+import { altar, unmatchedAltar } from '../dataFunctions/loadAltar'
+import { resolveLink, type LinkTarget } from '../dataFunctions/lookup'
 import { CORRESPONDENCE_ORDER } from '../components/constants'
 import type { AltarEntry } from '../types/altar'
 import type { Item } from '../types/items'

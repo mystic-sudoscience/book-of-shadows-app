@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { byId } from '../data/lookup'
+import { byId } from '../dataFunctions/lookup'
 import type { Item } from '../types/items'
 import { intentionName } from '../types/intention'
 

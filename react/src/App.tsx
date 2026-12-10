@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { expandIntention, linkName, resolveLink } from './data/lookup'
+import { expandIntention, linkName, resolveLink } from './dataFunctions/lookup'
 import { SidePanel } from './components/base'
 import { IntentionCard } from './components/intention'
 import { ItemCard } from './components/item'
