@@ -6,7 +6,7 @@ const PLANNING_PAGES = [
 	{ id: 'months', label: 'Months' },
 ] as const
 
-export type PageId = 'catalog' | 'explore' | (typeof PLANNING_PAGES)[number]['id']
+export type PageId = 'altar' | 'explore' | (typeof PLANNING_PAGES)[number]['id']
 
 // ----------------------------------------  NAV BAR  ---------------------------------
 type NavBarProps = {
@@ -21,7 +21,7 @@ export function NavBar({ current, onChange }: NavBarProps) {
 		<nav className="nav-bar" aria-label="Pages">
 			<ul>
 				<li>
-					<NavButton label="Catalog" active={current === 'catalog'} onClick={() => onChange('catalog')} />
+					<NavButton label="Altar" active={current === 'altar'} onClick={() => onChange('altar')} />
 				</li>
 				<li>
 					<NavButton label="Explore" active={current === 'explore'} onClick={() => onChange('explore')} />

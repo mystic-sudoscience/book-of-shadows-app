@@ -9,8 +9,8 @@ import { MedicinalProperties } from './components/plant'
 import type { Item, Variety } from './types/items'
 import { intentionName, isIntentionId, type IntentionId } from './types/intention'
 import type { Plant } from './types/plants'
-import { CatalogPage } from './displays/catalog'
-import { ExplorePage } from './displays/explore'
+import { AltarPage } from './displays/altar'
+import { ExplorePage, MAX_CENTERS } from './displays/explore'
 import { MonthsPage } from './displays/months'
 import { MoonPage } from './displays/moon'
 import { TimesPage } from './displays/times'
@@ -47,10 +47,10 @@ function varietyFor(item: Item, intention: IntentionId) {
 
 // ----------------------------------------  PAGE  ---------------------------------
 function App() {
-  const [page, setPage] = useState<PageId>('catalog')
+  const [page, setPage] = useState<PageId>('altar')
   const [panels, setPanels] = useState<Panel[]>([])
   const [coreOnly, setCoreOnly] = useState(true)
-  const [webCenter, setWebCenter] = useState('intention:protection')
+  const [webCenters, setWebCenters] = useState<string[]>(['intention:protection'])
   const [hiddenKinds, setHiddenKinds] = useState<Set<string>>(new Set())
   const panel = panels.at(-1)
 
@@ -67,6 +67,10 @@ function App() {
   }
   const openNode = (id: string) => (isIntentionId(id) ? openIntention(id) : openLink(id))
   const exploring = page === 'explore'
+  const addCenter = (id: string) =>
+    setWebCenters((centers) => (centers.includes(id) || centers.length >= MAX_CENTERS ? centers : [...centers, id]))
+  const removeCenter = (id: string) =>
+    setWebCenters((centers) => (centers.length > 1 ? centers.filter((center) => center !== id) : centers))
   const toggleKind = (kind: string) =>
     setHiddenKinds((hidden) => {
       const next = new Set(hidden)
@@ -88,20 +92,22 @@ function App() {
       <h1>Book of Shadows</h1>
       <NavBar current={page} onChange={setPage} />
       <SearchBar
-        onOpen={(item) => (exploring ? setWebCenter(item.id) : open({ show: 'item', item }))}
-        onOpenIntention={(intention) => (exploring ? setWebCenter(intention) : openIntention(intention))}
+        onOpen={(item) => (exploring ? addCenter(item.id) : open({ show: 'item', item }))}
+        onOpenIntention={(intention) => (exploring ? addCenter(intention) : openIntention(intention))}
       />
 
-      {page === 'catalog' && <CatalogPage {...cardProps} />}
+      {page === 'altar' && <AltarPage onOpen={(target) => open({ show: 'item', item: target.item, variety: target.variety })} />}
       {exploring && (
         <ExplorePage
-          key={webCenter}
-          centerId={webCenter}
+          key={webCenters.join('|')}
+          centerIds={webCenters}
           coreOnly={coreOnly}
           onToggleCore={setCoreOnly}
           hiddenKinds={hiddenKinds}
           onToggleKind={toggleKind}
-          onRecenter={setWebCenter}
+          onRecenter={(id) => setWebCenters([id])}
+          onAddCenter={addCenter}
+          onRemoveCenter={removeCenter}
           onOpen={openNode}
         />
       )}

@@ -20,7 +20,7 @@ const correspondenceTypes = ['chakra', 'color', 'crystal', 'deity', 'direction',
  , 'weekday', 'zodiac'] as const
 
 // ----------------------------------------  SOURCES  ---------------------------------
-const kindBySource: Record<string, Item['kind']> = {
+export const kindBySource: Record<string, Item['kind']> = {
     plants: 'plant',
     animals: 'imagery',
     deities: 'deity',

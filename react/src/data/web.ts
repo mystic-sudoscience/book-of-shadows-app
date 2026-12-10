@@ -4,6 +4,7 @@ import { coreItemsFor, itemCoreIntentions, itemIntentions, itemLinks, itemsFor, 
 
 export type WebNode = {
     id: string | IntentionId
+    belongsTo: string[]
     x: number
     y: number
 }
@@ -15,7 +16,7 @@ export type WebEdge = {
 }
 
 export type Web = {
-    hubs: WebNode[]
+    hubs: string[]
     nodes: WebNode[]
     edges: WebEdge[]
 }
@@ -43,19 +44,25 @@ function getChildren(webNode: WebNode, coreOnly: boolean): string[] {
 export function buildWeb(webNodes: WebNode[], coreOnly = false): Web {
     const nodes: WebNode[] = [...webNodes]
     const edges: WebEdge[] = []
-    const seen = new Set<string>(webNodes.map((n) => n.id))
+    const seen = new Map<string, WebNode>()
+
+    for (const webNode of webNodes) seen.set(webNode.id, webNode)
 
     for (const webNode of webNodes) {
         const childIds = getChildren(webNode, coreOnly)
         for (const childId of childIds) {
             edges.push(buildEdge(webNode.id, childId))
-            if (!seen.has(childId)) {
-                seen.add(childId)
-                nodes.push({ id: childId, x: 0, y: 0 })
+            const alreadySeen = seen.get(childId)
+            if (!alreadySeen) {
+                const newNode: WebNode = { id: childId, belongsTo: [webNode.id], x: 0, y: 0 }
+                seen.set(childId, newNode)
+                nodes.push(newNode)
+            } else if (!alreadySeen.belongsTo.includes(webNode.id)) {
+                alreadySeen.belongsTo.push(webNode.id)
             }
         }
     }
-    return { hubs: webNodes, nodes: nodes, edges: edges }
+    return { hubs: webNodes.map((n) => n.id), nodes: nodes, edges: edges }
 }
 
 function buildEdge(source: string, target: string): WebEdge {

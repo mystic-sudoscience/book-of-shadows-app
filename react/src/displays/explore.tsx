@@ -1,26 +1,30 @@
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { buildWeb, type Web } from '../data/web'
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
+import { buildWeb, type Web, type WebNode } from '../data/web'
 import { linkName } from '../data/lookup'
 import { intentionName, isIntentionId } from '../types/intention'
 import { CORRESPONDENCE_ORDER } from '../components/constants'
 
 // ----------------------------------------  LAYOUT CONSTANTS  ---------------------------------
+export const MAX_CENTERS = 10
 const CENTER_RADIUS = 48
 const NODE_RADIUS = 8
+const SHARED_GROWTH = 3
 const CENTER_CLEARANCE = 110
 const NODE_SPACING = 26
 const RING_GAP = 24
 const SECTOR_GAP = 0.06
+const DISC_GAP = 16
 const VIEW_MARGIN = 80
 const LABEL_LIMIT = 60
 const MIN_VIEW = 150
-const MAX_VIEW = 8000
+const MAX_VIEW = 12000
 
 const KIND_ORDER: string[] = ['intention', ...CORRESPONDENCE_ORDER]
 
 type Point = { x: number; y: number }
 type View = { x: number; y: number; w: number; h: number }
 type Drag = { x: number; y: number; view: View; scale: number; moved: boolean }
+type Disc = Point & { key: string; ids: string[]; radius: number; fixed: boolean }
 
 // ----------------------------------------  NODE LOOKS  ---------------------------------
 function nodeKind(id: string) {
@@ -37,10 +41,19 @@ function kindRank(id: string) {
 	return rank === -1 ? KIND_ORDER.length : rank
 }
 
+function byKindThenName(a: string, b: string) {
+	return kindRank(a) - kindRank(b) || nodeLabel(a).localeCompare(nodeLabel(b))
+}
+
+function childrenOf(web: Web): WebNode[] {
+	const hubIds = new Set(web.hubs)
+	return web.nodes.filter((node) => !hubIds.has(node.id))
+}
+
 // ----------------------------------------  KIND FILTER  ---------------------------------
 function withoutKinds(web: Web, hidden: Set<string>): Web {
 	if (hidden.size === 0) return web
-	const hubIds = new Set(web.hubs.map((hub) => hub.id))
+	const hubIds = new Set(web.hubs)
 	const keep = (id: string) => hubIds.has(id) || !hidden.has(nodeKind(id))
 	return {
 		hubs: web.hubs,
@@ -50,34 +63,12 @@ function withoutKinds(web: Web, hidden: Set<string>): Web {
 }
 
 function kindCounts(web: Web): [string, number][] {
-	const hubIds = new Set(web.hubs.map((hub) => hub.id))
-	const children = web.nodes.map((node) => node.id).filter((id) => !hubIds.has(id))
-	return groupByKind(children).map((ids) => [nodeKind(ids[0]), ids.length])
-}
-
-// ----------------------------------------  LAYOUT  ---------------------------------
-function layoutSpokes(web: Web): Map<string, Point> {
-	const positions = new Map<string, Point>()
-	const center = web.hubs[0]
-	if (!center) return positions
-	positions.set(center.id, { x: 0, y: 0 })
-
-	const children = web.nodes.map((node) => node.id).filter((id) => id !== center.id)
-	const groups = groupByKind(children)
-	const usable = Math.PI * 2 - SECTOR_GAP * groups.length
-	let angle = -Math.PI / 2
-	for (const ids of groups) {
-		const width = (usable * ids.length) / children.length
-		fillSector(ids, angle, angle + width, positions)
-		angle += width + SECTOR_GAP
-	}
-	return positions
+	return groupByKind(childrenOf(web).map((node) => node.id)).map((ids) => [nodeKind(ids[0]), ids.length])
 }
 
 function groupByKind(ids: string[]): string[][] {
-	const sorted = [...ids].sort((a, b) => kindRank(a) - kindRank(b) || nodeLabel(a).localeCompare(nodeLabel(b)))
 	const groups = new Map<string, string[]>()
-	for (const id of sorted) {
+	for (const id of [...ids].sort(byKindThenName)) {
 		const kind = nodeKind(id)
 		const group = groups.get(kind)
 		if (group) group.push(id)
@@ -86,7 +77,89 @@ function groupByKind(ids: string[]): string[][] {
 	return [...groups.values()]
 }
 
-function fillSector(ids: string[], start: number, end: number, positions: Map<string, Point>) {
+// ----------------------------------------  LAYOUT  ---------------------------------
+function layoutWeb(web: Web): Map<string, Point> {
+	const positions = new Map<string, Point>()
+	const hubs = web.hubs
+	const children = childrenOf(web)
+	if (hubs.length === 0) return positions
+
+	if (hubs.length === 1) {
+		positions.set(hubs[0], { x: 0, y: 0 })
+		petals(children.map((node) => node.id), { x: 0, y: 0 }, -Math.PI / 2, (Math.PI * 3) / 2, positions)
+		return positions
+	}
+
+	const groups = groupByCenters(children, hubs)
+	const solo = (hub: string) => groups.get(hub) ?? []
+	const sharedKeys = [...groups.keys()].filter((key) => key.includes('|'))
+	const fanReach = Math.max(0, ...hubs.map((hub) => petals(solo(hub), { x: 0, y: 0 }, 0, Math.PI, new Map())))
+
+	const hubPoints = placeCenters(hubs.length, fanReach, sharedKeys.map((key) => discRadius(groups.get(key)?.length ?? 0)))
+	hubs.forEach((hub, i) => positions.set(hub, hubPoints[i]))
+
+	const fullKey = hubs.join('|')
+	const discs: Disc[] = sharedKeys.map((key) => {
+		const ids = groups.get(key) ?? []
+		const members = key.split('|').map((hub) => hubPoints[hubs.indexOf(hub)])
+		return { key, ids, radius: discRadius(ids.length), fixed: key === fullKey, ...centroid(members) }
+	})
+	separate(discs, hubPoints)
+	for (const disc of discs) sunflower(disc.ids, disc, positions)
+
+	hubs.forEach((hub, i) => {
+		const point = hubPoints[i]
+		const outward = Math.atan2(point.y, point.x)
+		petals(solo(hub), point, outward - Math.PI / 2, outward + Math.PI / 2, positions)
+	})
+	return positions
+}
+
+function groupByCenters(children: WebNode[], hubs: string[]): Map<string, string[]> {
+	const groups = new Map<string, string[]>()
+	for (const node of children) {
+		const key = hubs.filter((hub) => node.belongsTo.includes(hub)).join('|')
+		const group = groups.get(key)
+		if (group) group.push(node.id)
+		else groups.set(key, [node.id])
+	}
+	return groups
+}
+
+function placeCenters(count: number, fanReach: number, discRadii: number[]): Point[] {
+	const biggestDisc = Math.max(0, ...discRadii)
+	if (count === 2) {
+		const half = Math.max(260, biggestDisc + CENTER_CLEARANCE + 40)
+		return [{ x: -half, y: 0 }, { x: half, y: 0 }]
+	}
+	const discArea = Math.sqrt(discRadii.reduce((sum, radius) => sum + radius * radius, 0))
+	const radius = Math.max(
+		340,
+		(fanReach + NODE_SPACING) / Math.sin(Math.PI / count),
+		discArea * 1.5 + CENTER_CLEARANCE + 60,
+		biggestDisc + CENTER_CLEARANCE + 40,
+	)
+	return Array.from({ length: count }, (_, i) => {
+		const angle = -Math.PI / 2 + (Math.PI * 2 * i) / count
+		return { x: Math.cos(angle) * radius, y: Math.sin(angle) * radius }
+	})
+}
+
+function petals(ids: string[], origin: Point, start: number, end: number, positions: Map<string, Point>): number {
+	if (ids.length === 0) return 0
+	const groups = groupByKind(ids)
+	const usable = end - start - SECTOR_GAP * groups.length
+	let angle = start + SECTOR_GAP / 2
+	let reach = 0
+	for (const group of groups) {
+		const width = (usable * group.length) / ids.length
+		reach = Math.max(reach, fillSector(group, origin, angle, angle + width, positions))
+		angle += width + SECTOR_GAP
+	}
+	return reach
+}
+
+function fillSector(ids: string[], origin: Point, start: number, end: number, positions: Map<string, Point>): number {
 	let radius = CENTER_CLEARANCE
 	let placed = 0
 	while (placed < ids.length) {
@@ -95,11 +168,74 @@ function fillSector(ids: string[], start: number, end: number, positions: Map<st
 		const step = (end - start) / row.length
 		row.forEach((id, i) => {
 			const angle = start + step * (i + 0.5)
-			positions.set(id, { x: Math.cos(angle) * radius, y: Math.sin(angle) * radius })
+			positions.set(id, { x: origin.x + Math.cos(angle) * radius, y: origin.y + Math.sin(angle) * radius })
 		})
 		placed += row.length
 		radius += RING_GAP
 	}
+	return radius - RING_GAP
+}
+
+function discRadius(count: number) {
+	return count === 0 ? 0 : NODE_SPACING * 0.62 * Math.sqrt(count + 0.5) + NODE_SPACING / 2
+}
+
+function sunflower(ids: string[], origin: Point, positions: Map<string, Point>) {
+	const golden = Math.PI * (3 - Math.sqrt(5))
+	;[...ids].sort(byKindThenName).forEach((id, i) => {
+		const radius = NODE_SPACING * 0.62 * Math.sqrt(i + 0.5)
+		const angle = i * golden
+		positions.set(id, { x: origin.x + Math.cos(angle) * radius, y: origin.y + Math.sin(angle) * radius })
+	})
+}
+
+function centroid(points: Point[]): Point {
+	return {
+		x: points.reduce((sum, point) => sum + point.x, 0) / points.length,
+		y: points.reduce((sum, point) => sum + point.y, 0) / points.length,
+	}
+}
+
+function separate(discs: Disc[], hubPoints: Point[]) {
+	for (let round = 0; round < 300; round++) {
+		let moved = false
+		for (let a = 0; a < discs.length; a++) {
+			for (let b = a + 1; b < discs.length; b++) moved = repel(discs[a], discs[b]) || moved
+			if (discs[a].fixed) continue
+			for (const hub of hubPoints) moved = clear(discs[a], hub, discs[a].radius + CENTER_CLEARANCE) || moved
+		}
+		if (!moved) return
+	}
+}
+
+function repel(a: Disc, b: Disc): boolean {
+	let dx = b.x - a.x
+	let dy = b.y - a.y
+	let distance = Math.hypot(dx, dy)
+	const needed = a.radius + b.radius + DISC_GAP
+	if (distance >= needed) return false
+	if (distance < 0.01) {
+		dx = Math.cos(a.ids.length + b.ids.length)
+		dy = Math.sin(a.ids.length + b.ids.length)
+		distance = 1
+	}
+	const push = (needed - distance) / distance
+	const share = a.fixed ? 0 : b.fixed ? 1 : 0.5
+	a.x -= dx * push * share
+	a.y -= dy * push * share
+	b.x += dx * push * (1 - share)
+	b.y += dy * push * (1 - share)
+	return true
+}
+
+function clear(disc: Disc, point: Point, needed: number): boolean {
+	const dx = disc.x - point.x
+	const dy = disc.y - point.y
+	const distance = Math.hypot(dx, dy) || 1
+	if (distance >= needed) return false
+	disc.x += (dx / distance) * (needed - distance)
+	disc.y += (dy / distance) * (needed - distance)
+	return true
 }
 
 // ----------------------------------------  VIEW  ---------------------------------
@@ -129,20 +265,35 @@ function toSvgPoint(svg: SVGSVGElement, clientX: number, clientY: number): Point
 
 // ----------------------------------------  EXPLORE PAGE  ---------------------------------
 type ExplorePageProps = {
-	centerId: string
+	centerIds: string[]
 	coreOnly: boolean
 	onToggleCore: (coreOnly: boolean) => void
 	hiddenKinds: Set<string>
 	onToggleKind: (kind: string) => void
 	onRecenter: (id: string) => void
+	onAddCenter: (id: string) => void
+	onRemoveCenter: (id: string) => void
 	onOpen: (id: string) => void
 }
 
-export function ExplorePage({ centerId, coreOnly, onToggleCore, hiddenKinds, onToggleKind, onRecenter, onOpen }: ExplorePageProps) {
-	const fullWeb = useMemo(() => buildWeb([{ id: centerId, x: 0, y: 0 }], coreOnly), [centerId, coreOnly])
+export function ExplorePage({
+	centerIds,
+	coreOnly,
+	onToggleCore,
+	hiddenKinds,
+	onToggleKind,
+	onRecenter,
+	onAddCenter,
+	onRemoveCenter,
+	onOpen,
+}: ExplorePageProps) {
+	const fullWeb = useMemo(
+		() => buildWeb(centerIds.map((id) => ({ id, belongsTo: [], x: 0, y: 0 })), coreOnly),
+		[centerIds, coreOnly],
+	)
 	const kinds = useMemo(() => kindCounts(fullWeb), [fullWeb])
 	const web = useMemo(() => withoutKinds(fullWeb, hiddenKinds), [fullWeb, hiddenKinds])
-	const positions = useMemo(() => layoutSpokes(web), [web])
+	const positions = useMemo(() => layoutWeb(web), [web])
 	const fitted = useMemo(() => fitView(positions), [positions])
 	const [view, setView] = useState(fitted)
 	const [hovered, setHovered] = useState<string | null>(null)
@@ -183,18 +334,44 @@ export function ExplorePage({ centerId, coreOnly, onToggleCore, hiddenKinds, onT
 		drag.current = null
 	}
 
-	const children = web.nodes.filter((node) => node.id !== centerId)
+	const multiple = centerIds.length > 1
+	const canAdd = centerIds.length < MAX_CENTERS
+	const children = childrenOf(web)
+	const sharedByAll = multiple ? children.filter((node) => centerIds.every((id) => node.belongsTo.includes(id))).length : 0
+	const sharedCount = children.filter((node) => node.belongsTo.length > 1).length
 	const showLabels = children.length <= LABEL_LIMIT || view.w <= fitted.w / 2
+	const showSharedLabels = multiple && sharedCount <= LABEL_LIMIT
+
+	const clickChild = (id: string) => (event: MouseEvent | KeyboardEvent) => {
+		if (event.shiftKey && canAdd) onAddCenter(id)
+		else onRecenter(id)
+	}
+
+	const summary = multiple
+		? `${children.length} connections · ${sharedCount} shared · ${sharedByAll} shared by all`
+		: `${children.length} connections`
+	const hint = canAdd
+		? 'click a dot to centre on it · shift-click or search to add it · click a centre for details · scroll to zoom, drag to pan'
+		: 'click a dot to centre on it · click a centre for details · scroll to zoom, drag to pan'
 
 	return (
 		<section className="explore-page">
 			<header className="explore-header">
 				<div>
-					<p className="item-kind">{nodeKind(centerId)}</p>
-					<h2>{nodeLabel(centerId)}</h2>
-					<p className="explore-hint">
-						{`${children.length} connections · click a dot to centre on it · click the centre for details · scroll to zoom, drag to pan`}
-					</p>
+					<ul className="tag-list explore-centers" aria-label="Centres">
+						{centerIds.map((id) => (
+							<li key={id} className="tag center-chip">
+								<span className="item-kind">{nodeKind(id)}</span>
+								<span>{nodeLabel(id)}</span>
+								{multiple && (
+									<button type="button" className="center-remove" aria-label={`Remove ${nodeLabel(id)}`} onClick={() => onRemoveCenter(id)}>
+										×
+									</button>
+								)}
+							</li>
+						))}
+					</ul>
+					<p className="explore-hint">{`${summary} · ${hint}`}</p>
 				</div>
 				<div className="explore-controls">
 					<div className="toggle" role="group" aria-label="Which connections to show">
@@ -238,30 +415,40 @@ export function ExplorePage({ centerId, coreOnly, onToggleCore, hiddenKinds, onT
 						const from = positions.get(edge.source)
 						const to = positions.get(edge.target)
 						if (!from || !to) return null
+						const lit = hovered !== null && (edge.source === hovered || edge.target === hovered)
 						return (
-							<line
-								key={edge.id}
-								className={edge.target === hovered ? 'web-edge is-hovered' : 'web-edge'}
-								x1={from.x}
-								y1={from.y}
-								x2={to.x}
-								y2={to.y}
-							/>
+							<line key={edge.id} className={lit ? 'web-edge is-hovered' : 'web-edge'} x1={from.x} y1={from.y} x2={to.x} y2={to.y} />
 						)
 					})}
 				</g>
 				<g>
-					{children.map((node) => (
+					{children.map((node) => {
+						const shared = node.belongsTo.length > 1
+						return (
+							<WebDot
+								key={node.id}
+								id={node.id}
+								point={positions.get(node.id)}
+								radius={NODE_RADIUS + SHARED_GROWTH * (node.belongsTo.length - 1)}
+								shared={shared}
+								showLabel={showLabels || hovered === node.id || (shared && showSharedLabels)}
+								onActivate={clickChild(node.id)}
+								onHover={setHovered}
+							/>
+						)
+					})}
+					{centerIds.map((id) => (
 						<WebDot
-							key={node.id}
-							id={node.id}
-							point={positions.get(node.id)}
-							showLabel={showLabels || hovered === node.id}
-							onClick={() => onRecenter(node.id)}
+							key={id}
+							id={id}
+							point={positions.get(id)}
+							radius={CENTER_RADIUS}
+							isCenter
+							showLabel
+							onActivate={() => onOpen(id)}
 							onHover={setHovered}
 						/>
 					))}
-					<WebDot id={centerId} point={positions.get(centerId)} isCenter showLabel onClick={() => onOpen(centerId)} onHover={setHovered} />
 				</g>
 			</svg>
 		</section>
@@ -272,37 +459,40 @@ export function ExplorePage({ centerId, coreOnly, onToggleCore, hiddenKinds, onT
 type WebDotProps = {
 	id: string
 	point: Point | undefined
+	radius: number
 	isCenter?: boolean
+	shared?: boolean
 	showLabel: boolean
-	onClick: () => void
+	onActivate: (event: MouseEvent | KeyboardEvent) => void
 	onHover: (id: string | null) => void
 }
 
-function WebDot({ id, point, isCenter = false, showLabel, onClick, onHover }: WebDotProps) {
+function WebDot({ id, point, radius, isCenter = false, shared = false, showLabel, onActivate, onHover }: WebDotProps) {
 	if (!point) return null
 	const label = nodeLabel(id)
+	const classes = ['web-node', `kind-${nodeKind(id)}`, isCenter && 'is-center', shared && 'is-shared'].filter(Boolean).join(' ')
 
 	const onKeyDown = (event: KeyboardEvent<SVGGElement>) => {
 		if (event.key === 'Enter' || event.key === ' ') {
 			event.preventDefault()
-			onClick()
+			onActivate(event)
 		}
 	}
 
 	return (
 		<g
-			className={`web-node kind-${nodeKind(id)}${isCenter ? ' is-center' : ''}`}
+			className={classes}
 			transform={`translate(${point.x} ${point.y})`}
 			role="button"
 			tabIndex={0}
 			aria-label={isCenter ? `${label}, show details` : `${label}, centre the web here`}
-			onClick={onClick}
+			onClick={onActivate}
 			onKeyDown={onKeyDown}
 			onPointerEnter={() => onHover(id)}
 			onPointerLeave={() => onHover(null)}
 		>
-			<circle r={isCenter ? CENTER_RADIUS : NODE_RADIUS} />
-			{showLabel && <text y={isCenter ? 0 : NODE_RADIUS + 12}>{label}</text>}
+			<circle r={radius} />
+			{showLabel && <text y={isCenter ? 0 : radius + 12}>{label}</text>}
 			<title>{label}</title>
 		</g>
 	)
